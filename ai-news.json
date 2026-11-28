@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:18:14.993705+08:00",
+  "updated_at": "2026-11-28T20:29:09.008683+08:00",
   "date": "2026-11-28",
   "cadence": "daily",
   "window_hours": 168,
@@ -14,6 +14,15 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "1d17e03a65e6",
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-11-28T13:54:46+08:00"
+    },
     {
       "id": "6aa339a9d536",
       "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
@@ -49,60 +58,6 @@
       "source": "量子位",
       "category": "中文资讯",
       "published_at": "2026-11-27T15:29:10+08:00"
-    },
-    {
-      "id": "44a871db658d",
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "summary": "地图能随时修，记忆能跨任务用",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-11-27T15:01:20+08:00"
-    },
-    {
-      "id": "5aa9e3310d13",
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "summary": "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends…",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-11-27T13:00:00+08:00"
-    },
-    {
-      "id": "3965806fbc78",
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "summary": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own c…",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-11-27T13:00:00+08:00"
-    },
-    {
-      "id": "be1cc5587b8c",
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "summary": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. …",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-11-27T13:00:00+08:00"
-    },
-    {
-      "id": "c8682f048617",
-      "title": "General-Purpose Decision Models for AI Configuration Tuning",
-      "summary": "arXiv:2611.33190v1 Announce Type: new Abstract: AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget…",
-      "url": "https://arxiv.org/abs/2611.33190",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-11-27T13:00:00+08:00"
-    },
-    {
-      "id": "ef0eeffeb9e1",
-      "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "summary": "arXiv:2611.33263v1 Announce Type: new Abstract: The growing use of large language models (LLMs) for mental health support raises important safety concerns. Exi…",
-      "url": "https://arxiv.org/abs/2611.33263",
-      "source": "arXiv cs.AI",
-      "category": "新工具上线",
-      "published_at": "2026-11-27T13:00:00+08:00"
     },
     {
       "id": "2d7f8b4f8454",
@@ -157,6 +112,26 @@
       "source": "Hugging Face",
       "category": "开源项目",
       "published_at": "2026-11-26T02:52:55+08:00"
+    },
+    {
+      "id": "e55362f3820b",
+      "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
+      "summary": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
+      "url": "https://www.qbitai.com/2026/11/512916.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-11-26T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "3043f56e6b39",
+      "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
+      "summary": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
+      "url": "https://www.qbitai.com/2026/11/512748.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-26T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "8d6c7c64bc85",
@@ -277,42 +252,12 @@
       "category": "新模型发布",
       "published_at": "2026-11-22T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "4cb075a5562c",
-      "title": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-      "summary": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-      "url": "https://www.qbitai.com/2026/11/511570.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-11-21T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "7f1a3b20b925",
-      "title": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
-      "summary": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
-      "url": "https://www.qbitai.com/2026/11/511841.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-11-21T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
     "url": "https://www.qbitai.com/",
     "window_days": 30,
     "items": [
-      {
-        "id": "4cb075a5562c",
-        "title": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-        "summary": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-        "url": "https://www.qbitai.com/2026/11/511570.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-11-21T00:00:00+08:00",
-        "window_hours": 720
-      },
       {
         "id": "213cd23b5b4e",
         "title": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
@@ -334,13 +279,13 @@
         "window_hours": 720
       },
       {
-        "id": "7f1a3b20b925",
-        "title": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
-        "summary": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
-        "url": "https://www.qbitai.com/2026/11/511841.html",
+        "id": "e55362f3820b",
+        "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
+        "summary": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
+        "url": "https://www.qbitai.com/2026/11/512916.html",
         "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-11-21T00:00:00+08:00",
+        "category": "开源项目",
+        "published_at": "2026-11-26T00:00:00+08:00",
         "window_hours": 720
       },
       {
@@ -351,6 +296,16 @@
         "source": "量子位",
         "category": "新模型发布",
         "published_at": "2026-11-22T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "3043f56e6b39",
+        "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
+        "summary": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
+        "url": "https://www.qbitai.com/2026/11/512748.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-11-26T00:00:00+08:00",
         "window_hours": 720
       }
     ]
