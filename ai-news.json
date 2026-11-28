@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T20:29:09.008683+08:00",
-  "date": "2026-11-28",
+  "updated_at": "2026-11-29T06:38:37.341276+08:00",
+  "date": "2026-11-29",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,49 +15,49 @@
   },
   "items": [
     {
-      "id": "1d17e03a65e6",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "id": "df37b0d32de3",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-28T22:38:56+08:00"
+    },
+    {
+      "id": "e8e1df333700",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "summary": "这两天转投Gemini的有福了！",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-11-28T13:54:46+08:00"
+      "published_at": "2026-11-28T22:29:15+08:00"
     },
     {
-      "id": "6aa339a9d536",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
+      "id": "2106bacacc06",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
       "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-27T22:07:33+08:00"
+      "category": "开源项目",
+      "published_at": "2026-11-28T22:12:50+08:00"
     },
     {
-      "id": "005b7c4e65ee",
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-      "url": "https://www.qbitai.com/2026/11/513346.html",
+      "id": "e5fe0a224a12",
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "summary": "这还只是热身",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-11-27T19:18:24+08:00"
+      "published_at": "2026-11-28T20:53:02+08:00"
     },
     {
-      "id": "cc54ca76b885",
-      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-      "summary": "淡泊名利，实至名归🎉",
-      "url": "https://www.qbitai.com/2026/11/513320.html",
+      "id": "56d0200acd5d",
+      "title": "最新：黎曼猜想证明通过独立验证！",
+      "summary": "六种检查全通过",
+      "url": "https://www.qbitai.com/2026/11/513484.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-11-27T15:39:18+08:00"
-    },
-    {
-      "id": "4d9d55e7b393",
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "summary": "网页App双端亮出聊天账单",
-      "url": "https://www.qbitai.com/2026/11/513305.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-27T15:29:10+08:00"
+      "published_at": "2026-11-28T20:42:37+08:00"
     },
     {
       "id": "2d7f8b4f8454",
@@ -124,10 +124,10 @@
       "window_hours": 720
     },
     {
-      "id": "3043f56e6b39",
-      "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-      "summary": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-      "url": "https://www.qbitai.com/2026/11/512748.html",
+      "id": "bad4651f291e",
+      "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
+      "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
+      "url": "https://www.qbitai.com/2026/11/512819.html",
       "source": "量子位",
       "category": "中文资讯",
       "published_at": "2026-11-26T00:00:00+08:00",
@@ -299,10 +299,10 @@
         "window_hours": 720
       },
       {
-        "id": "3043f56e6b39",
-        "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-        "summary": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-        "url": "https://www.qbitai.com/2026/11/512748.html",
+        "id": "bad4651f291e",
+        "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
+        "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
+        "url": "https://www.qbitai.com/2026/11/512819.html",
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-11-26T00:00:00+08:00",
