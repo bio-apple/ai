@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T06:38:37.341276+08:00",
+  "updated_at": "2026-11-29T20:42:48.715835+08:00",
   "date": "2026-11-29",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,49 +15,49 @@
   },
   "items": [
     {
-      "id": "df37b0d32de3",
-      "title": "200亿美元…史上最贵AI自媒体",
-      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "id": "25cd82e65ef5",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "summary": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-11-28T22:38:56+08:00"
+      "published_at": "2026-11-29T14:48:54+08:00"
     },
     {
-      "id": "e8e1df333700",
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "summary": "这两天转投Gemini的有福了！",
-      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "id": "c9dbe3601205",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "summary": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-29T14:37:47+08:00"
+    },
+    {
+      "id": "0cd5c035d9b7",
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "summary": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-29T12:53:48+08:00"
+    },
+    {
+      "id": "71513c522a1e",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "summary": "让安全训练持续获得新的挑战与反馈",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-29T12:23:23+08:00"
+    },
+    {
+      "id": "57613bedcd28",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "summary": "怕是要被Claude给搅黄了",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-11-28T22:29:15+08:00"
-    },
-    {
-      "id": "2106bacacc06",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-11-28T22:12:50+08:00"
-    },
-    {
-      "id": "e5fe0a224a12",
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "summary": "这还只是热身",
-      "url": "https://www.qbitai.com/2026/11/513507.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-28T20:53:02+08:00"
-    },
-    {
-      "id": "56d0200acd5d",
-      "title": "最新：黎曼猜想证明通过独立验证！",
-      "summary": "六种检查全通过",
-      "url": "https://www.qbitai.com/2026/11/513484.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-28T20:42:37+08:00"
+      "published_at": "2026-11-29T12:20:03+08:00"
     },
     {
       "id": "2d7f8b4f8454",
@@ -128,6 +128,16 @@
       "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
       "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
       "url": "https://www.qbitai.com/2026/11/512819.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-26T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "3043f56e6b39",
+      "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
+      "summary": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
+      "url": "https://www.qbitai.com/2026/11/512748.html",
       "source": "量子位",
       "category": "中文资讯",
       "published_at": "2026-11-26T00:00:00+08:00",
@@ -242,16 +252,6 @@
       "category": "新模型发布",
       "published_at": "2026-11-23T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "d1f67c5edc50",
-      "title": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-      "summary": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-      "url": "https://www.qbitai.com/2026/11/511870.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-11-22T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -289,20 +289,20 @@
         "window_hours": 720
       },
       {
-        "id": "d1f67c5edc50",
-        "title": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-        "summary": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-        "url": "https://www.qbitai.com/2026/11/511870.html",
-        "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-11-22T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "bad4651f291e",
         "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
         "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
         "url": "https://www.qbitai.com/2026/11/512819.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-11-26T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "3043f56e6b39",
+        "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
+        "summary": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
+        "url": "https://www.qbitai.com/2026/11/512748.html",
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-11-26T00:00:00+08:00",
