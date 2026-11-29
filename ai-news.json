@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T20:42:48.715835+08:00",
-  "date": "2026-11-29",
+  "updated_at": "2026-11-30T06:56:51.781977+08:00",
+  "date": "2026-11-30",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,24 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "b533416a0105",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "summary": "辍学并加入AI实验室",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-29T22:27:27+08:00"
+    },
+    {
+      "id": "250b87931dc5",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "summary": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-29T22:27:14+08:00"
+    },
     {
       "id": "25cd82e65ef5",
       "title": "腾讯AI赛马：WorkBuddy已立",
@@ -40,24 +58,6 @@
       "source": "量子位",
       "category": "中文资讯",
       "published_at": "2026-11-29T12:53:48+08:00"
-    },
-    {
-      "id": "71513c522a1e",
-      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-      "summary": "让安全训练持续获得新的挑战与反馈",
-      "url": "https://www.qbitai.com/2026/11/513642.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-29T12:23:23+08:00"
-    },
-    {
-      "id": "57613bedcd28",
-      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-      "summary": "怕是要被Claude给搅黄了",
-      "url": "https://www.qbitai.com/2026/11/513627.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-11-29T12:20:03+08:00"
     },
     {
       "id": "2d7f8b4f8454",
@@ -269,16 +269,6 @@
         "window_hours": 720
       },
       {
-        "id": "044b25580b67",
-        "title": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-        "summary": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-        "url": "https://www.qbitai.com/2026/11/512423.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-11-24T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "e55362f3820b",
         "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
         "summary": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
@@ -286,6 +276,16 @@
         "source": "量子位",
         "category": "开源项目",
         "published_at": "2026-11-26T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "044b25580b67",
+        "title": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
+        "summary": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
+        "url": "https://www.qbitai.com/2026/11/512423.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-11-24T00:00:00+08:00",
         "window_hours": 720
       },
       {
