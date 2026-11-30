@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:56:51.781977+08:00",
+  "updated_at": "2026-11-30T22:38:27.803801+08:00",
   "date": "2026-11-30",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,22 +15,67 @@
   },
   "items": [
     {
-      "id": "b533416a0105",
-      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-      "summary": "辍学并加入AI实验室",
-      "url": "https://www.qbitai.com/2026/11/513767.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-29T22:27:27+08:00"
+      "id": "39c5aa0c0843",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-11-30T21:56:10+08:00"
     },
     {
-      "id": "250b87931dc5",
-      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-      "summary": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "id": "3032eb2f1af8",
+      "title": "Edge AI in wonderland",
+      "summary": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-11-30T19:16:32+08:00"
+    },
+    {
+      "id": "c3b654b95557",
+      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+      "summary": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+      "url": "https://www.qbitai.com/2026/11/513919.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-11-29T22:27:14+08:00"
+      "published_at": "2026-11-30T16:52:41+08:00"
+    },
+    {
+      "id": "21004b5315b6",
+      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+      "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+      "url": "https://www.qbitai.com/2026/11/513915.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-30T16:37:57+08:00"
+    },
+    {
+      "id": "8225740f105f",
+      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+      "summary": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
+      "url": "https://www.qbitai.com/2026/11/513878.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-11-30T15:57:12+08:00"
+    },
+    {
+      "id": "9cc7e2351378",
+      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+      "summary": "加速布局国产化推理服务新赛道",
+      "url": "https://www.qbitai.com/2026/11/513872.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-11-30T15:03:30+08:00"
+    },
+    {
+      "id": "dc72556617d1",
+      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+      "summary": "无须传统仿真器或真机，练好后直接部署",
+      "url": "https://www.qbitai.com/2026/11/513865.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-11-30T14:34:16+08:00"
     },
     {
       "id": "25cd82e65ef5",
@@ -39,25 +84,18 @@
       "url": "https://www.qbitai.com/2026/11/513721.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-11-29T14:48:54+08:00"
+      "published_at": "2026-11-29T00:00:00+08:00",
+      "window_hours": 720
     },
     {
-      "id": "c9dbe3601205",
-      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-      "summary": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "id": "2106bacacc06",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "summary": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
       "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-29T14:37:47+08:00"
-    },
-    {
-      "id": "0cd5c035d9b7",
-      "title": "机器人也有“三折叠”了！明年量产进家庭",
-      "summary": "机器人也有“三折叠”了！明年量产进家庭",
-      "url": "https://www.qbitai.com/2026/11/513654.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-29T12:53:48+08:00"
+      "category": "开源项目",
+      "published_at": "2026-11-28T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "2d7f8b4f8454",
@@ -67,6 +105,16 @@
       "source": "Hugging Face",
       "category": "开源项目",
       "published_at": "2026-11-27T08:00:00+08:00"
+    },
+    {
+      "id": "44a871db658d",
+      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+      "summary": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+      "url": "https://www.qbitai.com/2026/11/513227.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-11-27T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "99043acd3b6a",
@@ -87,15 +135,6 @@
       "published_at": "2026-11-26T19:37:17+08:00"
     },
     {
-      "id": "d3aa48daa62d",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-11-26T13:05:36+08:00"
-    },
-    {
       "id": "c01600d41603",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "summary": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -105,41 +144,12 @@
       "published_at": "2026-11-26T08:00:00+08:00"
     },
     {
-      "id": "37b5c9ba9326",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-11-26T02:52:55+08:00"
-    },
-    {
       "id": "e55362f3820b",
       "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
       "summary": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
       "url": "https://www.qbitai.com/2026/11/512916.html",
       "source": "量子位",
       "category": "开源项目",
-      "published_at": "2026-11-26T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "bad4651f291e",
-      "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
-      "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
-      "url": "https://www.qbitai.com/2026/11/512819.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-26T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "3043f56e6b39",
-      "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-      "summary": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-      "url": "https://www.qbitai.com/2026/11/512748.html",
-      "source": "量子位",
-      "category": "中文资讯",
       "published_at": "2026-11-26T00:00:00+08:00",
       "window_hours": 720
     },
@@ -242,32 +252,12 @@
       "category": "中文资讯",
       "published_at": "2026-11-24T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "213cd23b5b4e",
-      "title": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
-      "summary": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
-      "url": "https://www.qbitai.com/2026/11/512195.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-11-23T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
     "url": "https://www.qbitai.com/",
     "window_days": 30,
     "items": [
-      {
-        "id": "213cd23b5b4e",
-        "title": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
-        "summary": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
-        "url": "https://www.qbitai.com/2026/11/512195.html",
-        "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-11-23T00:00:00+08:00",
-        "window_hours": 720
-      },
       {
         "id": "e55362f3820b",
         "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
@@ -276,6 +266,16 @@
         "source": "量子位",
         "category": "开源项目",
         "published_at": "2026-11-26T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "2106bacacc06",
+        "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+        "summary": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+        "url": "https://www.qbitai.com/2026/11/513535.html",
+        "source": "量子位",
+        "category": "开源项目",
+        "published_at": "2026-11-28T00:00:00+08:00",
         "window_hours": 720
       },
       {
@@ -289,23 +289,23 @@
         "window_hours": 720
       },
       {
-        "id": "bad4651f291e",
-        "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
-        "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
-        "url": "https://www.qbitai.com/2026/11/512819.html",
+        "id": "44a871db658d",
+        "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+        "summary": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+        "url": "https://www.qbitai.com/2026/11/513227.html",
         "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-11-26T00:00:00+08:00",
+        "category": "开源项目",
+        "published_at": "2026-11-27T00:00:00+08:00",
         "window_hours": 720
       },
       {
-        "id": "3043f56e6b39",
-        "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-        "summary": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-        "url": "https://www.qbitai.com/2026/11/512748.html",
+        "id": "25cd82e65ef5",
+        "title": "腾讯AI赛马：WorkBuddy已立",
+        "summary": "腾讯AI赛马：WorkBuddy已立",
+        "url": "https://www.qbitai.com/2026/11/513721.html",
         "source": "量子位",
         "category": "中文资讯",
-        "published_at": "2026-11-26T00:00:00+08:00",
+        "published_at": "2026-11-29T00:00:00+08:00",
         "window_hours": 720
       }
     ]
