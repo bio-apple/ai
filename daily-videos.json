@@ -236,9 +236,143 @@
     "youtube:B8pK94kYCTg",
     "youtube:ZTQ_c6Rq85o",
     "youtube:zKsWWpPuI8w",
-    "youtube:ajfQWhGQGLE"
+    "youtube:ajfQWhGQGLE",
+    "youtube:YktjG7JMYI8"
   ],
   "batches": [
+    {
+      "date": "2026-11-30",
+      "timezone": "Asia/Shanghai",
+      "criteria": {
+        "search_sources": [
+          "youtube",
+          "bilibili"
+        ],
+        "platform_total_cap": 3,
+        "video_categories": {
+          "youtube_recent_30d": {
+            "label": "YouTube：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          },
+          "bilibili_recent_30d": {
+            "label": "B站：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          }
+        }
+      },
+      "categories": {
+        "youtube_recent_30d": {
+          "label": "YouTube：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "youtube:ZTQ_c6Rq85o",
+              "platform": "youtube",
+              "title": "Gemini's New Personal Agent Is Here (Muse Killer?)",
+              "summary": "Try Semrush One: 🔗 This video is Google’s new Gemini personal agent can handle tasks through text messages and email",
+              "url": "https://www.youtube.com/watch?v=ZTQ_c6Rq85o",
+              "thumbnail": "https://i.ytimg.com/vi/ZTQ_c6Rq85o/maxresdefault.jpg",
+              "channel": "Paul J Lipsky",
+              "subscribers": 0,
+              "views": 418340,
+              "duration": "15:05",
+              "max_height": 1080,
+              "published_at": "2026-11-19T22:00:15+08:00"
+            },
+            {
+              "id": "youtube:Q0ArTNWXeAU",
+              "platform": "youtube",
+              "title": "The Only Video You'll Need to Master Claude for 2027",
+              "summary": "🎁 Get the free Claude 15 Tips Guide (every prompt, skill and mod from this video) → 🚀 [Join my AI Accelerator] Get all my courses…",
+              "url": "https://www.youtube.com/watch?v=Q0ArTNWXeAU",
+              "thumbnail": "https://i.ytimg.com/vi/Q0ArTNWXeAU/maxresdefault.jpg",
+              "channel": "Ben AI",
+              "subscribers": 0,
+              "views": 158004,
+              "duration": "25:11",
+              "max_height": 1080,
+              "published_at": "2026-11-05T14:39:00+08:00"
+            },
+            {
+              "id": "youtube:YktjG7JMYI8",
+              "platform": "youtube",
+              "title": "Google Gemini’s FREE Personal Agent: How to Set It Up",
+              "summary": "Google Gemini’s free AI agent vs Meta Muse—which personal AI assistant should you use",
+              "url": "https://www.youtube.com/watch?v=YktjG7JMYI8",
+              "thumbnail": "https://i.ytimg.com/vi/YktjG7JMYI8/maxresdefault.jpg",
+              "channel": "The Tech Girl",
+              "subscribers": 0,
+              "views": 146970,
+              "duration": "9:41",
+              "max_height": 1080,
+              "published_at": "2026-11-25T22:00:57+08:00"
+            }
+          ]
+        },
+        "bilibili_recent_30d": {
+          "label": "B站：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "bilibili:BV1REx46NEc4",
+              "platform": "bilibili",
+              "title": "【全网最全】DeepSeek Harness超详细教程！50分钟吃透DSH，让SuperAgent给你干活！",
+              "summary": "DeepSeek Harness超详细教程！ 大家可以速速收藏啦~ 耗时60天制作！感谢大家的三联 未来还会出其他AI教程，大家可以关注一下~",
+              "url": "https://www.bilibili.com/video/BV1REx46NEc4",
+              "thumbnail": "video-thumbs/bilibili/BV1REx46NEc4.jpg",
+              "channel": "Git源宝",
+              "subscribers": 0,
+              "views": 3575805,
+              "duration": "50:41",
+              "max_height": 720,
+              "published_at": "2026-11-01T18:22:02+08:00"
+            },
+            {
+              "id": "bilibili:BV1L7xm64EHP",
+              "platform": "bilibili",
+              "title": "DeepSeek Harness 大肥鱼终极教程：新手进阶/插件生态/界面美化/手机端互通/全能鲸鱼娘【附完整文档】",
+              "summary": "【0基础完整图文版+素材】下载链接： 具体内容大家看置顶评论图集即可，建议最简单的方式就是直接把图文包扔给鲸鱼娘即可，我做的已经非常详细了，需要的一些资源都准备齐全了。希望大家能能够轻松使用完整的DSH生态哦。 友情提示，大家记得给这些开发者点一颗STRA哦",
+              "url": "https://www.bilibili.com/video/BV1L7xm64EHP",
+              "thumbnail": "video-thumbs/bilibili/BV1L7xm64EHP.jpg",
+              "channel": "WorkFisher",
+              "subscribers": 0,
+              "views": 1426930,
+              "duration": "25:37",
+              "max_height": 720,
+              "published_at": "2026-11-04T11:00:00+08:00"
+            },
+            {
+              "id": "bilibili:BV1DY4v6DEtz",
+              "platform": "bilibili",
+              "title": "【小白必看】DeepSeek Harness零基础教程！附大肥鱼全套案例！",
+              "summary": "本期视频为你带来DeepSeek Harness保姆级教程！全程无广，完全无门槛，大家可以放心食用",
+              "url": "https://www.bilibili.com/video/BV1DY4v6DEtz",
+              "thumbnail": "video-thumbs/bilibili/BV1DY4v6DEtz.jpg",
+              "channel": "GenJi是真想教会你",
+              "subscribers": 0,
+              "views": 1121639,
+              "duration": "19:29",
+              "max_height": 720,
+              "published_at": "2026-11-06T20:59:16+08:00"
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-11-29",
       "timezone": "Asia/Shanghai",
@@ -7642,97 +7776,7 @@
           ]
         }
       }
-    },
-    {
-      "date": "2026-10-01",
-      "timezone": "Asia/Shanghai",
-      "criteria": {
-        "search_sources": [
-          "youtube",
-          "bilibili"
-        ],
-        "platform_total_cap": 3,
-        "video_categories": {
-          "youtube_recent_30d": {
-            "label": "YouTube：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          },
-          "bilibili_recent_30d": {
-            "label": "B站：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          }
-        }
-      },
-      "categories": {
-        "youtube_recent_30d": {
-          "label": "YouTube：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "youtube:U-rsvXds9ck",
-              "platform": "youtube",
-              "title": "Deepseek did it again...",
-              "summary": "Check out MindsHub: Join My Newsletter for Regular AI Updates 👇🏼 My Links 🔗 👉🏻 X: 👉🏻 Forward Future X: 👉🏻 Instagram: 👉🏻 Discord: …",
-              "url": "https://www.youtube.com/watch?v=U-rsvXds9ck",
-              "thumbnail": "https://i.ytimg.com/vi/U-rsvXds9ck/maxresdefault.jpg",
-              "channel": "Matthew Berman",
-              "subscribers": 0,
-              "views": 259525,
-              "duration": "16:39",
-              "max_height": 1080,
-              "published_at": "2026-09-12T03:01:56+08:00"
-            },
-            {
-              "id": "youtube:o3CX_Y59_74",
-              "platform": "youtube",
-              "title": "OpenAI Codex Crash Course – Build & Deploy Apps with Autonomous AI",
-              "summary": "Learn the core fundamentals of OpenAI Codex, from setting up scheduled automations and custom skills to mastering Plan and Go mod…",
-              "url": "https://www.youtube.com/watch?v=o3CX_Y59_74",
-              "thumbnail": "https://i.ytimg.com/vi/o3CX_Y59_74/maxresdefault.jpg",
-              "channel": "freeCodeCamp.org",
-              "subscribers": 0,
-              "views": 149630,
-              "duration": "41:19",
-              "max_height": 1080,
-              "published_at": "2026-09-10T23:04:22+08:00"
-            },
-            {
-              "id": "youtube:1PRcdCu8n6M",
-              "platform": "youtube",
-              "title": "How to Use Claude Artifacts (Beginner Tutorial)",
-              "summary": "Learn how to use Claude Artifacts to build apps, websites, dashboards, games, and interactive AI tools, all without writing code",
-              "url": "https://www.youtube.com/watch?v=1PRcdCu8n6M",
-              "thumbnail": "https://i.ytimg.com/vi/1PRcdCu8n6M/maxresdefault.jpg",
-              "channel": "Kevin Stratvert",
-              "subscribers": 0,
-              "views": 112607,
-              "duration": "12:42",
-              "max_height": 1080,
-              "published_at": "2026-09-03T15:00:28+08:00"
-            }
-          ]
-        },
-        "bilibili_recent_30d": {
-          "label": "B站：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": []
-        }
-      }
     }
   ],
-  "updated_at": "2026-11-29T09:09:19.579693+08:00"
+  "updated_at": "2026-11-30T09:53:38.444775+08:00"
 }
