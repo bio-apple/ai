@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T15:26:20.554243+08:00",
-  "date": "2026-12-01",
+  "updated_at": "2026-12-02T05:59:54.630930+08:00",
+  "date": "2026-12-02",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,13 +15,121 @@
   },
   "items": [
     {
-      "id": "b86ae6eff40e",
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "id": "2e82fccf90ea",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding …",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source": "NVIDIA AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-02T02:00:22+08:00"
+    },
+    {
+      "id": "574d73863e27",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "category": "行业新闻",
+      "published_at": "2026-12-02T00:30:00+08:00"
+    },
+    {
+      "id": "8ce253a3f85c",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face",
+      "category": "新工具上线",
+      "published_at": "2026-12-01T23:56:55+08:00"
+    },
+    {
+      "id": "9481c9bad7bc",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-01T23:50:26+08:00"
+    },
+    {
+      "id": "0ffdb77547c6",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "summary": "“造车不是主要瓶颈了”",
+      "url": "https://www.qbitai.com/2026/12/514312.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-01T23:03:19+08:00"
+    },
+    {
+      "id": "446327ff1326",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "summary": "技术红利正在向建模之外的制作链条扩散。",
+      "url": "https://www.qbitai.com/2026/12/514272.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-01T21:33:08+08:00"
+    },
+    {
+      "id": "43c0c552b835",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-01T18:30:08+08:00"
+    },
+    {
+      "id": "0c87a819f543",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source p…",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "source": "NVIDIA AI",
+      "category": "开源项目",
+      "published_at": "2026-12-01T18:00:52+08:00"
+    },
+    {
+      "id": "b2d05ee9dd69",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or …",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "source": "NVIDIA AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-01T18:00:47+08:00"
+    },
+    {
+      "id": "16dab2deb50e",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Ear…",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "source": "NVIDIA AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-01T18:00:31+08:00"
+    },
+    {
+      "id": "ff35a7aa8d8a",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. …",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "source": "NVIDIA AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-01T18:00:26+08:00"
+    },
+    {
+      "id": "492bc18c8a32",
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "summary": "用更少的Token，兑现更强的智能。",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-01T17:39:13+08:00"
+    },
+    {
+      "id": "e64594427746",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
       "source": "量子位",
       "category": "开源项目",
-      "published_at": "2026-12-01T13:02:59+08:00"
+      "published_at": "2026-12-01T17:25:58+08:00"
     },
     {
       "id": "712dc397109b",
@@ -69,42 +177,6 @@
       "published_at": "2026-12-01T13:00:00+08:00"
     },
     {
-      "id": "4fca3bdd09dd",
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
-      "url": "https://www.qbitai.com/2026/12/514115.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-01T12:01:15+08:00"
-    },
-    {
-      "id": "6ff92553bad6",
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-      "url": "https://www.qbitai.com/2026/12/514071.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-01T11:45:57+08:00"
-    },
-    {
-      "id": "30672bc1d553",
-      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
-      "summary": "不必从头训模型",
-      "url": "https://www.qbitai.com/2026/12/514038.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-01T08:40:23+08:00"
-    },
-    {
-      "id": "4e604cb4866b",
-      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-      "summary": "全球AI前沿研究，又盯上了游戏",
-      "url": "https://www.qbitai.com/2026/12/514008.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-01T08:33:12+08:00"
-    },
-    {
       "id": "e093bb0035b6",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "summary": "State of Open Source on Hugging Face: Fall 2026",
@@ -132,15 +204,6 @@
       "published_at": "2026-12-01T01:00:00+08:00"
     },
     {
-      "id": "4dbb5820bd85",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face",
-      "category": "新工具上线",
-      "published_at": "2026-12-01T00:17:39+08:00"
-    },
-    {
       "id": "7d9b2122caf5",
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -166,15 +229,6 @@
       "source": "Hugging Face",
       "category": "开源项目",
       "published_at": "2026-11-30T21:56:10+08:00"
-    },
-    {
-      "id": "3032eb2f1af8",
-      "title": "Edge AI in wonderland",
-      "summary": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-11-30T19:16:32+08:00"
     },
     {
       "id": "56ed04547c65",
@@ -234,15 +288,6 @@
       "window_hours": 720
     },
     {
-      "id": "99043acd3b6a",
-      "title": "Come for the Games, Stay for the Community With GeForce NOW",
-      "summary": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into some…",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-11-26T22:00:22+08:00"
-    },
-    {
       "id": "e55362f3820b",
       "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
       "summary": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
@@ -253,40 +298,13 @@
       "window_hours": 720
     },
     {
-      "id": "8d6c7c64bc85",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "source": "Google AI",
-      "category": "新模型发布",
-      "published_at": "2026-11-25T00:00:00+08:00"
-    },
-    {
-      "id": "3c6728c1bfd1",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-11-24T21:00:00+08:00"
-    },
-    {
-      "id": "f3aa9260f109",
-      "title": "Searching for distant planets with Astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-11-24T19:00:00+08:00"
-    },
-    {
-      "id": "044b25580b67",
-      "title": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-      "summary": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-      "url": "https://www.qbitai.com/2026/11/512423.html",
+      "id": "bad4651f291e",
+      "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
+      "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
+      "url": "https://www.qbitai.com/2026/11/512819.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-11-24T00:00:00+08:00",
+      "published_at": "2026-11-26T00:00:00+08:00",
       "window_hours": 720
     }
   ],
@@ -315,6 +333,16 @@
         "window_hours": 720
       },
       {
+        "id": "25cd82e65ef5",
+        "title": "腾讯AI赛马：WorkBuddy已立",
+        "summary": "腾讯AI赛马：WorkBuddy已立",
+        "url": "https://www.qbitai.com/2026/11/513721.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-11-29T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
         "id": "44a871db658d",
         "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
         "summary": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
@@ -325,23 +353,13 @@
         "window_hours": 720
       },
       {
-        "id": "044b25580b67",
-        "title": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-        "summary": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-        "url": "https://www.qbitai.com/2026/11/512423.html",
+        "id": "bad4651f291e",
+        "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
+        "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
+        "url": "https://www.qbitai.com/2026/11/512819.html",
         "source": "量子位",
         "category": "中文资讯",
-        "published_at": "2026-11-24T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "25cd82e65ef5",
-        "title": "腾讯AI赛马：WorkBuddy已立",
-        "summary": "腾讯AI赛马：WorkBuddy已立",
-        "url": "https://www.qbitai.com/2026/11/513721.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-11-29T00:00:00+08:00",
+        "published_at": "2026-11-26T00:00:00+08:00",
         "window_hours": 720
       }
     ]
