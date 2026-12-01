@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T22:38:27.803801+08:00",
-  "date": "2026-11-30",
+  "updated_at": "2026-12-01T15:26:20.554243+08:00",
+  "date": "2026-12-01",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,150 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "b86ae6eff40e",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-01T13:02:59+08:00"
+    },
+    {
+      "id": "712dc397109b",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous character…",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-01T13:00:00+08:00"
+    },
+    {
+      "id": "e79aa37859c9",
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representat…",
+      "url": "https://arxiv.org/abs/2611.35069",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-01T13:00:00+08:00"
+    },
+    {
+      "id": "38622c3bf528",
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehic…",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-01T13:00:00+08:00"
+    },
+    {
+      "id": "19d6a97b9ba6",
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a searc…",
+      "url": "https://arxiv.org/abs/2611.35156",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-01T13:00:00+08:00"
+    },
+    {
+      "id": "4239eaa5a77e",
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capa…",
+      "url": "https://arxiv.org/abs/2611.35158",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-01T13:00:00+08:00"
+    },
+    {
+      "id": "4fca3bdd09dd",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-01T12:01:15+08:00"
+    },
+    {
+      "id": "6ff92553bad6",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-01T11:45:57+08:00"
+    },
+    {
+      "id": "30672bc1d553",
+      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+      "summary": "不必从头训模型",
+      "url": "https://www.qbitai.com/2026/12/514038.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-01T08:40:23+08:00"
+    },
+    {
+      "id": "4e604cb4866b",
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "summary": "全球AI前沿研究，又盯上了游戏",
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-01T08:33:12+08:00"
+    },
+    {
+      "id": "e093bb0035b6",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-01T06:15:02+08:00"
+    },
+    {
+      "id": "83a0658b69c4",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microso…",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "source": "Microsoft AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-01T01:00:54+08:00"
+    },
+    {
+      "id": "8aca65860ea3",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-01T01:00:00+08:00"
+    },
+    {
+      "id": "4dbb5820bd85",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "category": "新工具上线",
+      "published_at": "2026-12-01T00:17:39+08:00"
+    },
+    {
+      "id": "7d9b2122caf5",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-11-30T23:10:01+08:00"
+    },
+    {
+      "id": "35b69391322d",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "category": "新模型发布",
+      "published_at": "2026-11-30T23:00:00+08:00"
+    },
     {
       "id": "39c5aa0c0843",
       "title": "AutoFA: Towards Targeted AI Improvement",
@@ -33,49 +177,31 @@
       "published_at": "2026-11-30T19:16:32+08:00"
     },
     {
-      "id": "c3b654b95557",
-      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-      "summary": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-      "url": "https://www.qbitai.com/2026/11/513919.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-30T16:52:41+08:00"
-    },
-    {
-      "id": "21004b5315b6",
-      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-      "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-      "url": "https://www.qbitai.com/2026/11/513915.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-30T16:37:57+08:00"
-    },
-    {
-      "id": "8225740f105f",
-      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-      "summary": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-      "url": "https://www.qbitai.com/2026/11/513878.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-30T15:57:12+08:00"
-    },
-    {
-      "id": "9cc7e2351378",
-      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-      "summary": "加速布局国产化推理服务新赛道",
-      "url": "https://www.qbitai.com/2026/11/513872.html",
-      "source": "量子位",
+      "id": "56ed04547c65",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
       "category": "新模型发布",
-      "published_at": "2026-11-30T15:03:30+08:00"
+      "published_at": "2026-11-30T16:00:00+08:00"
     },
     {
-      "id": "dc72556617d1",
-      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-      "summary": "无须传统仿真器或真机，练好后直接部署",
-      "url": "https://www.qbitai.com/2026/11/513865.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-11-30T14:34:16+08:00"
+      "id": "42e75c4eeacc",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-11-30T08:00:00+08:00"
+    },
+    {
+      "id": "e1c113cf7eac",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-11-30T08:00:00+08:00"
     },
     {
       "id": "25cd82e65ef5",
@@ -98,15 +224,6 @@
       "window_hours": 720
     },
     {
-      "id": "2d7f8b4f8454",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-11-27T08:00:00+08:00"
-    },
-    {
       "id": "44a871db658d",
       "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
       "summary": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
@@ -124,24 +241,6 @@
       "source": "NVIDIA AI",
       "category": "行业新闻",
       "published_at": "2026-11-26T22:00:22+08:00"
-    },
-    {
-      "id": "02a088434703",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face",
-      "category": "新工具上线",
-      "published_at": "2026-11-26T19:37:17+08:00"
-    },
-    {
-      "id": "c01600d41603",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-11-26T08:00:00+08:00"
     },
     {
       "id": "e55362f3820b",
@@ -163,15 +262,6 @@
       "published_at": "2026-11-25T00:00:00+08:00"
     },
     {
-      "id": "dd94f7af62fb",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-11-24T21:07:53+08:00"
-    },
-    {
       "id": "3c6728c1bfd1",
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
@@ -188,60 +278,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-11-24T19:00:00+08:00"
-    },
-    {
-      "id": "ec442b764e04",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-11-24T08:00:00+08:00"
-    },
-    {
-      "id": "7a6462e387eb",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-11-24T08:00:00+08:00"
-    },
-    {
-      "id": "99b93f3e1098",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-11-24T08:00:00+08:00"
-    },
-    {
-      "id": "5080a13c0be9",
-      "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-      "summary": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to gi…",
-      "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-11-24T01:00:08+08:00"
-    },
-    {
-      "id": "c5903c8754bb",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "Google AI",
-      "category": "新模型发布",
-      "published_at": "2026-11-24T01:00:00+08:00"
-    },
-    {
-      "id": "9dddeb89e408",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-11-24T00:59:40+08:00"
     },
     {
       "id": "044b25580b67",
@@ -279,16 +315,6 @@
         "window_hours": 720
       },
       {
-        "id": "044b25580b67",
-        "title": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-        "summary": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-        "url": "https://www.qbitai.com/2026/11/512423.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-11-24T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "44a871db658d",
         "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
         "summary": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
@@ -296,6 +322,16 @@
         "source": "量子位",
         "category": "开源项目",
         "published_at": "2026-11-27T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "044b25580b67",
+        "title": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
+        "summary": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
+        "url": "https://www.qbitai.com/2026/11/512423.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-11-24T00:00:00+08:00",
         "window_hours": 720
       },
       {
