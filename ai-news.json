@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T05:59:54.630930+08:00",
+  "updated_at": "2026-12-02T22:14:19.092107+08:00",
   "date": "2026-12-02",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,6 +15,87 @@
   },
   "items": [
     {
+      "id": "792c999d46c6",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "summary": "万亿参数，2200 Token/s",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-02T14:22:10+08:00"
+    },
+    {
+      "id": "a949aabcd434",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "source": "量子位",
+      "category": "行业新闻",
+      "published_at": "2026-12-02T14:04:44+08:00"
+    },
+    {
+      "id": "813b17878ab6",
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "summary": "12月9日，锁定MEET2027智能未来大会",
+      "url": "https://www.qbitai.com/2026/12/514391.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-02T11:17:08+08:00"
+    },
+    {
+      "id": "0276b35e009c",
+      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+      "summary": "李斌：蔚来在国内还有翻倍空间",
+      "url": "https://www.qbitai.com/2026/12/514369.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-02T10:10:47+08:00"
+    },
+    {
+      "id": "bf6d309d265a",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC W…",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "source": "NVIDIA AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-02T09:19:00+08:00"
+    },
+    {
+      "id": "45c1bbf9abb4",
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "summary": "明年要把72颗Rubin送进太空",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-02T08:05:16+08:00"
+    },
+    {
+      "id": "5633b5e86b83",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening …",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "source": "NVIDIA AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-02T07:13:57+08:00"
+    },
+    {
+      "id": "a61e7c3cf3ea",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, share…",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "source": "NVIDIA AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-02T06:23:50+08:00"
+    },
+    {
+      "id": "911b0a352e69",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a…",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "source": "NVIDIA AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-02T06:12:59+08:00"
+    },
+    {
       "id": "2e82fccf90ea",
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical",
       "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding …",
@@ -22,6 +103,24 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-02T02:00:22+08:00"
+    },
+    {
+      "id": "5568840391b0",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-02T01:01:46+08:00"
+    },
+    {
+      "id": "64c64f6e043c",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "学术论文",
+      "published_at": "2026-12-02T00:58:29+08:00"
     },
     {
       "id": "574d73863e27",
@@ -51,132 +150,6 @@
       "published_at": "2026-12-01T23:50:26+08:00"
     },
     {
-      "id": "0ffdb77547c6",
-      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-      "summary": "“造车不是主要瓶颈了”",
-      "url": "https://www.qbitai.com/2026/12/514312.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-01T23:03:19+08:00"
-    },
-    {
-      "id": "446327ff1326",
-      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-      "summary": "技术红利正在向建模之外的制作链条扩散。",
-      "url": "https://www.qbitai.com/2026/12/514272.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-01T21:33:08+08:00"
-    },
-    {
-      "id": "43c0c552b835",
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-      "url": "https://www.qbitai.com/2026/12/514239.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-01T18:30:08+08:00"
-    },
-    {
-      "id": "0c87a819f543",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical",
-      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source p…",
-      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "source": "NVIDIA AI",
-      "category": "开源项目",
-      "published_at": "2026-12-01T18:00:52+08:00"
-    },
-    {
-      "id": "b2d05ee9dd69",
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or …",
-      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "source": "NVIDIA AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-01T18:00:47+08:00"
-    },
-    {
-      "id": "16dab2deb50e",
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Ear…",
-      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-      "source": "NVIDIA AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-01T18:00:31+08:00"
-    },
-    {
-      "id": "ff35a7aa8d8a",
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. …",
-      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-01T18:00:26+08:00"
-    },
-    {
-      "id": "492bc18c8a32",
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "summary": "用更少的Token，兑现更强的智能。",
-      "url": "https://www.qbitai.com/2026/12/514193.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-01T17:39:13+08:00"
-    },
-    {
-      "id": "e64594427746",
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "url": "https://www.qbitai.com/2026/12/514133.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-01T17:25:58+08:00"
-    },
-    {
-      "id": "712dc397109b",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous character…",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-01T13:00:00+08:00"
-    },
-    {
-      "id": "e79aa37859c9",
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representat…",
-      "url": "https://arxiv.org/abs/2611.35069",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-01T13:00:00+08:00"
-    },
-    {
-      "id": "38622c3bf528",
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehic…",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-01T13:00:00+08:00"
-    },
-    {
-      "id": "19d6a97b9ba6",
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a searc…",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-01T13:00:00+08:00"
-    },
-    {
-      "id": "4239eaa5a77e",
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capa…",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-01T13:00:00+08:00"
-    },
-    {
       "id": "e093bb0035b6",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "summary": "State of Open Source on Hugging Face: Fall 2026",
@@ -202,6 +175,16 @@
       "source": "Google AI",
       "category": "新模型发布",
       "published_at": "2026-12-01T01:00:00+08:00"
+    },
+    {
+      "id": "4fca3bdd09dd",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "summary": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "7d9b2122caf5",
@@ -296,16 +279,6 @@
       "category": "开源项目",
       "published_at": "2026-11-26T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "bad4651f291e",
-      "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
-      "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
-      "url": "https://www.qbitai.com/2026/11/512819.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-26T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -353,13 +326,13 @@
         "window_hours": 720
       },
       {
-        "id": "bad4651f291e",
-        "title": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
-        "summary": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
-        "url": "https://www.qbitai.com/2026/11/512819.html",
+        "id": "4fca3bdd09dd",
+        "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+        "summary": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+        "url": "https://www.qbitai.com/2026/12/514115.html",
         "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-11-26T00:00:00+08:00",
+        "category": "新模型发布",
+        "published_at": "2026-12-01T00:00:00+08:00",
         "window_hours": 720
       }
     ]
