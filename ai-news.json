@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T22:14:19.092107+08:00",
-  "date": "2026-12-02",
+  "updated_at": "2026-12-03T11:13:49.416134+08:00",
+  "date": "2026-12-03",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,51 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "4f4cd8230eaa",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to cri…",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source": "NVIDIA AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-03T05:58:18+08:00"
+    },
+    {
+      "id": "f2921a416040",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-03T04:00:00+08:00"
+    },
+    {
+      "id": "94e1925493f4",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-03T04:00:00+08:00"
+    },
+    {
+      "id": "622a06fa28d8",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "category": "新工具上线",
+      "published_at": "2026-12-02T23:59:23+08:00"
+    },
+    {
+      "id": "1892b127ca8e",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-02T23:06:47+08:00"
+    },
     {
       "id": "792c999d46c6",
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
@@ -60,6 +105,15 @@
       "published_at": "2026-12-02T09:19:00+08:00"
     },
     {
+      "id": "a7ba952ed867",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-02T09:05:00+08:00"
+    },
+    {
       "id": "45c1bbf9abb4",
       "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
       "summary": "明年要把72颗Rubin送进太空",
@@ -67,6 +121,33 @@
       "source": "量子位",
       "category": "开源项目",
       "published_at": "2026-12-02T08:05:16+08:00"
+    },
+    {
+      "id": "257bab04e1f6",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product developmen…",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-02T08:00:00+08:00"
+    },
+    {
+      "id": "f9f78bf75028",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-02T08:00:00+08:00"
+    },
+    {
+      "id": "d477ee79a8a9",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-02T08:00:00+08:00"
     },
     {
       "id": "5633b5e86b83",
@@ -96,15 +177,6 @@
       "published_at": "2026-12-02T06:12:59+08:00"
     },
     {
-      "id": "2e82fccf90ea",
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical",
-      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding …",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "source": "NVIDIA AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-02T02:00:22+08:00"
-    },
-    {
       "id": "5568840391b0",
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -121,24 +193,6 @@
       "source": "Google DeepMind",
       "category": "学术论文",
       "published_at": "2026-12-02T00:58:29+08:00"
-    },
-    {
-      "id": "574d73863e27",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "category": "行业新闻",
-      "published_at": "2026-12-02T00:30:00+08:00"
-    },
-    {
-      "id": "8ce253a3f85c",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "source": "Hugging Face",
-      "category": "新工具上线",
-      "published_at": "2026-12-01T23:56:55+08:00"
     },
     {
       "id": "9481c9bad7bc",
@@ -187,15 +241,6 @@
       "window_hours": 720
     },
     {
-      "id": "7d9b2122caf5",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "Hugging Face",
-      "category": "新模型发布",
-      "published_at": "2026-11-30T23:10:01+08:00"
-    },
-    {
       "id": "35b69391322d",
       "title": "We're rolling out a new model training control for Search Services History.",
       "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
@@ -203,42 +248,6 @@
       "source": "Google AI",
       "category": "新模型发布",
       "published_at": "2026-11-30T23:00:00+08:00"
-    },
-    {
-      "id": "39c5aa0c0843",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "summary": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-11-30T21:56:10+08:00"
-    },
-    {
-      "id": "56ed04547c65",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-11-30T16:00:00+08:00"
-    },
-    {
-      "id": "42e75c4eeacc",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-11-30T08:00:00+08:00"
-    },
-    {
-      "id": "e1c113cf7eac",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-11-30T08:00:00+08:00"
     },
     {
       "id": "25cd82e65ef5",
@@ -316,16 +325,6 @@
         "window_hours": 720
       },
       {
-        "id": "44a871db658d",
-        "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-        "summary": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-        "url": "https://www.qbitai.com/2026/11/513227.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-11-27T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "4fca3bdd09dd",
         "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
         "summary": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
@@ -333,6 +332,16 @@
         "source": "量子位",
         "category": "新模型发布",
         "published_at": "2026-12-01T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "44a871db658d",
+        "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+        "summary": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+        "url": "https://www.qbitai.com/2026/11/513227.html",
+        "source": "量子位",
+        "category": "开源项目",
+        "published_at": "2026-11-27T00:00:00+08:00",
         "window_hours": 720
       }
     ]
