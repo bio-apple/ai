@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T11:13:49.416134+08:00",
-  "date": "2026-12-03",
+  "updated_at": "2026-12-04T02:33:47.512166+08:00",
+  "date": "2026-12-04",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,105 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "cc1f9018dde7",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-04T02:00:00+08:00"
+    },
+    {
+      "id": "965a332eb5ef",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC…",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "source": "NVIDIA AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-04T01:43:50+08:00"
+    },
+    {
+      "id": "2823d63cdd31",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakt…",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source": "NVIDIA AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-04T00:00:33+08:00"
+    },
+    {
+      "id": "c794660dc50f",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-12-03T23:55:32+08:00"
+    },
+    {
+      "id": "cf4c73d79350",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-03T22:00:00+08:00"
+    },
+    {
+      "id": "ec02305e0a9f",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and wh…",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-03T20:00:00+08:00"
+    },
+    {
+      "id": "c69e3aa74992",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "summary": "AI数据行业的游戏规则变了",
+      "url": "https://www.qbitai.com/2026/12/514545.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-03T14:41:33+08:00"
+    },
+    {
+      "id": "ee6e2de4b0b6",
+      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+      "summary": "魏牌迈向全动力布局",
+      "url": "https://www.qbitai.com/2026/12/514540.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-03T14:05:26+08:00"
+    },
+    {
+      "id": "89c5d2b005a4",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-03T13:01:31+08:00"
+    },
+    {
+      "id": "4edb720a3243",
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "summary": "跻身300B量级第一梯队",
+      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-03T12:59:37+08:00"
+    },
+    {
+      "id": "5a42bf573ffe",
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
+      "url": "https://www.qbitai.com/2026/12/514527.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-03T10:25:05+08:00"
+    },
     {
       "id": "4f4cd8230eaa",
       "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
@@ -42,15 +141,6 @@
       "published_at": "2026-12-03T04:00:00+08:00"
     },
     {
-      "id": "622a06fa28d8",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "Hugging Face",
-      "category": "新工具上线",
-      "published_at": "2026-12-02T23:59:23+08:00"
-    },
-    {
       "id": "1892b127ca8e",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -60,40 +150,13 @@
       "published_at": "2026-12-02T23:06:47+08:00"
     },
     {
-      "id": "792c999d46c6",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "summary": "万亿参数，2200 Token/s",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-02T14:22:10+08:00"
-    },
-    {
-      "id": "a949aabcd434",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "url": "https://www.qbitai.com/2026/12/514400.html",
-      "source": "量子位",
-      "category": "行业新闻",
-      "published_at": "2026-12-02T14:04:44+08:00"
-    },
-    {
-      "id": "813b17878ab6",
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "summary": "12月9日，锁定MEET2027智能未来大会",
-      "url": "https://www.qbitai.com/2026/12/514391.html",
+      "id": "b017f4cf0e8b",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
+      "url": "https://www.qbitai.com/2026/12/514522.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-02T11:17:08+08:00"
-    },
-    {
-      "id": "0276b35e009c",
-      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-      "summary": "李斌：蔚来在国内还有翻倍空间",
-      "url": "https://www.qbitai.com/2026/12/514369.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-02T10:10:47+08:00"
+      "published_at": "2026-12-02T21:14:04+08:00"
     },
     {
       "id": "bf6d309d265a",
@@ -114,33 +177,6 @@
       "published_at": "2026-12-02T09:05:00+08:00"
     },
     {
-      "id": "45c1bbf9abb4",
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "summary": "明年要把72颗Rubin送进太空",
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-02T08:05:16+08:00"
-    },
-    {
-      "id": "257bab04e1f6",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product developmen…",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-02T08:00:00+08:00"
-    },
-    {
-      "id": "f9f78bf75028",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-02T08:00:00+08:00"
-    },
-    {
       "id": "d477ee79a8a9",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "summary": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -157,24 +193,6 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-02T07:13:57+08:00"
-    },
-    {
-      "id": "a61e7c3cf3ea",
-      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, share…",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-02T06:23:50+08:00"
-    },
-    {
-      "id": "911b0a352e69",
-      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a…",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "source": "NVIDIA AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-02T06:12:59+08:00"
     },
     {
       "id": "5568840391b0",
@@ -202,15 +220,6 @@
       "source": "Hugging Face",
       "category": "开源项目",
       "published_at": "2026-12-01T23:50:26+08:00"
-    },
-    {
-      "id": "e093bb0035b6",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "summary": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-01T06:15:02+08:00"
     },
     {
       "id": "83a0658b69c4",
@@ -250,6 +259,16 @@
       "published_at": "2026-11-30T23:00:00+08:00"
     },
     {
+      "id": "19a28b8c40cc",
+      "title": "马斯克围观“Claude攻破RSA”，反转了",
+      "summary": "马斯克围观“Claude攻破RSA”，反转了",
+      "url": "https://www.qbitai.com/2026/11/513838.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-11-30T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
       "id": "25cd82e65ef5",
       "title": "腾讯AI赛马：WorkBuddy已立",
       "summary": "腾讯AI赛马：WorkBuddy已立",
@@ -278,32 +297,12 @@
       "category": "开源项目",
       "published_at": "2026-11-27T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "e55362f3820b",
-      "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-      "summary": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-      "url": "https://www.qbitai.com/2026/11/512916.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-11-26T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
     "url": "https://www.qbitai.com/",
     "window_days": 30,
     "items": [
-      {
-        "id": "e55362f3820b",
-        "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-        "summary": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-        "url": "https://www.qbitai.com/2026/11/512916.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-11-26T00:00:00+08:00",
-        "window_hours": 720
-      },
       {
         "id": "2106bacacc06",
         "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
@@ -312,16 +311,6 @@
         "source": "量子位",
         "category": "开源项目",
         "published_at": "2026-11-28T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "25cd82e65ef5",
-        "title": "腾讯AI赛马：WorkBuddy已立",
-        "summary": "腾讯AI赛马：WorkBuddy已立",
-        "url": "https://www.qbitai.com/2026/11/513721.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-11-29T00:00:00+08:00",
         "window_hours": 720
       },
       {
@@ -335,6 +324,16 @@
         "window_hours": 720
       },
       {
+        "id": "25cd82e65ef5",
+        "title": "腾讯AI赛马：WorkBuddy已立",
+        "summary": "腾讯AI赛马：WorkBuddy已立",
+        "url": "https://www.qbitai.com/2026/11/513721.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-11-29T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
         "id": "44a871db658d",
         "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
         "summary": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
@@ -342,6 +341,16 @@
         "source": "量子位",
         "category": "开源项目",
         "published_at": "2026-11-27T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "19a28b8c40cc",
+        "title": "马斯克围观“Claude攻破RSA”，反转了",
+        "summary": "马斯克围观“Claude攻破RSA”，反转了",
+        "url": "https://www.qbitai.com/2026/11/513838.html",
+        "source": "量子位",
+        "category": "新模型发布",
+        "published_at": "2026-11-30T00:00:00+08:00",
         "window_hours": 720
       }
     ]
