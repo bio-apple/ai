@@ -242,6 +242,139 @@
   ],
   "batches": [
     {
+      "date": "2026-12-04",
+      "timezone": "Asia/Shanghai",
+      "criteria": {
+        "search_sources": [
+          "youtube",
+          "bilibili"
+        ],
+        "platform_total_cap": 3,
+        "video_categories": {
+          "youtube_recent_30d": {
+            "label": "YouTube：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          },
+          "bilibili_recent_30d": {
+            "label": "B站：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          }
+        }
+      },
+      "categories": {
+        "youtube_recent_30d": {
+          "label": "YouTube：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "youtube:YktjG7JMYI8",
+              "platform": "youtube",
+              "title": "Google Gemini’s FREE Personal Agent: How to Set It Up",
+              "summary": "Google Gemini’s free AI agent vs Meta Muse—which personal AI assistant should you use",
+              "url": "https://www.youtube.com/watch?v=YktjG7JMYI8",
+              "thumbnail": "https://i.ytimg.com/vi/YktjG7JMYI8/maxresdefault.jpg",
+              "channel": "The Tech Girl",
+              "subscribers": 0,
+              "views": 201617,
+              "duration": "9:41",
+              "max_height": 1080,
+              "published_at": "2026-11-25T22:00:57+08:00"
+            },
+            {
+              "id": "youtube:ntVTAaHL5KM",
+              "platform": "youtube",
+              "title": "How to Use Google Gemini Step by Step (It Can Do Your Work Now)",
+              "summary": "Google Gemini now has skills, Task mode, Gemini Notebook, and a Scheduled page, and together they turn it from a chatbot into an …",
+              "url": "https://www.youtube.com/watch?v=ntVTAaHL5KM",
+              "thumbnail": "https://i.ytimg.com/vi/ntVTAaHL5KM/maxresdefault.jpg",
+              "channel": "Teacher's Tech",
+              "subscribers": 0,
+              "views": 135987,
+              "duration": "24:45",
+              "max_height": 1080,
+              "published_at": "2026-11-09T19:30:32+08:00"
+            },
+            {
+              "id": "youtube:oBvuhcdSsuw",
+              "platform": "youtube",
+              "title": "Learn 99% of Codex in One Video",
+              "summary": "Deploy a Hostinger VPS and connect Hostinger connector to deploy the apps you build with Codex and Codex has changed a lot over t…",
+              "url": "https://www.youtube.com/watch?v=oBvuhcdSsuw",
+              "thumbnail": "https://i.ytimg.com/vi/oBvuhcdSsuw/maxresdefault.jpg",
+              "channel": "Tech With Tim",
+              "subscribers": 0,
+              "views": 90279,
+              "duration": "47:49",
+              "max_height": 1080,
+              "published_at": "2026-11-06T21:56:35+08:00"
+            }
+          ]
+        },
+        "bilibili_recent_30d": {
+          "label": "B站：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "bilibili:BV1L7xm64EHP",
+              "platform": "bilibili",
+              "title": "DeepSeek Harness 大肥鱼终极教程：新手进阶/插件生态/界面美化/手机端互通/全能鲸鱼娘【附完整文档】",
+              "summary": "【0基础完整图文版+素材】下载链接： 具体内容大家看置顶评论图集即可，建议最简单的方式就是直接把图文包扔给鲸鱼娘即可，我做的已经非常详细了，需要的一些资源都准备齐全了。希望大家能能够轻松使用完整的DSH生态哦。 友情提示，大家记得给这些开发者点一颗STRA哦",
+              "url": "https://www.bilibili.com/video/BV1L7xm64EHP",
+              "thumbnail": "video-thumbs/bilibili/BV1L7xm64EHP.jpg",
+              "channel": "WorkFisher",
+              "subscribers": 0,
+              "views": 1526202,
+              "duration": "25:37",
+              "max_height": 720,
+              "published_at": "2026-11-04T11:00:00+08:00"
+            },
+            {
+              "id": "bilibili:BV15p4v6bErb",
+              "platform": "bilibili",
+              "title": "【热门拆解】AI动画科普视频是怎么做的？AI视频涨粉90万？如何用deepseek和claude剪视频？",
+              "summary": "vibe科普视频手把手教程 15个模板带你从零基础直接搞懂～ 如何用dsh claude 做视频",
+              "url": "https://www.bilibili.com/video/BV15p4v6bErb",
+              "thumbnail": "video-thumbs/bilibili/BV15p4v6bErb.jpg",
+              "channel": "Git源宝",
+              "subscribers": 0,
+              "views": 724673,
+              "duration": "6:21",
+              "max_height": 720,
+              "published_at": "2026-11-06T17:15:00+08:00"
+            },
+            {
+              "id": "bilibili:BV1h3W76wEem",
+              "platform": "bilibili",
+              "title": "Claude(Code)桌面APP，保姆级全攻略，一期视频精通，顶级Agent软件长什么样？",
+              "summary": "最近Claude桌面端（Claude Desktop） 有了一大波功能更新。随着一步步的迭代，它已经把 Claude Code 的编程、Claude Design 的设计，以及 Claude Cowork 的办公等核心能力，全部收入了同一个桌面客户端，特别是…",
+              "url": "https://www.bilibili.com/video/BV1h3W76wEem",
+              "thumbnail": "video-thumbs/bilibili/BV1h3W76wEem.jpg",
+              "channel": "技术爬爬虾",
+              "subscribers": 0,
+              "views": 491868,
+              "duration": "47:14",
+              "max_height": 720,
+              "published_at": "2026-11-08T17:14:07+08:00"
+            }
+          ]
+        }
+      }
+    },
+    {
       "date": "2026-12-02",
       "timezone": "Asia/Shanghai",
       "criteria": {
@@ -7616,140 +7749,7 @@
           ]
         }
       }
-    },
-    {
-      "date": "2026-10-04",
-      "timezone": "Asia/Shanghai",
-      "criteria": {
-        "search_sources": [
-          "youtube",
-          "bilibili"
-        ],
-        "platform_total_cap": 3,
-        "video_categories": {
-          "youtube_recent_30d": {
-            "label": "YouTube：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          },
-          "bilibili_recent_30d": {
-            "label": "B站：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          }
-        }
-      },
-      "categories": {
-        "youtube_recent_30d": {
-          "label": "YouTube：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "youtube:ifz8NGHuHtY",
-              "platform": "youtube",
-              "title": "28 Insane Things Astra Can Do (2 Hour Course)",
-              "summary": "Codex + GPT-6 Astra: The Complete Guide (28 Things You Need to Know) Here is the Codex Complete Guide in Written format: 00:00 In…",
-              "url": "https://www.youtube.com/watch?v=ifz8NGHuHtY",
-              "thumbnail": "https://i.ytimg.com/vi/ifz8NGHuHtY/maxresdefault.jpg",
-              "channel": "Riley Brown",
-              "subscribers": 0,
-              "views": 259562,
-              "duration": "1:54:47",
-              "max_height": 1080,
-              "published_at": "2026-09-14T21:00:30+08:00"
-            },
-            {
-              "id": "youtube:o3CX_Y59_74",
-              "platform": "youtube",
-              "title": "OpenAI Codex Crash Course – Build & Deploy Apps with Autonomous AI",
-              "summary": "Learn the core fundamentals of OpenAI Codex, from setting up scheduled automations and custom skills to mastering Plan and Go mod…",
-              "url": "https://www.youtube.com/watch?v=o3CX_Y59_74",
-              "thumbnail": "https://i.ytimg.com/vi/o3CX_Y59_74/maxresdefault.jpg",
-              "channel": "freeCodeCamp.org",
-              "subscribers": 0,
-              "views": 152512,
-              "duration": "41:19",
-              "max_height": 1080,
-              "published_at": "2026-09-10T23:04:22+08:00"
-            },
-            {
-              "id": "youtube:X-pbJWKmwi0",
-              "platform": "youtube",
-              "title": "Build & Sell with Codex (5+ Hour Course)",
-              "summary": "My FREE Resources: FREE First Client SOP: My playbook for growing a $1M AI agency: Karpathy LLM Wiki: Second YouTube channel: My …",
-              "url": "https://www.youtube.com/watch?v=X-pbJWKmwi0",
-              "thumbnail": "https://i.ytimg.com/vi/X-pbJWKmwi0/maxresdefault.jpg",
-              "channel": "Nate Herk | AI Automation",
-              "subscribers": 0,
-              "views": 92461,
-              "duration": "5:10:40",
-              "max_height": 1080,
-              "published_at": "2026-09-21T20:31:48+08:00"
-            }
-          ]
-        },
-        "bilibili_recent_30d": {
-          "label": "B站：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "bilibili:BV1CMtR6YEj4",
-              "platform": "bilibili",
-              "title": "当我用豆包工作agent做个背单词游戏",
-              "summary": "【小白debug】讲解 AI 工具实战应用，围绕「当我用豆包工作agent做个背单词游戏」展示操作步骤与使用技巧。",
-              "url": "https://www.bilibili.com/video/BV1CMtR6YEj4",
-              "thumbnail": "video-thumbs/bilibili/BV1CMtR6YEj4.jpg",
-              "channel": "小白debug",
-              "subscribers": 0,
-              "views": 1007849,
-              "duration": "6:41",
-              "max_height": 720,
-              "published_at": "2026-09-05T12:05:00+08:00"
-            },
-            {
-              "id": "bilibili:BV1nPY46cEWA",
-              "platform": "bilibili",
-              "title": "这19年iPhone变化这么大？？当我用豆包工作做了一个在线博物馆【附AI教程】",
-              "summary": "苹果发布会马上就要开始拉，出发前这两天把从2007年初代iPhone到现在的19年产品历史，做成了一座能逛、能投票、还能直接拉两代机型对比的网页博物馆。 整个项目基本都是用豆包工作做的，从网页、历代产品图，到后面的折叠屏概念广告，一路做一路返工。中间也没少翻…",
-              "url": "https://www.bilibili.com/video/BV1nPY46cEWA",
-              "thumbnail": "video-thumbs/bilibili/BV1nPY46cEWA.jpg",
-              "channel": "在下小苏",
-              "subscribers": 0,
-              "views": 352905,
-              "duration": "",
-              "max_height": 720,
-              "published_at": "2026-09-09T17:21:43+08:00"
-            },
-            {
-              "id": "bilibili:BV1Zeew64Eq5",
-              "platform": "bilibili",
-              "title": "就这样，我开始用豆包工作赚钱了！全流程攻略！",
-              "summary": "最近用了一个月的豆包工作，选题，拍摄，复盘的活它都能帮我做，不到下班时间我就干完一天的活？！如果你也想学一下怎么用豆包工作早点下班，这期视频跟着我，手把手教你玩透豆包工作，打通工作全流程。轻松实现早下班！",
-              "url": "https://www.bilibili.com/video/BV1Zeew64Eq5",
-              "thumbnail": "video-thumbs/bilibili/BV1Zeew64Eq5.jpg",
-              "channel": "科技宅小明",
-              "subscribers": 0,
-              "views": 251753,
-              "duration": "12:59",
-              "max_height": 720,
-              "published_at": "2026-09-16T17:20:29+08:00"
-            }
-          ]
-        }
-      }
     }
   ],
-  "updated_at": "2026-12-03T00:00:36.219583+08:00"
+  "updated_at": "2026-12-04T04:30:07.556337+08:00"
 }
