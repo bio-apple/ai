@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:33:47.512166+08:00",
+  "updated_at": "2026-12-04T12:51:24.772448+08:00",
   "date": "2026-12-04",
   "cadence": "daily",
   "window_hours": 168,
@@ -14,6 +14,60 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "def8fc7d9be7",
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "url": "https://www.qbitai.com/2026/12/514926.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-04T11:57:24+08:00"
+    },
+    {
+      "id": "e374fecbbafc",
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "summary": "许华哲创业最新交卷",
+      "url": "https://www.qbitai.com/2026/12/514914.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-04T11:23:36+08:00"
+    },
+    {
+      "id": "490cd42427d1",
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "summary": "让认知与“感知行动”高效协作",
+      "url": "https://www.qbitai.com/2026/12/514888.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-04T09:39:44+08:00"
+    },
+    {
+      "id": "dbb2285f26a4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-04T08:00:00+08:00"
+    },
+    {
+      "id": "c42ad53669c7",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs …",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "source": "NVIDIA AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-04T07:53:06+08:00"
+    },
+    {
+      "id": "28e8020381b2",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at…",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "source": "NVIDIA AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-04T07:41:53+08:00"
+    },
     {
       "id": "cc1f9018dde7",
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -31,6 +85,15 @@
       "source": "NVIDIA AI",
       "category": "行业新闻",
       "published_at": "2026-12-04T01:43:50+08:00"
+    },
+    {
+      "id": "37e2b0d2c2bf",
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-04T01:00:00+08:00"
     },
     {
       "id": "2823d63cdd31",
@@ -60,6 +123,33 @@
       "published_at": "2026-12-03T22:00:00+08:00"
     },
     {
+      "id": "7269235ed2cd",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-03T22:00:00+08:00"
+    },
+    {
+      "id": "7d7be1632475",
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "summary": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "url": "https://www.qbitai.com/2026/12/514860.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-03T21:41:53+08:00"
+    },
+    {
+      "id": "06bbda4d4c78",
+      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+      "summary": "奇点真的存在",
+      "url": "https://www.qbitai.com/2026/12/514845.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-03T21:39:44+08:00"
+    },
+    {
       "id": "ec02305e0a9f",
       "title": "How we measure alignment",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and wh…",
@@ -69,22 +159,13 @@
       "published_at": "2026-12-03T20:00:00+08:00"
     },
     {
-      "id": "c69e3aa74992",
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "summary": "AI数据行业的游戏规则变了",
-      "url": "https://www.qbitai.com/2026/12/514545.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-03T14:41:33+08:00"
-    },
-    {
-      "id": "ee6e2de4b0b6",
-      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-      "summary": "魏牌迈向全动力布局",
-      "url": "https://www.qbitai.com/2026/12/514540.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-03T14:05:26+08:00"
+      "id": "66a22631f353",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-03T16:00:00+08:00"
     },
     {
       "id": "89c5d2b005a4",
@@ -96,22 +177,49 @@
       "published_at": "2026-12-03T13:01:31+08:00"
     },
     {
-      "id": "4edb720a3243",
-      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-      "summary": "跻身300B量级第一梯队",
-      "url": "https://www.qbitai.com/2026/12/514531.html",
-      "source": "量子位",
+      "id": "52b056092bd1",
+      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how langua…",
+      "url": "https://arxiv.org/abs/2612.02471",
+      "source": "arXiv cs.AI",
       "category": "开源项目",
-      "published_at": "2026-12-03T12:59:37+08:00"
+      "published_at": "2026-12-03T13:00:00+08:00"
     },
     {
-      "id": "5a42bf573ffe",
-      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
-      "url": "https://www.qbitai.com/2026/12/514527.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-03T10:25:05+08:00"
+      "id": "7191a56825b2",
+      "title": "A possible path towards intelligence",
+      "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts …",
+      "url": "https://arxiv.org/abs/2612.02533",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-03T13:00:00+08:00"
+    },
+    {
+      "id": "4cb3ea124cec",
+      "title": "Language models as blind estimators of real-world health data",
+      "summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test rec…",
+      "url": "https://arxiv.org/abs/2612.02538",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-03T13:00:00+08:00"
+    },
+    {
+      "id": "a5aeccc31464",
+      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+      "summary": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the …",
+      "url": "https://arxiv.org/abs/2612.02543",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-03T13:00:00+08:00"
+    },
+    {
+      "id": "21a9f7417293",
+      "title": "Multimodal AI Detection In Two Words",
+      "summary": "arXiv:2612.02621v1 Announce Type: new Abstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, m…",
+      "url": "https://arxiv.org/abs/2612.02621",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-03T13:00:00+08:00"
     },
     {
       "id": "4f4cd8230eaa",
@@ -150,33 +258,6 @@
       "published_at": "2026-12-02T23:06:47+08:00"
     },
     {
-      "id": "b017f4cf0e8b",
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
-      "url": "https://www.qbitai.com/2026/12/514522.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-02T21:14:04+08:00"
-    },
-    {
-      "id": "bf6d309d265a",
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC W…",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "source": "NVIDIA AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-02T09:19:00+08:00"
-    },
-    {
-      "id": "a7ba952ed867",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-02T09:05:00+08:00"
-    },
-    {
       "id": "d477ee79a8a9",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "summary": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -186,40 +267,14 @@
       "published_at": "2026-12-02T08:00:00+08:00"
     },
     {
-      "id": "5633b5e86b83",
-      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening …",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-      "source": "NVIDIA AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-02T07:13:57+08:00"
-    },
-    {
-      "id": "5568840391b0",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-02T01:01:46+08:00"
-    },
-    {
-      "id": "64c64f6e043c",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "category": "学术论文",
-      "published_at": "2026-12-02T00:58:29+08:00"
-    },
-    {
-      "id": "9481c9bad7bc",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "source": "Hugging Face",
+      "id": "45c1bbf9abb4",
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "summary": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "source": "量子位",
       "category": "开源项目",
-      "published_at": "2026-12-01T23:50:26+08:00"
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "83a0658b69c4",
@@ -257,16 +312,6 @@
       "source": "Google AI",
       "category": "新模型发布",
       "published_at": "2026-11-30T23:00:00+08:00"
-    },
-    {
-      "id": "19a28b8c40cc",
-      "title": "马斯克围观“Claude攻破RSA”，反转了",
-      "summary": "马斯克围观“Claude攻破RSA”，反转了",
-      "url": "https://www.qbitai.com/2026/11/513838.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-11-30T00:00:00+08:00",
-      "window_hours": 720
     },
     {
       "id": "25cd82e65ef5",
@@ -344,13 +389,13 @@
         "window_hours": 720
       },
       {
-        "id": "19a28b8c40cc",
-        "title": "马斯克围观“Claude攻破RSA”，反转了",
-        "summary": "马斯克围观“Claude攻破RSA”，反转了",
-        "url": "https://www.qbitai.com/2026/11/513838.html",
+        "id": "45c1bbf9abb4",
+        "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+        "summary": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+        "url": "https://www.qbitai.com/2026/12/514331.html",
         "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-11-30T00:00:00+08:00",
+        "category": "开源项目",
+        "published_at": "2026-12-02T00:00:00+08:00",
         "window_hours": 720
       }
     ]
