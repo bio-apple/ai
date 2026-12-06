@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:53:15.019800+08:00",
+  "updated_at": "2026-12-06T20:41:45.354649+08:00",
   "date": "2026-12-06",
   "cadence": "daily",
   "window_hours": 168,
@@ -14,6 +14,24 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "d2969712c869",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "summary": "Agent框架也有苦涩的教训",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-06T12:13:24+08:00"
+    },
+    {
+      "id": "71174e4ef883",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "summary": "皮衣换成了夹克，没变的是面临的危机。",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-06T12:01:42+08:00"
+    },
     {
       "id": "41fc9f5eef6a",
       "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -42,15 +60,6 @@
       "published_at": "2026-12-05T17:13:19+08:00"
     },
     {
-      "id": "a3523a556e68",
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "summary": "两条技术路线，寻找四维空间的反例",
-      "url": "https://www.qbitai.com/2026/12/515507.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-05T17:05:18+08:00"
-    },
-    {
       "id": "819f28e69b8a",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
@@ -58,15 +67,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-05T17:00:00+08:00"
-    },
-    {
-      "id": "de945fa65a8a",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
-      "url": "https://www.qbitai.com/2026/12/515458.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-05T15:43:14+08:00"
     },
     {
       "id": "9d2088865661",
@@ -222,6 +222,24 @@
       "published_at": "2026-12-02T23:06:47+08:00"
     },
     {
+      "id": "5568840391b0",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-02T01:01:46+08:00"
+    },
+    {
+      "id": "64c64f6e043c",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "学术论文",
+      "published_at": "2026-12-02T00:58:29+08:00"
+    },
+    {
       "id": "792c999d46c6",
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
       "summary": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
@@ -289,13 +307,13 @@
       "published_at": "2026-11-30T23:00:00+08:00"
     },
     {
-      "id": "25cd82e65ef5",
-      "title": "腾讯AI赛马：WorkBuddy已立",
-      "summary": "腾讯AI赛马：WorkBuddy已立",
-      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "id": "19a28b8c40cc",
+      "title": "马斯克围观“Claude攻破RSA”，反转了",
+      "summary": "马斯克围观“Claude攻破RSA”，反转了",
+      "url": "https://www.qbitai.com/2026/11/513838.html",
       "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-11-29T00:00:00+08:00",
+      "category": "新模型发布",
+      "published_at": "2026-11-30T00:00:00+08:00",
       "window_hours": 720
     }
   ],
@@ -311,16 +329,6 @@
         "source": "量子位",
         "category": "新模型发布",
         "published_at": "2026-12-01T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "25cd82e65ef5",
-        "title": "腾讯AI赛马：WorkBuddy已立",
-        "summary": "腾讯AI赛马：WorkBuddy已立",
-        "url": "https://www.qbitai.com/2026/11/513721.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-11-29T00:00:00+08:00",
         "window_hours": 720
       },
       {
@@ -351,6 +359,16 @@
         "source": "量子位",
         "category": "新工具上线",
         "published_at": "2026-12-01T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "19a28b8c40cc",
+        "title": "马斯克围观“Claude攻破RSA”，反转了",
+        "summary": "马斯克围观“Claude攻破RSA”，反转了",
+        "url": "https://www.qbitai.com/2026/11/513838.html",
+        "source": "量子位",
+        "category": "新模型发布",
+        "published_at": "2026-11-30T00:00:00+08:00",
         "window_hours": 720
       }
     ]
