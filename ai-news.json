@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:00:20.284902+08:00",
+  "updated_at": "2026-12-07T22:19:11.152809+08:00",
   "date": "2026-12-07",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,49 +15,94 @@
   },
   "items": [
     {
-      "id": "d2969712c869",
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "summary": "Agent框架也有苦涩的教训",
-      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "id": "18cd3fb0e4dd",
+      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+      "summary": "20万用户验证、覆盖29省招录库",
+      "url": "https://www.qbitai.com/2026/12/515849.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-07T18:21:18+08:00"
+    },
+    {
+      "id": "6fab677482ae",
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+      "url": "https://www.qbitai.com/2026/12/515845.html",
       "source": "量子位",
       "category": "开源项目",
-      "published_at": "2026-12-06T12:13:24+08:00"
+      "published_at": "2026-12-07T17:22:45+08:00"
     },
     {
-      "id": "71174e4ef883",
-      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-      "summary": "皮衣换成了夹克，没变的是面临的危机。",
-      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "id": "0df766f50b80",
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+      "url": "https://www.qbitai.com/2026/12/515814.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-06T12:01:42+08:00"
+      "published_at": "2026-12-07T16:03:39+08:00"
     },
     {
-      "id": "41fc9f5eef6a",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "summary": "循环放进编码器，真的更有用吗？",
-      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "id": "9d8c0b3624c2",
+      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+      "summary": "算力基础设施发展迎来基于RSI的第三次跃迁",
+      "url": "https://www.qbitai.com/2026/12/515803.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-05T17:22:59+08:00"
+      "published_at": "2026-12-07T15:47:59+08:00"
     },
     {
-      "id": "5e637bc432df",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "summary": "Anthropic公开历代Claude训练底牌",
-      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "id": "3b30009f58b6",
+      "title": "就在周三！MEET2027就要来了！",
+      "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+      "url": "https://www.qbitai.com/2026/12/515731.html",
       "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-05T17:19:34+08:00"
+      "category": "中文资讯",
+      "published_at": "2026-12-07T15:26:50+08:00"
     },
     {
-      "id": "978c38b9bdf2",
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "summary": "1999年，Agent就得有记忆了",
-      "url": "https://www.qbitai.com/2026/12/515519.html",
-      "source": "量子位",
-      "category": "学术论文",
-      "published_at": "2026-12-05T17:13:19+08:00"
+      "id": "5a0e934a8430",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and us…",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-07T13:00:00+08:00"
+    },
+    {
+      "id": "ce96d387f385",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four pro…",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-07T13:00:00+08:00"
+    },
+    {
+      "id": "b9b8f94e0c93",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root cau…",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-07T13:00:00+08:00"
+    },
+    {
+      "id": "41199a7d1882",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into …",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-07T13:00:00+08:00"
+    },
+    {
+      "id": "d5677cb17efc",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the obs…",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-07T13:00:00+08:00"
     },
     {
       "id": "819f28e69b8a",
@@ -76,6 +121,16 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-05T00:00:00+08:00"
+    },
+    {
+      "id": "de945fa65a8a",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "summary": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-05T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "294380d1fa5d",
@@ -305,16 +360,6 @@
       "source": "Google AI",
       "category": "新模型发布",
       "published_at": "2026-11-30T23:00:00+08:00"
-    },
-    {
-      "id": "19a28b8c40cc",
-      "title": "马斯克围观“Claude攻破RSA”，反转了",
-      "summary": "马斯克围观“Claude攻破RSA”，反转了",
-      "url": "https://www.qbitai.com/2026/11/513838.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-11-30T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -362,13 +407,13 @@
         "window_hours": 720
       },
       {
-        "id": "19a28b8c40cc",
-        "title": "马斯克围观“Claude攻破RSA”，反转了",
-        "summary": "马斯克围观“Claude攻破RSA”，反转了",
-        "url": "https://www.qbitai.com/2026/11/513838.html",
+        "id": "de945fa65a8a",
+        "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+        "summary": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+        "url": "https://www.qbitai.com/2026/12/515458.html",
         "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-11-30T00:00:00+08:00",
+        "category": "开源项目",
+        "published_at": "2026-12-05T00:00:00+08:00",
         "window_hours": 720
       }
     ]
