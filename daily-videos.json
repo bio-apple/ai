@@ -240,9 +240,144 @@
     "youtube:YktjG7JMYI8",
     "youtube:OUbEeJOxjyw",
     "youtube:yP1itqkFJEY",
-    "bilibili:BV1erypzUEnw"
+    "bilibili:BV1erypzUEnw",
+    "bilibili:BV1sbWJ6tEks",
+    "bilibili:BV1mWyBzjEgc"
   ],
   "batches": [
+    {
+      "date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "criteria": {
+        "search_sources": [
+          "youtube",
+          "bilibili"
+        ],
+        "platform_total_cap": 3,
+        "video_categories": {
+          "youtube_recent_30d": {
+            "label": "YouTube：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          },
+          "bilibili_recent_30d": {
+            "label": "B站：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          }
+        }
+      },
+      "categories": {
+        "youtube_recent_30d": {
+          "label": "YouTube：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "youtube:OUbEeJOxjyw",
+              "platform": "youtube",
+              "title": "Give Me 13 Minutes and I'll Make You Disgustingly Good With Claude",
+              "summary": "Master Claude Code in 45 Days + all my resources",
+              "url": "https://www.youtube.com/watch?v=OUbEeJOxjyw",
+              "thumbnail": "https://i.ytimg.com/vi/OUbEeJOxjyw/maxresdefault.jpg",
+              "channel": "Duncan Rogoff | Learn Claude Code",
+              "subscribers": 0,
+              "views": 1602201,
+              "duration": "12:31",
+              "max_height": 1080,
+              "published_at": "2026-11-16T00:00:11+08:00"
+            },
+            {
+              "id": "youtube:yP1itqkFJEY",
+              "platform": "youtube",
+              "title": "How to Use Gemini for business",
+              "summary": "Learn how to use Gemini for your business in this step-by-step tutorial for beginners",
+              "url": "https://www.youtube.com/watch?v=yP1itqkFJEY",
+              "thumbnail": "https://i.ytimg.com/vi/yP1itqkFJEY/maxresdefault.jpg",
+              "channel": "Kevin Stratvert",
+              "subscribers": 0,
+              "views": 1389832,
+              "duration": "8:52",
+              "max_height": 1080,
+              "published_at": "2026-12-02T06:11:03+08:00"
+            },
+            {
+              "id": "youtube:ajfQWhGQGLE",
+              "platform": "youtube",
+              "title": "Codex & AI Coding Agents - Learn Agentic Coding",
+              "summary": "Learn agentic coding with AI coding agents such as Codex: prompting, plan mode, skills, testing, Git, secrets, permissions and MC…",
+              "url": "https://www.youtube.com/watch?v=ajfQWhGQGLE",
+              "thumbnail": "https://i.ytimg.com/vi/ajfQWhGQGLE/maxresdefault.jpg",
+              "channel": "freeCodeCamp.org",
+              "subscribers": 0,
+              "views": 223676,
+              "duration": "1:50:44",
+              "max_height": 1080,
+              "published_at": "2026-11-10T20:00:39+08:00"
+            }
+          ]
+        },
+        "bilibili_recent_30d": {
+          "label": "B站：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "bilibili:BV1erypzUEnw",
+              "platform": "bilibili",
+              "title": "【豆包工作翻车急救2026最新版】：别再被AI糊弄了！豆包工作Agent教程：10 个真实翻车现场逐个修，全程干货无废话，少走 99% 的弯路，看完自己就会排错",
+              "summary": "这可能是 B 站最全的豆包工作（AI Agent）免费教程。咱们把付费课做成了免费合集，感谢观众大老爷的硬币，有喜欢的也顺手一键三连，评论「豆包工作」领全套资料。我花整整一周，逐一盘点翻车现场的原因。从写清口径、管住文件、控制权限，到把步骤固化成技能、最后用…",
+              "url": "https://www.bilibili.com/video/BV1erypzUEnw",
+              "thumbnail": "video-thumbs/bilibili/BV1erypzUEnw.jpg",
+              "channel": "AI教程研究所",
+              "subscribers": 0,
+              "views": 917715,
+              "duration": "2:10",
+              "max_height": 720,
+              "published_at": "2026-11-20T20:17:49+08:00"
+            },
+            {
+              "id": "bilibili:BV1sbWJ6tEks",
+              "platform": "bilibili",
+              "title": "豆包工作agent玩明白，只看这期就够了！10节AI付费课全公开，建议收藏",
+              "summary": "这可能是B站最全的豆包工作免费教程。咱们把付费课程做成了免费课程，有喜欢的也可以一键三连。 评论“蓝皮书”领取全套资料 零基础也能快速上手的agent实战，每一步都带实操。你不需要任何基础，跟着点就行，让AI给自己提效！",
+              "url": "https://www.bilibili.com/video/BV1sbWJ6tEks",
+              "thumbnail": "video-thumbs/bilibili/BV1sbWJ6tEks.jpg",
+              "channel": "豆包工作教程全套",
+              "subscribers": 0,
+              "views": 568200,
+              "duration": "31:59",
+              "max_height": 720,
+              "published_at": "2026-11-09T11:00:00+08:00"
+            },
+            {
+              "id": "bilibili:BV1mWyBzjEgc",
+              "platform": "bilibili",
+              "title": "AI出现之后，我就是这样做视频的......",
+              "summary": "宝子们都在用什么ai agent呢？大家觉得豆包工作好用？欢迎在评论区说一下哦~",
+              "url": "https://www.bilibili.com/video/BV1mWyBzjEgc",
+              "thumbnail": "video-thumbs/bilibili/BV1mWyBzjEgc.jpg",
+              "channel": "科技晨Pro",
+              "subscribers": 0,
+              "views": 510880,
+              "duration": "10:34",
+              "max_height": 720,
+              "published_at": "2026-11-25T18:00:00+08:00"
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-06",
       "timezone": "Asia/Shanghai",
@@ -7618,140 +7753,7 @@
           ]
         }
       }
-    },
-    {
-      "date": "2026-10-07",
-      "timezone": "Asia/Shanghai",
-      "criteria": {
-        "search_sources": [
-          "youtube",
-          "bilibili"
-        ],
-        "platform_total_cap": 3,
-        "video_categories": {
-          "youtube_recent_30d": {
-            "label": "YouTube：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          },
-          "bilibili_recent_30d": {
-            "label": "B站：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          }
-        }
-      },
-      "categories": {
-        "youtube_recent_30d": {
-          "label": "YouTube：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "youtube:ifz8NGHuHtY",
-              "platform": "youtube",
-              "title": "28 Insane Things Astra Can Do (2 Hour Course)",
-              "summary": "Codex + GPT-6 Astra: The Complete Guide (28 Things You Need to Know) Here is the Codex Complete Guide in Written format: 00:00 In…",
-              "url": "https://www.youtube.com/watch?v=ifz8NGHuHtY",
-              "thumbnail": "https://i.ytimg.com/vi/ifz8NGHuHtY/maxresdefault.jpg",
-              "channel": "Riley Brown",
-              "subscribers": 0,
-              "views": 269001,
-              "duration": "1:54:47",
-              "max_height": 1080,
-              "published_at": "2026-09-14T21:00:30+08:00"
-            },
-            {
-              "id": "youtube:U-rsvXds9ck",
-              "platform": "youtube",
-              "title": "Deepseek did it again...",
-              "summary": "Check out MindsHub: Join My Newsletter for Regular AI Updates 👇🏼 My Links 🔗 👉🏻 X: 👉🏻 Forward Future X: 👉🏻 Instagram: 👉🏻 Discord: …",
-              "url": "https://www.youtube.com/watch?v=U-rsvXds9ck",
-              "thumbnail": "https://i.ytimg.com/vi/U-rsvXds9ck/maxresdefault.jpg",
-              "channel": "Matthew Berman",
-              "subscribers": 0,
-              "views": 261626,
-              "duration": "16:39",
-              "max_height": 1080,
-              "published_at": "2026-09-12T03:01:56+08:00"
-            },
-            {
-              "id": "youtube:o3CX_Y59_74",
-              "platform": "youtube",
-              "title": "OpenAI Codex Crash Course – Build & Deploy Apps with Autonomous AI",
-              "summary": "Learn the core fundamentals of OpenAI Codex, from setting up scheduled automations and custom skills to mastering Plan and Go mod…",
-              "url": "https://www.youtube.com/watch?v=o3CX_Y59_74",
-              "thumbnail": "https://i.ytimg.com/vi/o3CX_Y59_74/maxresdefault.jpg",
-              "channel": "freeCodeCamp.org",
-              "subscribers": 0,
-              "views": 155003,
-              "duration": "41:19",
-              "max_height": 1080,
-              "published_at": "2026-09-10T23:04:22+08:00"
-            }
-          ]
-        },
-        "bilibili_recent_30d": {
-          "label": "B站：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "bilibili:BV1nPY46cEWA",
-              "platform": "bilibili",
-              "title": "这19年iPhone变化这么大？？当我用豆包工作做了一个在线博物馆【附AI教程】",
-              "summary": "苹果发布会马上就要开始拉，出发前这两天把从2007年初代iPhone到现在的19年产品历史，做成了一座能逛、能投票、还能直接拉两代机型对比的网页博物馆。 整个项目基本都是用豆包工作做的，从网页、历代产品图，到后面的折叠屏概念广告，一路做一路返工。中间也没少翻…",
-              "url": "https://www.bilibili.com/video/BV1nPY46cEWA",
-              "thumbnail": "video-thumbs/bilibili/BV1nPY46cEWA.jpg",
-              "channel": "在下小苏",
-              "subscribers": 0,
-              "views": 353203,
-              "duration": "",
-              "max_height": 720,
-              "published_at": "2026-09-09T17:21:43+08:00"
-            },
-            {
-              "id": "bilibili:BV1Zeew64Eq5",
-              "platform": "bilibili",
-              "title": "就这样，我开始用豆包工作赚钱了！全流程攻略！",
-              "summary": "最近用了一个月的豆包工作，选题，拍摄，复盘的活它都能帮我做，不到下班时间我就干完一天的活？！如果你也想学一下怎么用豆包工作早点下班，这期视频跟着我，手把手教你玩透豆包工作，打通工作全流程。轻松实现早下班！",
-              "url": "https://www.bilibili.com/video/BV1Zeew64Eq5",
-              "thumbnail": "video-thumbs/bilibili/BV1Zeew64Eq5.jpg",
-              "channel": "科技宅小明",
-              "subscribers": 0,
-              "views": 253943,
-              "duration": "12:59",
-              "max_height": 720,
-              "published_at": "2026-09-16T17:20:29+08:00"
-            },
-            {
-              "id": "bilibili:BV1GPbW6fE56",
-              "platform": "bilibili",
-              "title": "【保姆级教程】打工人必看，10分钟精通豆包工作！",
-              "summary": "这是一期豆包工作的新手入门教程 10分钟让你从小白变大神！",
-              "url": "https://www.bilibili.com/video/BV1GPbW6fE56",
-              "thumbnail": "video-thumbs/bilibili/BV1GPbW6fE56.jpg",
-              "channel": "直男山禾",
-              "subscribers": 0,
-              "views": 203580,
-              "duration": "10:24",
-              "max_height": 720,
-              "published_at": "2026-09-07T09:30:00+08:00"
-            }
-          ]
-        }
-      }
     }
   ],
-  "updated_at": "2026-12-06T09:35:29.290089+08:00"
+  "updated_at": "2026-12-07T09:49:24.295006+08:00"
 }
