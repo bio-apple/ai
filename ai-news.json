@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:29:46.417293+08:00",
+  "updated_at": "2026-12-08T22:57:50.459518+08:00",
   "date": "2026-12-08",
   "cadence": "daily",
   "window_hours": 168,
@@ -14,6 +14,42 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "71ac3d06f1d2",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "summary": "就在明天，不见不散！",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-08T18:33:26+08:00"
+    },
+    {
+      "id": "cd6cb2a72245",
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "summary": "守护从终端到边缘的核心数据资产",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-08T16:12:21+08:00"
+    },
+    {
+      "id": "148bcaa6503c",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "summary": "87美元搓出复杂3D大作",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-08T13:59:40+08:00"
+    },
+    {
+      "id": "9d8294588bf0",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-08T13:00:00+08:00"
+    },
     {
       "id": "c52c54c43db9",
       "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
@@ -33,31 +69,13 @@
       "published_at": "2026-12-08T10:51:50+08:00"
     },
     {
-      "id": "e0a193af4ecb",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-      "url": "https://www.qbitai.com/2026/12/515914.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-08T10:50:12+08:00"
-    },
-    {
-      "id": "31783ca20e94",
-      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-      "url": "https://www.qbitai.com/2026/12/515904.html",
-      "source": "量子位",
-      "category": "行业新闻",
-      "published_at": "2026-12-08T10:39:47+08:00"
-    },
-    {
-      "id": "7bf2a1eda3fa",
-      "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
-      "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
-      "url": "https://www.qbitai.com/2026/12/515899.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-08T10:34:04+08:00"
+      "id": "58b934a41ffd",
+      "title": "Post-quantum SSH on the Hub",
+      "summary": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-08T08:00:00+08:00"
     },
     {
       "id": "9dc88386aad0",
@@ -130,6 +148,16 @@
       "url": "https://www.qbitai.com/2026/12/515458.html",
       "source": "量子位",
       "category": "开源项目",
+      "published_at": "2026-12-05T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "41fc9f5eef6a",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "summary": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "source": "量子位",
+      "category": "中文资讯",
       "published_at": "2026-12-05T00:00:00+08:00",
       "window_hours": 720
     },
@@ -215,15 +243,6 @@
       "published_at": "2026-12-03T23:55:32+08:00"
     },
     {
-      "id": "cf4c73d79350",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-03T22:00:00+08:00"
-    },
-    {
       "id": "7269235ed2cd",
       "title": "3 Gemini holiday trends — and prompts to try",
       "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
@@ -242,13 +261,22 @@
       "published_at": "2026-12-03T20:00:00+08:00"
     },
     {
-      "id": "89c5d2b005a4",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-03T13:01:31+08:00"
+      "id": "5568840391b0",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-02T01:01:46+08:00"
+    },
+    {
+      "id": "64c64f6e043c",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "学术论文",
+      "published_at": "2026-12-02T00:58:29+08:00"
     },
     {
       "id": "792c999d46c6",
@@ -268,16 +296,6 @@
       "source": "量子位",
       "category": "开源项目",
       "published_at": "2026-12-02T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "492bc18c8a32",
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "summary": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "url": "https://www.qbitai.com/2026/12/514193.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-01T00:00:00+08:00",
       "window_hours": 720
     }
   ],
@@ -326,13 +344,13 @@
         "window_hours": 720
       },
       {
-        "id": "492bc18c8a32",
-        "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-        "summary": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-        "url": "https://www.qbitai.com/2026/12/514193.html",
+        "id": "41fc9f5eef6a",
+        "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+        "summary": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+        "url": "https://www.qbitai.com/2026/12/515552.html",
         "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-12-01T00:00:00+08:00",
+        "category": "中文资讯",
+        "published_at": "2026-12-05T00:00:00+08:00",
         "window_hours": 720
       }
     ]
