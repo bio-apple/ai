@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T22:19:11.152809+08:00",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-08T13:29:46.417293+08:00",
+  "date": "2026-12-08",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,94 +15,95 @@
   },
   "items": [
     {
-      "id": "18cd3fb0e4dd",
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "summary": "20万用户验证、覆盖29省招录库",
-      "url": "https://www.qbitai.com/2026/12/515849.html",
+      "id": "c52c54c43db9",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-07T18:21:18+08:00"
+      "published_at": "2026-12-08T10:58:28+08:00"
     },
     {
-      "id": "6fab677482ae",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-      "url": "https://www.qbitai.com/2026/12/515845.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-07T17:22:45+08:00"
-    },
-    {
-      "id": "0df766f50b80",
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-      "url": "https://www.qbitai.com/2026/12/515814.html",
+      "id": "f1f8b4c564d8",
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "summary": "45秒直出、70个全模态参考",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-07T16:03:39+08:00"
+      "published_at": "2026-12-08T10:51:50+08:00"
     },
     {
-      "id": "9d8c0b3624c2",
-      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-      "summary": "算力基础设施发展迎来基于RSI的第三次跃迁",
-      "url": "https://www.qbitai.com/2026/12/515803.html",
+      "id": "e0a193af4ecb",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
       "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-07T15:47:59+08:00"
-    },
-    {
-      "id": "3b30009f58b6",
-      "title": "就在周三！MEET2027就要来了！",
-      "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
-      "url": "https://www.qbitai.com/2026/12/515731.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-07T15:26:50+08:00"
-    },
-    {
-      "id": "5a0e934a8430",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and us…",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "source": "arXiv cs.AI",
       "category": "新工具上线",
-      "published_at": "2026-12-07T13:00:00+08:00"
+      "published_at": "2026-12-08T10:50:12+08:00"
     },
     {
-      "id": "ce96d387f385",
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four pro…",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-07T13:00:00+08:00"
+      "id": "31783ca20e94",
+      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+      "url": "https://www.qbitai.com/2026/12/515904.html",
+      "source": "量子位",
+      "category": "行业新闻",
+      "published_at": "2026-12-08T10:39:47+08:00"
     },
     {
-      "id": "b9b8f94e0c93",
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root cau…",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-07T13:00:00+08:00"
+      "id": "7bf2a1eda3fa",
+      "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+      "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+      "url": "https://www.qbitai.com/2026/12/515899.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-08T10:34:04+08:00"
     },
     {
-      "id": "41199a7d1882",
-      "title": "OwnPI: Your Own Principal Investigator",
-      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into …",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-07T13:00:00+08:00"
+      "id": "9dc88386aad0",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factor…",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "source": "NVIDIA AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-08T07:05:46+08:00"
     },
     {
-      "id": "d5677cb17efc",
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the obs…",
-      "url": "https://arxiv.org/abs/2612.06345",
-      "source": "arXiv cs.AI",
+      "id": "f54128ca3bfc",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDI…",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-08T06:09:17+08:00"
+    },
+    {
+      "id": "be4a6b22ba43",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-08T02:00:00+08:00"
+    },
+    {
+      "id": "40bcf391c440",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
       "category": "开源项目",
-      "published_at": "2026-12-07T13:00:00+08:00"
+      "published_at": "2026-12-07T08:00:00+08:00"
+    },
+    {
+      "id": "d2969712c869",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "summary": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-06T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "819f28e69b8a",
@@ -205,15 +206,6 @@
       "published_at": "2026-12-04T01:00:00+08:00"
     },
     {
-      "id": "2823d63cdd31",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakt…",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-04T00:00:33+08:00"
-    },
-    {
       "id": "c794660dc50f",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -259,42 +251,6 @@
       "published_at": "2026-12-03T13:01:31+08:00"
     },
     {
-      "id": "4f4cd8230eaa",
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to cri…",
-      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-03T05:58:18+08:00"
-    },
-    {
-      "id": "1892b127ca8e",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-02T23:06:47+08:00"
-    },
-    {
-      "id": "5568840391b0",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-02T01:01:46+08:00"
-    },
-    {
-      "id": "64c64f6e043c",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "category": "学术论文",
-      "published_at": "2026-12-02T00:58:29+08:00"
-    },
-    {
       "id": "792c999d46c6",
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
       "summary": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
@@ -315,34 +271,6 @@
       "window_hours": 720
     },
     {
-      "id": "83a0658b69c4",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microso…",
-      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-      "source": "Microsoft AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-01T01:00:54+08:00"
-    },
-    {
-      "id": "8aca65860ea3",
-      "title": "How agents are reshaping software engineering",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-01T01:00:00+08:00"
-    },
-    {
-      "id": "4fca3bdd09dd",
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "summary": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "url": "https://www.qbitai.com/2026/12/514115.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-01T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
       "id": "492bc18c8a32",
       "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
       "summary": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
@@ -351,31 +279,12 @@
       "category": "新工具上线",
       "published_at": "2026-12-01T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "35b69391322d",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google AI",
-      "category": "新模型发布",
-      "published_at": "2026-11-30T23:00:00+08:00"
     }
   ],
   "qbitai_hot": {
     "url": "https://www.qbitai.com/",
     "window_days": 30,
     "items": [
-      {
-        "id": "4fca3bdd09dd",
-        "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-        "summary": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-        "url": "https://www.qbitai.com/2026/12/514115.html",
-        "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-12-01T00:00:00+08:00",
-        "window_hours": 720
-      },
       {
         "id": "792c999d46c6",
         "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
@@ -397,13 +306,13 @@
         "window_hours": 720
       },
       {
-        "id": "492bc18c8a32",
-        "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-        "summary": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-        "url": "https://www.qbitai.com/2026/12/514193.html",
+        "id": "d2969712c869",
+        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "summary": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "url": "https://www.qbitai.com/2026/12/515599.html",
         "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-12-01T00:00:00+08:00",
+        "category": "开源项目",
+        "published_at": "2026-12-06T00:00:00+08:00",
         "window_hours": 720
       },
       {
@@ -414,6 +323,16 @@
         "source": "量子位",
         "category": "开源项目",
         "published_at": "2026-12-05T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "492bc18c8a32",
+        "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+        "summary": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+        "url": "https://www.qbitai.com/2026/12/514193.html",
+        "source": "量子位",
+        "category": "新工具上线",
+        "published_at": "2026-12-01T00:00:00+08:00",
         "window_hours": 720
       }
     ]
