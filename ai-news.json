@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T22:57:50.459518+08:00",
-  "date": "2026-12-08",
+  "updated_at": "2026-12-09T10:13:03.653139+08:00",
+  "date": "2026-12-09",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,78 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "7f54199f24ce",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-09T04:06:21+08:00"
+    },
+    {
+      "id": "32a73805d662",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-09T02:00:00+08:00"
+    },
+    {
+      "id": "6beea8712156",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-09T01:00:00+08:00"
+    },
+    {
+      "id": "2539737451c2",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-09T01:00:00+08:00"
+    },
+    {
+      "id": "f86062a39cd2",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open …",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "source": "NVIDIA AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-09T00:12:03+08:00"
+    },
+    {
+      "id": "409f0cd55d9b",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "summary": "把中国智算实战经验带向全球",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-08T23:42:49+08:00"
+    },
+    {
+      "id": "137d5263da91",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "summary": "站到人与AI第一次交换意图的入口",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-08T23:31:18+08:00"
+    },
+    {
+      "id": "00e8920eed20",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-08T22:20:38+08:00"
+    },
     {
       "id": "71ac3d06f1d2",
       "title": "倒计时1天！明天一起MEET2027！",
@@ -33,6 +105,15 @@
       "published_at": "2026-12-08T16:12:21+08:00"
     },
     {
+      "id": "cc87b25e8611",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-08T16:00:00+08:00"
+    },
+    {
       "id": "148bcaa6503c",
       "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
       "summary": "87美元搓出复杂3D大作",
@@ -49,24 +130,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-08T13:00:00+08:00"
-    },
-    {
-      "id": "c52c54c43db9",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-08T10:58:28+08:00"
-    },
-    {
-      "id": "f1f8b4c564d8",
-      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
-      "summary": "45秒直出、70个全模态参考",
-      "url": "https://www.qbitai.com/2026/12/515917.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-08T10:51:50+08:00"
     },
     {
       "id": "58b934a41ffd",
@@ -171,15 +234,6 @@
       "published_at": "2026-12-04T23:30:06+08:00"
     },
     {
-      "id": "6c7d117aaa8b",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-04T08:00:00+08:00"
-    },
-    {
       "id": "dbb2285f26a4",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -216,15 +270,6 @@
       "published_at": "2026-12-04T02:00:00+08:00"
     },
     {
-      "id": "965a332eb5ef",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC…",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-04T01:43:50+08:00"
-    },
-    {
       "id": "37e2b0d2c2bf",
       "title": "The latest AI news we announced in November 2026",
       "summary": "Here are Google’s latest AI updates from November 2026",
@@ -234,49 +279,14 @@
       "published_at": "2026-12-04T01:00:00+08:00"
     },
     {
-      "id": "c794660dc50f",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face",
-      "category": "新模型发布",
-      "published_at": "2026-12-03T23:55:32+08:00"
-    },
-    {
-      "id": "7269235ed2cd",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-03T22:00:00+08:00"
-    },
-    {
-      "id": "ec02305e0a9f",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and wh…",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-03T20:00:00+08:00"
-    },
-    {
-      "id": "5568840391b0",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-02T01:01:46+08:00"
-    },
-    {
-      "id": "64c64f6e043c",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "category": "学术论文",
-      "published_at": "2026-12-02T00:58:29+08:00"
+      "id": "4e882dc0d985",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "summary": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "792c999d46c6",
@@ -285,16 +295,6 @@
       "url": "https://www.qbitai.com/2026/12/514404.html",
       "source": "量子位",
       "category": "新工具上线",
-      "published_at": "2026-12-02T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "45c1bbf9abb4",
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "summary": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "source": "量子位",
-      "category": "开源项目",
       "published_at": "2026-12-02T00:00:00+08:00",
       "window_hours": 720
     }
@@ -310,16 +310,6 @@
         "url": "https://www.qbitai.com/2026/12/514404.html",
         "source": "量子位",
         "category": "新工具上线",
-        "published_at": "2026-12-02T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "45c1bbf9abb4",
-        "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-        "summary": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-        "url": "https://www.qbitai.com/2026/12/514331.html",
-        "source": "量子位",
-        "category": "开源项目",
         "published_at": "2026-12-02T00:00:00+08:00",
         "window_hours": 720
       },
@@ -351,6 +341,16 @@
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-12-05T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "4e882dc0d985",
+        "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+        "summary": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+        "url": "https://www.qbitai.com/2026/12/514978.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-04T00:00:00+08:00",
         "window_hours": 720
       }
     ]
