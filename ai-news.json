@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T10:13:03.653139+08:00",
-  "date": "2026-12-09",
+  "updated_at": "2026-12-10T01:26:21.472758+08:00",
+  "date": "2026-12-10",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,132 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "ea9365aaf40a",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-10T01:04:49+08:00"
+    },
+    {
+      "id": "3c6f4e392762",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-10T01:00:00+08:00"
+    },
+    {
+      "id": "cb517d005a38",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T00:00:00+08:00"
+    },
+    {
+      "id": "225819438e51",
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+      "url": "https://www.qbitai.com/2026/12/516225.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-09T23:49:30+08:00"
+    },
+    {
+      "id": "40e5b3b576d1",
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "summary": "白菜价满血MiniMax H3",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-09T23:22:15+08:00"
+    },
+    {
+      "id": "079455330fb8",
+      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+      "summary": "技术闭环始终取决于核心业务场景。",
+      "url": "https://www.qbitai.com/2026/12/516191.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-09T18:24:25+08:00"
+    },
+    {
+      "id": "4c72fda9bd24",
+      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+      "summary": "构建智能的前沿，以及用智能去构建的前沿",
+      "url": "https://www.qbitai.com/2026/12/516185.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-09T18:02:40+08:00"
+    },
+    {
+      "id": "bb96d857b9d4",
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+      "url": "https://www.qbitai.com/2026/12/516163.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-09T17:56:30+08:00"
+    },
+    {
+      "id": "610b0155c102",
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing …",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-09T13:00:00+08:00"
+    },
+    {
+      "id": "397b93882283",
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-st…",
+      "url": "https://arxiv.org/abs/2612.11765",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-09T13:00:00+08:00"
+    },
+    {
+      "id": "b82c40f62662",
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires mo…",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-09T13:00:00+08:00"
+    },
+    {
+      "id": "b698096323fe",
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates th…",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-09T13:00:00+08:00"
+    },
+    {
+      "id": "0357812ed795",
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "summary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intentio…",
+      "url": "https://arxiv.org/abs/2612.11820",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-09T13:00:00+08:00"
+    },
+    {
+      "id": "26005cd2c688",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "summary": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "category": "新工具上线",
+      "published_at": "2026-12-09T08:00:00+08:00"
+    },
     {
       "id": "7f54199f24ce",
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -60,24 +186,6 @@
       "published_at": "2026-12-09T00:12:03+08:00"
     },
     {
-      "id": "409f0cd55d9b",
-      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "summary": "把中国智算实战经验带向全球",
-      "url": "https://www.qbitai.com/2026/12/516051.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-08T23:42:49+08:00"
-    },
-    {
-      "id": "137d5263da91",
-      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-      "summary": "站到人与AI第一次交换意图的入口",
-      "url": "https://www.qbitai.com/2026/12/516032.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-08T23:31:18+08:00"
-    },
-    {
       "id": "00e8920eed20",
       "title": "Nano Banana 3 brings precise creative control to your images",
       "summary": "Nano Banana 3 brings precise creative control to your images",
@@ -87,24 +195,6 @@
       "published_at": "2026-12-08T22:20:38+08:00"
     },
     {
-      "id": "71ac3d06f1d2",
-      "title": "倒计时1天！明天一起MEET2027！",
-      "summary": "就在明天，不见不散！",
-      "url": "https://www.qbitai.com/2026/12/515992.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-08T18:33:26+08:00"
-    },
-    {
-      "id": "cd6cb2a72245",
-      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-      "summary": "守护从终端到边缘的核心数据资产",
-      "url": "https://www.qbitai.com/2026/12/515980.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-08T16:12:21+08:00"
-    },
-    {
       "id": "cc87b25e8611",
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
@@ -112,15 +202,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-08T16:00:00+08:00"
-    },
-    {
-      "id": "148bcaa6503c",
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "summary": "87美元搓出复杂3D大作",
-      "url": "https://www.qbitai.com/2026/12/515954.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-08T13:59:40+08:00"
     },
     {
       "id": "9d8294588bf0",
@@ -196,15 +277,6 @@
       "published_at": "2026-12-05T17:00:00+08:00"
     },
     {
-      "id": "9d2088865661",
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-05T00:00:00+08:00"
-    },
-    {
       "id": "de945fa65a8a",
       "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
       "summary": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
@@ -225,22 +297,14 @@
       "window_hours": 720
     },
     {
-      "id": "294380d1fa5d",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face",
-      "category": "新模型发布",
-      "published_at": "2026-12-04T23:30:06+08:00"
-    },
-    {
-      "id": "dbb2285f26a4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face",
+      "id": "191b5d7a6dcd",
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "summary": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "url": "https://www.qbitai.com/2026/12/515097.html",
+      "source": "量子位",
       "category": "开源项目",
-      "published_at": "2026-12-04T08:00:00+08:00"
+      "published_at": "2026-12-05T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "c42ad53669c7",
@@ -270,15 +334,6 @@
       "published_at": "2026-12-04T02:00:00+08:00"
     },
     {
-      "id": "37e2b0d2c2bf",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-04T01:00:00+08:00"
-    },
-    {
       "id": "4e882dc0d985",
       "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
       "summary": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
@@ -287,32 +342,12 @@
       "category": "中文资讯",
       "published_at": "2026-12-04T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "792c999d46c6",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "summary": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-02T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
     "url": "https://www.qbitai.com/",
     "window_days": 30,
     "items": [
-      {
-        "id": "792c999d46c6",
-        "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-        "summary": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-        "url": "https://www.qbitai.com/2026/12/514404.html",
-        "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-12-02T00:00:00+08:00",
-        "window_hours": 720
-      },
       {
         "id": "d2969712c869",
         "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
@@ -351,6 +386,16 @@
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-12-04T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "191b5d7a6dcd",
+        "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+        "summary": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+        "url": "https://www.qbitai.com/2026/12/515097.html",
+        "source": "量子位",
+        "category": "开源项目",
+        "published_at": "2026-12-05T00:00:00+08:00",
         "window_hours": 720
       }
     ]
