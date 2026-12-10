@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:26:21.472758+08:00",
+  "updated_at": "2026-12-10T14:29:45.862701+08:00",
   "date": "2026-12-10",
   "cadence": "daily",
   "window_hours": 168,
@@ -14,6 +14,33 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "ede7fc8631d5",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T06:30:00+08:00"
+    },
+    {
+      "id": "4fd2cc89ad01",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "summary": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T03:14:53+08:00"
+    },
+    {
+      "id": "550e879ddd76",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T02:00:00+08:00"
+    },
     {
       "id": "ea9365aaf40a",
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -87,49 +114,13 @@
       "published_at": "2026-12-09T17:56:30+08:00"
     },
     {
-      "id": "610b0155c102",
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing …",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "source": "arXiv cs.AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-09T13:00:00+08:00"
-    },
-    {
-      "id": "397b93882283",
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-st…",
-      "url": "https://arxiv.org/abs/2612.11765",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-09T13:00:00+08:00"
-    },
-    {
-      "id": "b82c40f62662",
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires mo…",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-09T13:00:00+08:00"
-    },
-    {
-      "id": "b698096323fe",
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates th…",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-09T13:00:00+08:00"
-    },
-    {
-      "id": "0357812ed795",
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "summary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intentio…",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "source": "arXiv cs.AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-09T13:00:00+08:00"
+      "id": "e76431827bf2",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-09T17:00:00+08:00"
     },
     {
       "id": "26005cd2c688",
@@ -204,15 +195,6 @@
       "published_at": "2026-12-08T16:00:00+08:00"
     },
     {
-      "id": "9d8294588bf0",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-08T13:00:00+08:00"
-    },
-    {
       "id": "58b934a41ffd",
       "title": "Post-quantum SSH on the Hub",
       "summary": "Post-quantum SSH on the Hub",
@@ -249,15 +231,6 @@
       "published_at": "2026-12-08T02:00:00+08:00"
     },
     {
-      "id": "40bcf391c440",
-      "title": "Harness Adapters for All, Now!",
-      "summary": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-07T08:00:00+08:00"
-    },
-    {
       "id": "d2969712c869",
       "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
       "summary": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
@@ -266,15 +239,6 @@
       "category": "开源项目",
       "published_at": "2026-12-06T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "819f28e69b8a",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-05T17:00:00+08:00"
     },
     {
       "id": "de945fa65a8a",
@@ -323,15 +287,6 @@
       "source": "NVIDIA AI",
       "category": "行业新闻",
       "published_at": "2026-12-04T07:41:53+08:00"
-    },
-    {
-      "id": "cc1f9018dde7",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-04T02:00:00+08:00"
     },
     {
       "id": "4e882dc0d985",
