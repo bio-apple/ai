@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T14:29:45.862701+08:00",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-11T02:59:23.858687+08:00",
+  "date": "2026-12-11",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,6 +15,204 @@
   },
   "items": [
     {
+      "id": "ce12b257dd3a",
+      "title": "Why Open Models Matter, and When Should Teams Customize Them",
+      "summary": "Why Open Models Matter, and When Should Teams Customize Them",
+      "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-12-11T02:37:56+08:00"
+    },
+    {
+      "id": "baf7193e75c1",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended…",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-11T01:00:35+08:00"
+    },
+    {
+      "id": "d6611e3edd57",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-11T01:00:00+08:00"
+    },
+    {
+      "id": "6f49eb95de11",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-11T01:00:00+08:00"
+    },
+    {
+      "id": "e3583bb0345f",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-11T01:00:00+08:00"
+    },
+    {
+      "id": "3f30a6934e72",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-11T00:00:00+08:00"
+    },
+    {
+      "id": "cf110853a2fa",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-10T23:05:52+08:00"
+    },
+    {
+      "id": "6038bf24f14a",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T23:00:00+08:00"
+    },
+    {
+      "id": "26704865ba4f",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T22:00:00+08:00"
+    },
+    {
+      "id": "d044094bf572",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "summary": "激辩Agent时代",
+      "url": "https://www.qbitai.com/2026/12/516410.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-10T18:39:10+08:00"
+    },
+    {
+      "id": "2a964702e794",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-10T17:18:08+08:00"
+    },
+    {
+      "id": "f3e7586f88e1",
+      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "summary": "奖金和新股票也暂停了",
+      "url": "https://www.qbitai.com/2026/12/516403.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-10T17:09:23+08:00"
+    },
+    {
+      "id": "fd74f962158c",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "summary": "触觉训练数据暴涨近10倍",
+      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-10T16:54:39+08:00"
+    },
+    {
+      "id": "2a7992acd143",
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "url": "https://www.qbitai.com/2026/12/516330.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-10T15:23:45+08:00"
+    },
+    {
+      "id": "bc2b2ab52ee4",
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "url": "https://www.qbitai.com/2026/12/516326.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-10T15:10:13+08:00"
+    },
+    {
+      "id": "d8f8da51adca",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, ye…",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-10T13:00:00+08:00"
+    },
+    {
+      "id": "7af97cd9fa28",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understand…",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-10T13:00:00+08:00"
+    },
+    {
+      "id": "51a7d2dd1239",
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality an…",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-10T13:00:00+08:00"
+    },
+    {
+      "id": "54548aadb16e",
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newe…",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-10T13:00:00+08:00"
+    },
+    {
+      "id": "216567e8599a",
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degradin…",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-10T13:00:00+08:00"
+    },
+    {
+      "id": "349bca1a08cc",
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-10T08:00:00+08:00"
+    },
+    {
+      "id": "f213d469e569",
+      "title": "Accelerating Color’s beta development with open models",
+      "summary": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T08:00:00+08:00"
+    },
+    {
       "id": "ede7fc8631d5",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
@@ -22,15 +220,6 @@
       "source": "Google AI",
       "category": "新模型发布",
       "published_at": "2026-12-10T06:30:00+08:00"
-    },
-    {
-      "id": "4fd2cc89ad01",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "summary": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T03:14:53+08:00"
     },
     {
       "id": "550e879ddd76",
@@ -42,24 +231,6 @@
       "published_at": "2026-12-10T02:00:00+08:00"
     },
     {
-      "id": "ea9365aaf40a",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-10T01:04:49+08:00"
-    },
-    {
-      "id": "3c6f4e392762",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-10T01:00:00+08:00"
-    },
-    {
       "id": "cb517d005a38",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
@@ -67,51 +238,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-10T00:00:00+08:00"
-    },
-    {
-      "id": "225819438e51",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-      "url": "https://www.qbitai.com/2026/12/516225.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-09T23:49:30+08:00"
-    },
-    {
-      "id": "40e5b3b576d1",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "summary": "白菜价满血MiniMax H3",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-09T23:22:15+08:00"
-    },
-    {
-      "id": "079455330fb8",
-      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-      "summary": "技术闭环始终取决于核心业务场景。",
-      "url": "https://www.qbitai.com/2026/12/516191.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-09T18:24:25+08:00"
-    },
-    {
-      "id": "4c72fda9bd24",
-      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
-      "summary": "构建智能的前沿，以及用智能去构建的前沿",
-      "url": "https://www.qbitai.com/2026/12/516185.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-09T18:02:40+08:00"
-    },
-    {
-      "id": "bb96d857b9d4",
-      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
-      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
-      "url": "https://www.qbitai.com/2026/12/516163.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-09T17:56:30+08:00"
     },
     {
       "id": "e76431827bf2",
@@ -123,51 +249,6 @@
       "published_at": "2026-12-09T17:00:00+08:00"
     },
     {
-      "id": "26005cd2c688",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "summary": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face",
-      "category": "新工具上线",
-      "published_at": "2026-12-09T08:00:00+08:00"
-    },
-    {
-      "id": "7f54199f24ce",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-09T04:06:21+08:00"
-    },
-    {
-      "id": "32a73805d662",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-09T02:00:00+08:00"
-    },
-    {
-      "id": "6beea8712156",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-09T01:00:00+08:00"
-    },
-    {
-      "id": "2539737451c2",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-09T01:00:00+08:00"
-    },
-    {
       "id": "f86062a39cd2",
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at",
       "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open …",
@@ -175,33 +256,6 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-09T00:12:03+08:00"
-    },
-    {
-      "id": "00e8920eed20",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "summary": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-08T22:20:38+08:00"
-    },
-    {
-      "id": "cc87b25e8611",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-08T16:00:00+08:00"
-    },
-    {
-      "id": "58b934a41ffd",
-      "title": "Post-quantum SSH on the Hub",
-      "summary": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-08T08:00:00+08:00"
     },
     {
       "id": "9dc88386aad0",
@@ -220,15 +274,6 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-08T06:09:17+08:00"
-    },
-    {
-      "id": "be4a6b22ba43",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-08T02:00:00+08:00"
     },
     {
       "id": "d2969712c869",
@@ -278,15 +323,6 @@
       "source": "NVIDIA AI",
       "category": "行业新闻",
       "published_at": "2026-12-04T07:53:06+08:00"
-    },
-    {
-      "id": "28e8020381b2",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at…",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-04T07:41:53+08:00"
     },
     {
       "id": "4e882dc0d985",
