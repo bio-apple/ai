@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:59:23.858687+08:00",
+  "updated_at": "2026-12-11T16:16:48.515164+08:00",
   "date": "2026-12-11",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,13 +15,76 @@
   },
   "items": [
     {
-      "id": "ce12b257dd3a",
-      "title": "Why Open Models Matter, and When Should Teams Customize Them",
-      "summary": "Why Open Models Matter, and When Should Teams Customize Them",
-      "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+      "id": "5f3bbff17d39",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide…",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-11T13:00:00+08:00"
+    },
+    {
+      "id": "8b483920e327",
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies …",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-11T13:00:00+08:00"
+    },
+    {
+      "id": "2c61b796a68c",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and aud…",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-11T13:00:00+08:00"
+    },
+    {
+      "id": "0c6b7b7f8fa6",
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-bas…",
+      "url": "https://arxiv.org/abs/2612.15677",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-11T13:00:00+08:00"
+    },
+    {
+      "id": "099f8dfab737",
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design…",
+      "url": "https://arxiv.org/abs/2612.15697",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-11T13:00:00+08:00"
+    },
+    {
+      "id": "fc2ed65c0ac1",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across bu…",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "source": "Microsoft AI",
+      "category": "学术论文",
+      "published_at": "2026-12-11T10:00:19+08:00"
+    },
+    {
+      "id": "d144f5d457de",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face",
       "category": "新模型发布",
-      "published_at": "2026-12-11T02:37:56+08:00"
+      "published_at": "2026-12-11T03:15:09+08:00"
+    },
+    {
+      "id": "1bfd07aab824",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-11T01:06:40+08:00"
     },
     {
       "id": "baf7193e75c1",
@@ -96,6 +159,24 @@
       "published_at": "2026-12-10T22:00:00+08:00"
     },
     {
+      "id": "59e896b56ef6",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T21:59:25+08:00"
+    },
+    {
+      "id": "869e6acd58c4",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T20:00:00+08:00"
+    },
+    {
       "id": "d044094bf572",
       "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
       "summary": "激辩Agent时代",
@@ -132,6 +213,15 @@
       "published_at": "2026-12-10T16:54:39+08:00"
     },
     {
+      "id": "f21ee4ef23ad",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T16:00:00+08:00"
+    },
+    {
       "id": "2a7992acd143",
       "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
       "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
@@ -148,51 +238,6 @@
       "source": "量子位",
       "category": "新工具上线",
       "published_at": "2026-12-10T15:10:13+08:00"
-    },
-    {
-      "id": "d8f8da51adca",
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, ye…",
-      "url": "https://arxiv.org/abs/2612.13797",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-10T13:00:00+08:00"
-    },
-    {
-      "id": "7af97cd9fa28",
-      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understand…",
-      "url": "https://arxiv.org/abs/2612.13798",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-10T13:00:00+08:00"
-    },
-    {
-      "id": "51a7d2dd1239",
-      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-      "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality an…",
-      "url": "https://arxiv.org/abs/2612.13814",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-10T13:00:00+08:00"
-    },
-    {
-      "id": "54548aadb16e",
-      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
-      "summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newe…",
-      "url": "https://arxiv.org/abs/2612.13878",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-10T13:00:00+08:00"
-    },
-    {
-      "id": "216567e8599a",
-      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
-      "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degradin…",
-      "url": "https://arxiv.org/abs/2612.13894",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-10T13:00:00+08:00"
     },
     {
       "id": "349bca1a08cc",
@@ -231,24 +276,6 @@
       "published_at": "2026-12-10T02:00:00+08:00"
     },
     {
-      "id": "cb517d005a38",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T00:00:00+08:00"
-    },
-    {
-      "id": "e76431827bf2",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-09T17:00:00+08:00"
-    },
-    {
       "id": "f86062a39cd2",
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at",
       "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open …",
@@ -256,6 +283,25 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-09T00:12:03+08:00"
+    },
+    {
+      "id": "e3b2acd81bcb",
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "summary": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "00e8920eed20",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-08T22:20:38+08:00"
     },
     {
       "id": "9dc88386aad0",
@@ -314,25 +360,6 @@
       "category": "开源项目",
       "published_at": "2026-12-05T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "c42ad53669c7",
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs …",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-04T07:53:06+08:00"
-    },
-    {
-      "id": "4e882dc0d985",
-      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-      "summary": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-      "url": "https://www.qbitai.com/2026/12/514978.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-04T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -370,13 +397,13 @@
         "window_hours": 720
       },
       {
-        "id": "4e882dc0d985",
-        "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-        "summary": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-        "url": "https://www.qbitai.com/2026/12/514978.html",
+        "id": "e3b2acd81bcb",
+        "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "summary": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "url": "https://www.qbitai.com/2026/12/516148.html",
         "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-04T00:00:00+08:00",
+        "category": "新模型发布",
+        "published_at": "2026-12-09T00:00:00+08:00",
         "window_hours": 720
       },
       {
