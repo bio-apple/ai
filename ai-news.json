@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T16:16:48.515164+08:00",
-  "date": "2026-12-11",
+  "updated_at": "2026-12-12T04:13:57.514586+08:00",
+  "date": "2026-12-12",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,69 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "a0beaac744c1",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "新工具上线",
+      "published_at": "2026-12-12T03:00:00+08:00"
+    },
+    {
+      "id": "34019ad79910",
+      "title": "Easing power grid congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-11T22:59:34+08:00"
+    },
+    {
+      "id": "d857315e05b9",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "summary": "两款语音模型，一并放送",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-11T22:12:47+08:00"
+    },
+    {
+      "id": "c7cf57931213",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "summary": "SenseNova Realita",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-11T21:53:48+08:00"
+    },
+    {
+      "id": "141e939dbc39",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "summary": "“部分前沿研究能力超出预期”",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-11T18:59:39+08:00"
+    },
+    {
+      "id": "51d5108110b9",
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-11T16:36:54+08:00"
+    },
+    {
+      "id": "a6b30094c941",
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "summary": "攻坚整机推理、端云协同与内生安全三道关",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-11T16:31:46+08:00"
+    },
     {
       "id": "5f3bbff17d39",
       "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
@@ -67,6 +130,33 @@
       "source": "Microsoft AI",
       "category": "学术论文",
       "published_at": "2026-12-11T10:00:19+08:00"
+    },
+    {
+      "id": "51f2b3cffcab",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-11T08:00:00+08:00"
+    },
+    {
+      "id": "e9e709dd7903",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before t…",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-11T08:00:00+08:00"
+    },
+    {
+      "id": "347d71f1c41d",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-11T08:00:00+08:00"
     },
     {
       "id": "d144f5d457de",
@@ -177,15 +267,6 @@
       "published_at": "2026-12-10T20:00:00+08:00"
     },
     {
-      "id": "d044094bf572",
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "summary": "激辩Agent时代",
-      "url": "https://www.qbitai.com/2026/12/516410.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-10T18:39:10+08:00"
-    },
-    {
       "id": "2a964702e794",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -195,69 +276,6 @@
       "published_at": "2026-12-10T17:18:08+08:00"
     },
     {
-      "id": "f3e7586f88e1",
-      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-      "summary": "奖金和新股票也暂停了",
-      "url": "https://www.qbitai.com/2026/12/516403.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-10T17:09:23+08:00"
-    },
-    {
-      "id": "fd74f962158c",
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "summary": "触觉训练数据暴涨近10倍",
-      "url": "https://www.qbitai.com/2026/12/516393.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-10T16:54:39+08:00"
-    },
-    {
-      "id": "f21ee4ef23ad",
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T16:00:00+08:00"
-    },
-    {
-      "id": "2a7992acd143",
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
-      "url": "https://www.qbitai.com/2026/12/516330.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-10T15:23:45+08:00"
-    },
-    {
-      "id": "bc2b2ab52ee4",
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-      "url": "https://www.qbitai.com/2026/12/516326.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-10T15:10:13+08:00"
-    },
-    {
-      "id": "349bca1a08cc",
-      "title": "Phonon TTS now speaks 15 languages",
-      "summary": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-10T08:00:00+08:00"
-    },
-    {
-      "id": "f213d469e569",
-      "title": "Accelerating Color’s beta development with open models",
-      "summary": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "source": "Hugging Face",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T08:00:00+08:00"
-    },
-    {
       "id": "ede7fc8631d5",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
@@ -265,15 +283,6 @@
       "source": "Google AI",
       "category": "新模型发布",
       "published_at": "2026-12-10T06:30:00+08:00"
-    },
-    {
-      "id": "550e879ddd76",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T02:00:00+08:00"
     },
     {
       "id": "f86062a39cd2",
