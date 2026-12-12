@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:13:57.514586+08:00",
+  "updated_at": "2026-12-12T16:42:25.519726+08:00",
   "date": "2026-12-12",
   "cadence": "daily",
   "window_hours": 168,
@@ -22,105 +22,6 @@
       "source": "OpenAI",
       "category": "新工具上线",
       "published_at": "2026-12-12T03:00:00+08:00"
-    },
-    {
-      "id": "34019ad79910",
-      "title": "Easing power grid congestion",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-11T22:59:34+08:00"
-    },
-    {
-      "id": "d857315e05b9",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "summary": "两款语音模型，一并放送",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-11T22:12:47+08:00"
-    },
-    {
-      "id": "c7cf57931213",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "summary": "SenseNova Realita",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-11T21:53:48+08:00"
-    },
-    {
-      "id": "141e939dbc39",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "summary": "“部分前沿研究能力超出预期”",
-      "url": "https://www.qbitai.com/2026/12/516558.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-11T18:59:39+08:00"
-    },
-    {
-      "id": "51d5108110b9",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-      "url": "https://www.qbitai.com/2026/12/516554.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-11T16:36:54+08:00"
-    },
-    {
-      "id": "a6b30094c941",
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "summary": "攻坚整机推理、端云协同与内生安全三道关",
-      "url": "https://www.qbitai.com/2026/12/516549.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-11T16:31:46+08:00"
-    },
-    {
-      "id": "5f3bbff17d39",
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide…",
-      "url": "https://arxiv.org/abs/2612.15599",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-11T13:00:00+08:00"
-    },
-    {
-      "id": "8b483920e327",
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies …",
-      "url": "https://arxiv.org/abs/2612.15625",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-11T13:00:00+08:00"
-    },
-    {
-      "id": "2c61b796a68c",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and aud…",
-      "url": "https://arxiv.org/abs/2612.15631",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-11T13:00:00+08:00"
-    },
-    {
-      "id": "0c6b7b7f8fa6",
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-bas…",
-      "url": "https://arxiv.org/abs/2612.15677",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-11T13:00:00+08:00"
-    },
-    {
-      "id": "099f8dfab737",
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design…",
-      "url": "https://arxiv.org/abs/2612.15697",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-11T13:00:00+08:00"
     },
     {
       "id": "fc2ed65c0ac1",
@@ -166,15 +67,6 @@
       "source": "Hugging Face",
       "category": "新模型发布",
       "published_at": "2026-12-11T03:15:09+08:00"
-    },
-    {
-      "id": "1bfd07aab824",
-      "title": "Accurate, robust transcription for real-world audio",
-      "summary": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-11T01:06:40+08:00"
     },
     {
       "id": "baf7193e75c1",
@@ -249,15 +141,6 @@
       "published_at": "2026-12-10T22:00:00+08:00"
     },
     {
-      "id": "59e896b56ef6",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T21:59:25+08:00"
-    },
-    {
       "id": "869e6acd58c4",
       "title": "Additional privacy information for Australian users",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
@@ -294,25 +177,6 @@
       "published_at": "2026-12-09T00:12:03+08:00"
     },
     {
-      "id": "e3b2acd81bcb",
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "summary": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "url": "https://www.qbitai.com/2026/12/516148.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-09T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "00e8920eed20",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "summary": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-08T22:20:38+08:00"
-    },
-    {
       "id": "9dc88386aad0",
       "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
       "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factor…",
@@ -329,103 +193,12 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-08T06:09:17+08:00"
-    },
-    {
-      "id": "d2969712c869",
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "summary": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "url": "https://www.qbitai.com/2026/12/515599.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-06T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "de945fa65a8a",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "summary": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "url": "https://www.qbitai.com/2026/12/515458.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-05T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "41fc9f5eef6a",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "summary": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "url": "https://www.qbitai.com/2026/12/515552.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-05T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "191b5d7a6dcd",
-      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
-      "summary": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
-      "url": "https://www.qbitai.com/2026/12/515097.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-05T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
     "url": "https://www.qbitai.com/",
     "window_days": 30,
-    "items": [
-      {
-        "id": "d2969712c869",
-        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-        "summary": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-        "url": "https://www.qbitai.com/2026/12/515599.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-12-06T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "de945fa65a8a",
-        "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-        "summary": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-        "url": "https://www.qbitai.com/2026/12/515458.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-12-05T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "41fc9f5eef6a",
-        "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-        "summary": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-        "url": "https://www.qbitai.com/2026/12/515552.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-05T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "e3b2acd81bcb",
-        "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-        "summary": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-        "url": "https://www.qbitai.com/2026/12/516148.html",
-        "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-12-09T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "191b5d7a6dcd",
-        "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
-        "summary": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
-        "url": "https://www.qbitai.com/2026/12/515097.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-12-05T00:00:00+08:00",
-        "window_hours": 720
-      }
-    ]
+    "items": []
   },
   "watch_sources": [
     {
