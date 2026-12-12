@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T16:42:25.519726+08:00",
-  "date": "2026-12-12",
+  "updated_at": "2026-12-13T03:00:22.046958+08:00",
+  "date": "2026-12-13",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,6 +15,42 @@
   },
   "items": [
     {
+      "id": "184f8807af67",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "summary": "纯代码Coding出有声视频",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-12T14:51:10+08:00"
+    },
+    {
+      "id": "1f0b40ac3e39",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "summary": "机器人必须及时应对变化",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-12T12:21:43+08:00"
+    },
+    {
+      "id": "9615094b8e14",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-12T10:52:20+08:00"
+    },
+    {
+      "id": "b9e4a669246d",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "summary": "把自家生态整闭环了…",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-12T10:40:24+08:00"
+    },
+    {
       "id": "a0beaac744c1",
       "title": "Introducing GPT‑6.3 Astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
@@ -22,6 +58,24 @@
       "source": "OpenAI",
       "category": "新工具上线",
       "published_at": "2026-12-12T03:00:00+08:00"
+    },
+    {
+      "id": "34019ad79910",
+      "title": "Easing power grid congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-11T22:59:34+08:00"
+    },
+    {
+      "id": "d857315e05b9",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "summary": "两款语音模型，一并放送",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-11T22:12:47+08:00"
     },
     {
       "id": "fc2ed65c0ac1",
@@ -67,6 +121,15 @@
       "source": "Hugging Face",
       "category": "新模型发布",
       "published_at": "2026-12-11T03:15:09+08:00"
+    },
+    {
+      "id": "1bfd07aab824",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-11T01:06:40+08:00"
     },
     {
       "id": "baf7193e75c1",
@@ -141,6 +204,15 @@
       "published_at": "2026-12-10T22:00:00+08:00"
     },
     {
+      "id": "59e896b56ef6",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-10T21:59:25+08:00"
+    },
+    {
       "id": "869e6acd58c4",
       "title": "Additional privacy information for Australian users",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
@@ -177,6 +249,25 @@
       "published_at": "2026-12-09T00:12:03+08:00"
     },
     {
+      "id": "e3b2acd81bcb",
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "summary": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "00e8920eed20",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-08T22:20:38+08:00"
+    },
+    {
       "id": "9dc88386aad0",
       "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
       "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factor…",
@@ -193,12 +284,103 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-08T06:09:17+08:00"
+    },
+    {
+      "id": "148bcaa6503c",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "summary": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "5fb3341c1a0d",
+      "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+      "summary": "KV Cache成本狂降99.4%！MiniMax源神启动",
+      "url": "https://www.qbitai.com/2026/12/515883.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "a5f5c3f4a122",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "summary": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "url": "https://www.qbitai.com/2026/12/515753.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-07T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "d2969712c869",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "summary": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-06T00:00:00+08:00",
+      "window_hours": 720
     }
   ],
   "qbitai_hot": {
     "url": "https://www.qbitai.com/",
     "window_days": 30,
-    "items": []
+    "items": [
+      {
+        "id": "d2969712c869",
+        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "summary": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "url": "https://www.qbitai.com/2026/12/515599.html",
+        "source": "量子位",
+        "category": "开源项目",
+        "published_at": "2026-12-06T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "e3b2acd81bcb",
+        "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "summary": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "url": "https://www.qbitai.com/2026/12/516148.html",
+        "source": "量子位",
+        "category": "新模型发布",
+        "published_at": "2026-12-09T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "148bcaa6503c",
+        "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+        "summary": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+        "url": "https://www.qbitai.com/2026/12/515954.html",
+        "source": "量子位",
+        "category": "新模型发布",
+        "published_at": "2026-12-08T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "a5f5c3f4a122",
+        "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+        "summary": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+        "url": "https://www.qbitai.com/2026/12/515753.html",
+        "source": "量子位",
+        "category": "新工具上线",
+        "published_at": "2026-12-07T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "5fb3341c1a0d",
+        "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+        "summary": "KV Cache成本狂降99.4%！MiniMax源神启动",
+        "url": "https://www.qbitai.com/2026/12/515883.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-08T00:00:00+08:00",
+        "window_hours": 720
+      }
+    ]
   },
   "watch_sources": [
     {
