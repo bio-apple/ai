@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:00:22.046958+08:00",
+  "updated_at": "2026-12-13T14:40:45.340741+08:00",
   "date": "2026-12-13",
   "cadence": "daily",
   "window_hours": 168,
@@ -259,6 +259,16 @@
       "window_hours": 720
     },
     {
+      "id": "40e5b3b576d1",
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "summary": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
       "id": "00e8920eed20",
       "title": "Nano Banana 3 brings precise creative control to your images",
       "summary": "Nano Banana 3 brings precise creative control to your images",
@@ -314,32 +324,12 @@
       "category": "新工具上线",
       "published_at": "2026-12-07T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "d2969712c869",
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "summary": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "url": "https://www.qbitai.com/2026/12/515599.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-06T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
     "url": "https://www.qbitai.com/",
     "window_days": 30,
     "items": [
-      {
-        "id": "d2969712c869",
-        "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-        "summary": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-        "url": "https://www.qbitai.com/2026/12/515599.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-12-06T00:00:00+08:00",
-        "window_hours": 720
-      },
       {
         "id": "e3b2acd81bcb",
         "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
@@ -378,6 +368,16 @@
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-12-08T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "40e5b3b576d1",
+        "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+        "summary": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+        "url": "https://www.qbitai.com/2026/12/516214.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-09T00:00:00+08:00",
         "window_hours": 720
       }
     ]
