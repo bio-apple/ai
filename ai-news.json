@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T14:40:45.340741+08:00",
-  "date": "2026-12-13",
+  "updated_at": "2026-12-14T02:33:32.761290+08:00",
+  "date": "2026-12-14",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,40 +15,49 @@
   },
   "items": [
     {
-      "id": "184f8807af67",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "summary": "纯代码Coding出有声视频",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "id": "ab4a661aebfb",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "summary": "如何组织智能成为关键命题",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
       "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-12T14:51:10+08:00"
+      "category": "新工具上线",
+      "published_at": "2026-12-13T22:40:54+08:00"
     },
     {
-      "id": "1f0b40ac3e39",
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "summary": "机器人必须及时应对变化",
-      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "id": "33305f9d3314",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "summary": "量子计算将以“双指数规律”增长",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-13T22:35:32+08:00"
+    },
+    {
+      "id": "65ef49363a6e",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-12T12:21:43+08:00"
+      "published_at": "2026-12-13T14:52:53+08:00"
     },
     {
-      "id": "9615094b8e14",
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "id": "1bd890979664",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-12T10:52:20+08:00"
+      "published_at": "2026-12-13T14:30:06+08:00"
     },
     {
-      "id": "b9e4a669246d",
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "summary": "把自家生态整闭环了…",
-      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "id": "b8f90c705667",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "summary": "“AI时代的奈飞正在冉冉升起”",
+      "url": "https://www.qbitai.com/2026/12/516815.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-12T10:40:24+08:00"
+      "published_at": "2026-12-13T12:00:17+08:00"
     },
     {
       "id": "a0beaac744c1",
@@ -67,15 +76,6 @@
       "source": "Google DeepMind",
       "category": "新模型发布",
       "published_at": "2026-12-11T22:59:34+08:00"
-    },
-    {
-      "id": "d857315e05b9",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "summary": "两款语音模型，一并放送",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-11T22:12:47+08:00"
     },
     {
       "id": "fc2ed65c0ac1",
@@ -177,6 +177,16 @@
       "published_at": "2026-12-11T00:00:00+08:00"
     },
     {
+      "id": "c7cf57931213",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
       "id": "cf110853a2fa",
       "title": "Training the next Olmo with Google Cloud TPUs",
       "summary": "Training the next Olmo with Google Cloud TPUs",
@@ -255,16 +265,6 @@
       "url": "https://www.qbitai.com/2026/12/516148.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-09T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "40e5b3b576d1",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "summary": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
-      "source": "量子位",
-      "category": "中文资讯",
       "published_at": "2026-12-09T00:00:00+08:00",
       "window_hours": 720
     },
@@ -361,6 +361,16 @@
         "window_hours": 720
       },
       {
+        "id": "c7cf57931213",
+        "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "url": "https://www.qbitai.com/2026/12/516571.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-11T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
         "id": "5fb3341c1a0d",
         "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
         "summary": "KV Cache成本狂降99.4%！MiniMax源神启动",
@@ -368,16 +378,6 @@
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-12-08T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "40e5b3b576d1",
-        "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-        "summary": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-        "url": "https://www.qbitai.com/2026/12/516214.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-09T00:00:00+08:00",
         "window_hours": 720
       }
     ]
