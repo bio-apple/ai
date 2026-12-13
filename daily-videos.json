@@ -250,9 +250,130 @@
     "youtube:4U6uNznuO98",
     "bilibili:BV12R17ztEQh",
     "youtube:q8_3u6YGrlE",
-    "youtube:41FFWcHg_-A"
+    "youtube:41FFWcHg_-A",
+    "bilibili:BV185yPzsEms",
+    "bilibili:BV1EtyFzFEZh"
   ],
   "batches": [
+    {
+      "date": "2026-12-13",
+      "timezone": "Asia/Shanghai",
+      "criteria": {
+        "search_sources": [
+          "youtube",
+          "bilibili"
+        ],
+        "platform_total_cap": 3,
+        "video_categories": {
+          "youtube_recent_30d": {
+            "label": "YouTube：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          },
+          "bilibili_recent_30d": {
+            "label": "B站：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          }
+        }
+      },
+      "categories": {
+        "youtube_recent_30d": {
+          "label": "YouTube：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "youtube:yP1itqkFJEY",
+              "platform": "youtube",
+              "title": "How to Use Gemini for business",
+              "summary": "Learn how to use Gemini for your business in this step-by-step tutorial for beginners",
+              "url": "https://www.youtube.com/watch?v=yP1itqkFJEY",
+              "thumbnail": "https://i.ytimg.com/vi/yP1itqkFJEY/maxresdefault.jpg",
+              "channel": "Kevin Stratvert",
+              "subscribers": 0,
+              "views": 2871145,
+              "duration": "8:52",
+              "max_height": 1080,
+              "published_at": "2026-12-02T06:11:03+08:00"
+            },
+            {
+              "id": "youtube:4U6uNznuO98",
+              "platform": "youtube",
+              "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+              "summary": "📧 Join my free AI newsletter - If you tried #GoogleGemini in a chat window and wondered what the hype was about, the app might be…",
+              "url": "https://www.youtube.com/watch?v=4U6uNznuO98",
+              "thumbnail": "https://i.ytimg.com/vi/4U6uNznuO98/maxresdefault.jpg",
+              "channel": "Jeff Su",
+              "subscribers": 0,
+              "views": 720344,
+              "duration": "15:17",
+              "max_height": 1080,
+              "published_at": "2026-12-07T21:00:33+08:00"
+            },
+            {
+              "id": "youtube:YktjG7JMYI8",
+              "platform": "youtube",
+              "title": "Google Gemini’s FREE Personal Agent: How to Set It Up",
+              "summary": "Google Gemini’s free AI agent vs Meta Muse—which personal AI assistant should you use",
+              "url": "https://www.youtube.com/watch?v=YktjG7JMYI8",
+              "thumbnail": "https://i.ytimg.com/vi/YktjG7JMYI8/maxresdefault.jpg",
+              "channel": "The Tech Girl",
+              "subscribers": 0,
+              "views": 244928,
+              "duration": "9:41",
+              "max_height": 1080,
+              "published_at": "2026-11-25T22:00:57+08:00"
+            }
+          ]
+        },
+        "bilibili_recent_30d": {
+          "label": "B站：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "bilibili:BV1EtyFzFEZh",
+              "platform": "bilibili",
+              "title": "Grok,你发给大肥鱼什么教程啊？",
+              "summary": "【爱玩的小陵鸽】讲解 AI 工具实战应用，围绕「Grok,你发给大肥鱼什么教程啊？」展示操作步骤与使用技巧。",
+              "url": "https://www.bilibili.com/video/BV1EtyFzFEZh",
+              "thumbnail": "video-thumbs/bilibili/BV1EtyFzFEZh.jpg",
+              "channel": "爱玩的小陵鸽",
+              "subscribers": 0,
+              "views": 46910,
+              "duration": "0:20",
+              "max_height": 720,
+              "published_at": "2026-12-12T08:58:21+08:00"
+            },
+            {
+              "id": "bilibili:BV185yPzsEms",
+              "platform": "bilibili",
+              "title": "AI画电路板PCB比我快还比我画得好 GPT 6.3 Astra实测AI画电路板 claude code gpt deepseek 画电路板",
+              "summary": "AI画电路板PCB比我快！还比我画得好！GPT 6",
+              "url": "https://www.bilibili.com/video/BV185yPzsEms",
+              "thumbnail": "video-thumbs/bilibili/BV185yPzsEms.jpg",
+              "channel": "小智-学长",
+              "subscribers": 0,
+              "views": 14786,
+              "duration": "9:44",
+              "max_height": 720,
+              "published_at": "2026-12-12T16:46:56+08:00"
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-12",
       "timezone": "Asia/Shanghai",
@@ -7586,140 +7707,7 @@
           ]
         }
       }
-    },
-    {
-      "date": "2026-10-13",
-      "timezone": "Asia/Shanghai",
-      "criteria": {
-        "search_sources": [
-          "youtube",
-          "bilibili"
-        ],
-        "platform_total_cap": 3,
-        "video_categories": {
-          "youtube_recent_30d": {
-            "label": "YouTube：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          },
-          "bilibili_recent_30d": {
-            "label": "B站：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          }
-        }
-      },
-      "categories": {
-        "youtube_recent_30d": {
-          "label": "YouTube：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "youtube:4fLVq6HJsKc",
-              "platform": "youtube",
-              "title": "DeepSeek Solved AI’s Memory Problem",
-              "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: 📝 The DeepSeek OCR paper is available here: 🙏 We would like to thank ou…",
-              "url": "https://www.youtube.com/watch?v=4fLVq6HJsKc",
-              "thumbnail": "https://i.ytimg.com/vi/4fLVq6HJsKc/maxresdefault.jpg",
-              "channel": "Two Minute Papers",
-              "subscribers": 0,
-              "views": 260534,
-              "duration": "5:38",
-              "max_height": 1080,
-              "published_at": "2026-10-12T00:53:17+08:00"
-            },
-            {
-              "id": "youtube:PUBc2G0Tj5E",
-              "platform": "youtube",
-              "title": "Meet the New Codex CLI",
-              "summary": "Take a look at the latest Codex CLI updates and the refreshed terminal experience",
-              "url": "https://www.youtube.com/watch?v=PUBc2G0Tj5E",
-              "thumbnail": "https://i.ytimg.com/vi/PUBc2G0Tj5E/maxresdefault.jpg",
-              "channel": "OpenAI",
-              "subscribers": 0,
-              "views": 230160,
-              "duration": "3:15",
-              "max_height": 1080,
-              "published_at": "2026-10-06T02:29:08+08:00"
-            },
-            {
-              "id": "youtube:X-pbJWKmwi0",
-              "platform": "youtube",
-              "title": "Build & Sell with Codex (5+ Hour Course)",
-              "summary": "My FREE Resources: FREE First Client SOP: My playbook for growing a $1M AI agency: Karpathy LLM Wiki: Second YouTube channel: My …",
-              "url": "https://www.youtube.com/watch?v=X-pbJWKmwi0",
-              "thumbnail": "https://i.ytimg.com/vi/X-pbJWKmwi0/maxresdefault.jpg",
-              "channel": "Nate Herk | AI Automation",
-              "subscribers": 0,
-              "views": 103117,
-              "duration": "5:10:40",
-              "max_height": 1080,
-              "published_at": "2026-09-21T20:31:48+08:00"
-            }
-          ]
-        },
-        "bilibili_recent_30d": {
-          "label": "B站：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "bilibili:BV1goem6uEMq",
-              "platform": "bilibili",
-              "title": "什么叫豆包工作把我的活全干了？我只管爽玩！",
-              "summary": "【大狸子切切里】讲解 AI 工具实战应用，围绕「什么叫豆包工作把我的活全干了？我只管爽玩！」展示操作步骤与使用技巧。",
-              "url": "https://www.bilibili.com/video/BV1goem6uEMq",
-              "thumbnail": "video-thumbs/bilibili/BV1goem6uEMq.jpg",
-              "channel": "大狸子切切里",
-              "subscribers": 0,
-              "views": 424874,
-              "duration": "",
-              "max_height": 720,
-              "published_at": "2026-10-09T19:00:00+08:00"
-            },
-            {
-              "id": "bilibili:BV1WWYE6LEzx",
-              "platform": "bilibili",
-              "title": "黑马程序员2026全网最夯VibeCoding零基础入门到实战项目开发全套视频教程，AI辅助编程从入门到实战，涵盖Claude Code、DeepSeek等内容",
-              "summary": "本套视频教程所有配套资料领取方式如下： 关注黑马程序员公 粽 号，回复关键词：260914 2026黑马程序员AI智能应用开发学习路线图 如何下载资料 学习+球球群625260577，告别孤单，共同进步！ 【AI智能应用开发学习路线图】（依次向下顺序学习即可…",
-              "url": "https://www.bilibili.com/video/BV1WWYE6LEzx",
-              "thumbnail": "video-thumbs/bilibili/BV1WWYE6LEzx.jpg",
-              "channel": "黑马程序员",
-              "subscribers": 0,
-              "views": 261253,
-              "duration": "424:41",
-              "max_height": 720,
-              "published_at": "2026-09-14T09:00:00+08:00"
-            },
-            {
-              "id": "bilibili:BV1Zeew64Eq5",
-              "platform": "bilibili",
-              "title": "就这样，我开始用豆包工作赚钱了！全流程攻略！",
-              "summary": "最近用了一个月的豆包工作，选题，拍摄，复盘的活它都能帮我做，不到下班时间我就干完一天的活？！如果你也想学一下怎么用豆包工作早点下班，这期视频跟着我，手把手教你玩透豆包工作，打通工作全流程。轻松实现早下班！",
-              "url": "https://www.bilibili.com/video/BV1Zeew64Eq5",
-              "thumbnail": "video-thumbs/bilibili/BV1Zeew64Eq5.jpg",
-              "channel": "科技宅小明",
-              "subscribers": 0,
-              "views": 254178,
-              "duration": "12:59",
-              "max_height": 720,
-              "published_at": "2026-09-16T17:20:29+08:00"
-            }
-          ]
-        }
-      }
     }
   ],
-  "updated_at": "2026-12-12T18:28:46.217249+08:00"
+  "updated_at": "2026-12-13T16:26:53.731390+08:00"
 }
