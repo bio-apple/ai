@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T14:52:23.085527+08:00",
-  "date": "2026-12-14",
+  "updated_at": "2026-12-15T04:06:07.026414+08:00",
+  "date": "2026-12-15",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,49 +15,149 @@
   },
   "items": [
     {
-      "id": "ab4a661aebfb",
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "summary": "如何组织智能成为关键命题",
-      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "id": "596894ac2d3e",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday…",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-15T04:00:00+08:00"
+    },
+    {
+      "id": "250fe17bbcbb",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-15T02:00:00+08:00"
+    },
+    {
+      "id": "263a017c80a5",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that mak…",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "source": "Microsoft AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-15T01:01:03+08:00"
+    },
+    {
+      "id": "ef287b396fa4",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses …",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "NVIDIA AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-15T01:00:57+08:00"
+    },
+    {
+      "id": "11dd55c50593",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "summary": "调库侠的尽头是手搓算子",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-14T16:29:25+08:00"
+    },
+    {
+      "id": "4ba7dcad9a36",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-14T15:38:20+08:00"
+    },
+    {
+      "id": "69ddf4feaed9",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "summary": "“智效比”是模型落地的关键",
+      "url": "https://www.qbitai.com/2026/12/517194.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-14T15:28:29+08:00"
+    },
+    {
+      "id": "52a6a55f3e7f",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "url": "https://www.qbitai.com/2026/12/517193.html",
+      "source": "量子位",
+      "category": "行业新闻",
+      "published_at": "2026-12-14T15:27:50+08:00"
+    },
+    {
+      "id": "11aceda92bae",
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "url": "https://www.qbitai.com/2026/12/517161.html",
       "source": "量子位",
       "category": "新工具上线",
-      "published_at": "2026-12-13T22:40:54+08:00"
+      "published_at": "2026-12-14T15:20:58+08:00"
     },
     {
-      "id": "33305f9d3314",
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-      "summary": "量子计算将以“双指数规律”增长",
-      "url": "https://www.qbitai.com/2026/12/516805.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-13T22:35:32+08:00"
+      "id": "2618ab9d2246",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediat…",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-14T13:00:00+08:00"
     },
     {
-      "id": "65ef49363a6e",
-      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
-      "url": "https://www.qbitai.com/2026/12/516849.html",
-      "source": "量子位",
+      "id": "6606d79d3b6d",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despi…",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "id": "2c88f3ef65db",
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correct…",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "id": "5ae0545e154d",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements,…",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "id": "2f0ab1b3682e",
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed me…",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "id": "9c6dcac455d4",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
       "category": "新模型发布",
-      "published_at": "2026-12-13T14:52:53+08:00"
+      "published_at": "2026-12-14T08:00:00+08:00"
     },
     {
-      "id": "1bd890979664",
-      "title": "OpenAI证明π与e代数独立，只用21页",
-      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "id": "0c4ee0a0049a",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "summary": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
       "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-13T14:30:06+08:00"
-    },
-    {
-      "id": "b8f90c705667",
-      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
-      "summary": "“AI时代的奈飞正在冉冉升起”",
-      "url": "https://www.qbitai.com/2026/12/516815.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-13T12:00:17+08:00"
+      "category": "新工具上线",
+      "published_at": "2026-12-13T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "a0beaac744c1",
@@ -196,24 +296,6 @@
       "published_at": "2026-12-10T23:05:52+08:00"
     },
     {
-      "id": "6038bf24f14a",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T23:00:00+08:00"
-    },
-    {
-      "id": "26704865ba4f",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T22:00:00+08:00"
-    },
-    {
       "id": "59e896b56ef6",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -221,15 +303,6 @@
       "source": "Google DeepMind",
       "category": "新模型发布",
       "published_at": "2026-12-10T21:59:25+08:00"
-    },
-    {
-      "id": "869e6acd58c4",
-      "title": "Additional privacy information for Australian users",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T20:00:00+08:00"
     },
     {
       "id": "2a964702e794",
@@ -314,16 +387,6 @@
       "category": "中文资讯",
       "published_at": "2026-12-08T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "a5f5c3f4a122",
-      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "summary": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "url": "https://www.qbitai.com/2026/12/515753.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-07T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -361,13 +424,13 @@
         "window_hours": 720
       },
       {
-        "id": "a5f5c3f4a122",
-        "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-        "summary": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-        "url": "https://www.qbitai.com/2026/12/515753.html",
+        "id": "0c4ee0a0049a",
+        "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+        "summary": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+        "url": "https://www.qbitai.com/2026/12/516739.html",
         "source": "量子位",
         "category": "新工具上线",
-        "published_at": "2026-12-07T00:00:00+08:00",
+        "published_at": "2026-12-13T00:00:00+08:00",
         "window_hours": 720
       },
       {
