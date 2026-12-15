@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T21:06:12.889973+08:00",
-  "date": "2026-12-15",
+  "updated_at": "2026-12-16T07:54:03.858732+08:00",
+  "date": "2026-12-16",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,150 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "0eed3d618a97",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-12-16T02:00:53+08:00"
+    },
+    {
+      "id": "cfa097ca476c",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-16T02:00:00+08:00"
+    },
+    {
+      "id": "3234257a61f6",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-16T02:00:00+08:00"
+    },
+    {
+      "id": "4474ad40f155",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previou…",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-16T02:00:00+08:00"
+    },
+    {
+      "id": "4655025a1918",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-16T01:30:00+08:00"
+    },
+    {
+      "id": "ba2aeecae33d",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-15T23:47:52+08:00"
+    },
+    {
+      "id": "7b1a45eb0a6a",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-12-15T23:13:08+08:00"
+    },
+    {
+      "id": "a4534d543522",
+      "title": "How scientists really use AI, according to new data",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-15T23:00:00+08:00"
+    },
+    {
+      "id": "77ed80f7ef22",
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-15T22:00:00+08:00"
+    },
+    {
+      "id": "4003730d8f91",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "summary": "商汤SenseNova 6.9 Flash",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-15T21:06:02+08:00"
+    },
+    {
+      "id": "4a688ecfa686",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-15T19:05:05+08:00"
+    },
+    {
+      "id": "daf3681d2e58",
+      "title": "国产超节点，“旗舰”来了！",
+      "summary": "单柜192卡全互连",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-15T18:59:50+08:00"
+    },
+    {
+      "id": "50f353ef4be5",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-15T17:41:45+08:00"
+    },
+    {
+      "id": "43b4ec8eb046",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "summary": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-15T16:49:21+08:00"
+    },
+    {
+      "id": "b998739adf02",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-15T16:00:00+08:00"
+    },
+    {
+      "id": "6276ecf02783",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprise…",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-15T14:00:00+08:00"
+    },
     {
       "id": "b7e79d8a7c8b",
       "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
@@ -60,13 +204,22 @@
       "published_at": "2026-12-15T13:00:00+08:00"
     },
     {
-      "id": "91f25bb73689",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "summary": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "id": "1c1029e3ac6a",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-15T05:49:44+08:00"
+      "category": "新工具上线",
+      "published_at": "2026-12-15T08:00:00+08:00"
+    },
+    {
+      "id": "a914997cff1f",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-12-15T08:00:00+08:00"
     },
     {
       "id": "596894ac2d3e",
@@ -76,24 +229,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-15T04:00:00+08:00"
-    },
-    {
-      "id": "250fe17bbcbb",
-      "title": "Meet Skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-15T02:00:00+08:00"
-    },
-    {
-      "id": "6b47347d51fb",
-      "title": "Is insurance the answer?",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-15T02:00:00+08:00"
     },
     {
       "id": "263a017c80a5",
@@ -114,75 +249,22 @@
       "published_at": "2026-12-15T01:00:57+08:00"
     },
     {
-      "id": "763f7b94f118",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-14T20:00:00+08:00"
-    },
-    {
-      "id": "11dd55c50593",
-      "title": "2万+大学生涌入CANN开源社区搞开发",
-      "summary": "调库侠的尽头是手搓算子",
-      "url": "https://www.qbitai.com/2026/12/517230.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-14T16:29:25+08:00"
-    },
-    {
-      "id": "4ba7dcad9a36",
-      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-      "url": "https://www.qbitai.com/2026/12/517224.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-14T15:38:20+08:00"
-    },
-    {
-      "id": "69ddf4feaed9",
-      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
-      "summary": "“智效比”是模型落地的关键",
-      "url": "https://www.qbitai.com/2026/12/517194.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-14T15:28:29+08:00"
-    },
-    {
-      "id": "52a6a55f3e7f",
-      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
-      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-      "url": "https://www.qbitai.com/2026/12/517193.html",
-      "source": "量子位",
-      "category": "行业新闻",
-      "published_at": "2026-12-14T15:27:50+08:00"
-    },
-    {
-      "id": "11aceda92bae",
-      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
-      "url": "https://www.qbitai.com/2026/12/517161.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-14T15:20:58+08:00"
-    },
-    {
-      "id": "b14c2b6f4293",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-14T08:00:00+08:00"
-    },
-    {
       "id": "0c4ee0a0049a",
       "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
       "summary": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
       "url": "https://www.qbitai.com/2026/12/516739.html",
       "source": "量子位",
       "category": "新工具上线",
+      "published_at": "2026-12-13T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "10f494f37ac0",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "summary": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "source": "量子位",
+      "category": "学术论文",
       "published_at": "2026-12-13T00:00:00+08:00",
       "window_hours": 720
     },
@@ -197,15 +279,6 @@
       "window_hours": 720
     },
     {
-      "id": "34019ad79910",
-      "title": "Easing power grid congestion",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-11T22:59:34+08:00"
-    },
-    {
       "id": "fc2ed65c0ac1",
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across bu…",
@@ -213,42 +286,6 @@
       "source": "Microsoft AI",
       "category": "学术论文",
       "published_at": "2026-12-11T10:00:19+08:00"
-    },
-    {
-      "id": "51f2b3cffcab",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-11T08:00:00+08:00"
-    },
-    {
-      "id": "347d71f1c41d",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-11T08:00:00+08:00"
-    },
-    {
-      "id": "d144f5d457de",
-      "title": "The Open Data Behind Nemotron Models",
-      "summary": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face",
-      "category": "新模型发布",
-      "published_at": "2026-12-11T03:15:09+08:00"
-    },
-    {
-      "id": "1bfd07aab824",
-      "title": "Accurate, robust transcription for real-world audio",
-      "summary": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-11T01:06:40+08:00"
     },
     {
       "id": "baf7193e75c1",
@@ -269,33 +306,6 @@
       "published_at": "2026-12-11T01:00:00+08:00"
     },
     {
-      "id": "6f49eb95de11",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-11T01:00:00+08:00"
-    },
-    {
-      "id": "e3583bb0345f",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-11T01:00:00+08:00"
-    },
-    {
-      "id": "3f30a6934e72",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-11T00:00:00+08:00"
-    },
-    {
       "id": "c7cf57931213",
       "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
       "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
@@ -306,52 +316,6 @@
       "window_hours": 720
     },
     {
-      "id": "043929fbd304",
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "summary": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "url": "https://www.qbitai.com/2026/12/516515.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-11T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "cf110853a2fa",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "summary": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-10T23:05:52+08:00"
-    },
-    {
-      "id": "59e896b56ef6",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T21:59:25+08:00"
-    },
-    {
-      "id": "ede7fc8631d5",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-10T06:30:00+08:00"
-    },
-    {
-      "id": "f86062a39cd2",
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at",
-      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open …",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-      "source": "NVIDIA AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-09T00:12:03+08:00"
-    },
-    {
       "id": "e3b2acd81bcb",
       "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
       "summary": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
@@ -360,15 +324,6 @@
       "category": "新模型发布",
       "published_at": "2026-12-09T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "00e8920eed20",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "summary": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-08T22:20:38+08:00"
     }
   ],
   "qbitai_hot": {
@@ -416,13 +371,13 @@
         "window_hours": 720
       },
       {
-        "id": "043929fbd304",
-        "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-        "summary": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-        "url": "https://www.qbitai.com/2026/12/516515.html",
+        "id": "10f494f37ac0",
+        "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+        "summary": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+        "url": "https://www.qbitai.com/2026/12/516751.html",
         "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-12-11T00:00:00+08:00",
+        "category": "学术论文",
+        "published_at": "2026-12-13T00:00:00+08:00",
         "window_hours": 720
       }
     ]
