@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:06:07.026414+08:00",
+  "updated_at": "2026-12-15T21:06:12.889973+08:00",
   "date": "2026-12-15",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,6 +15,60 @@
   },
   "items": [
     {
+      "id": "b7e79d8a7c8b",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but a…",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-15T13:00:00+08:00"
+    },
+    {
+      "id": "299b6b98a19f",
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastru…",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-15T13:00:00+08:00"
+    },
+    {
+      "id": "96b0f98fe457",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with…",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-15T13:00:00+08:00"
+    },
+    {
+      "id": "2cef7356d2f2",
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "summary": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields wit…",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-15T13:00:00+08:00"
+    },
+    {
+      "id": "e5525d798b5d",
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "summary": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information …",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-15T13:00:00+08:00"
+    },
+    {
+      "id": "91f25bb73689",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-15T05:49:44+08:00"
+    },
+    {
       "id": "596894ac2d3e",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday…",
@@ -28,6 +82,15 @@
       "title": "Meet Skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-15T02:00:00+08:00"
+    },
+    {
+      "id": "6b47347d51fb",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-15T02:00:00+08:00"
@@ -49,6 +112,15 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-15T01:00:57+08:00"
+    },
+    {
+      "id": "763f7b94f118",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-14T20:00:00+08:00"
     },
     {
       "id": "11dd55c50593",
@@ -96,55 +168,10 @@
       "published_at": "2026-12-14T15:20:58+08:00"
     },
     {
-      "id": "2618ab9d2246",
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediat…",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-14T13:00:00+08:00"
-    },
-    {
-      "id": "6606d79d3b6d",
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despi…",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-14T13:00:00+08:00"
-    },
-    {
-      "id": "2c88f3ef65db",
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correct…",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-14T13:00:00+08:00"
-    },
-    {
-      "id": "5ae0545e154d",
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements,…",
-      "url": "https://arxiv.org/abs/2612.17425",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-14T13:00:00+08:00"
-    },
-    {
-      "id": "2f0ab1b3682e",
-      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed me…",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-14T13:00:00+08:00"
-    },
-    {
-      "id": "9c6dcac455d4",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "id": "b14c2b6f4293",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-14T08:00:00+08:00"
@@ -160,13 +187,14 @@
       "window_hours": 720
     },
     {
-      "id": "a0beaac744c1",
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "category": "新工具上线",
-      "published_at": "2026-12-12T03:00:00+08:00"
+      "id": "184f8807af67",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "summary": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-12T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "34019ad79910",
@@ -193,15 +221,6 @@
       "url": "https://huggingface.co/blog/training-swarms-part-2",
       "source": "Hugging Face",
       "category": "开源项目",
-      "published_at": "2026-12-11T08:00:00+08:00"
-    },
-    {
-      "id": "e9e709dd7903",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before t…",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "category": "新模型发布",
       "published_at": "2026-12-11T08:00:00+08:00"
     },
     {
@@ -287,6 +306,16 @@
       "window_hours": 720
     },
     {
+      "id": "043929fbd304",
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "summary": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
       "id": "cf110853a2fa",
       "title": "Training the next Olmo with Google Cloud TPUs",
       "summary": "Training the next Olmo with Google Cloud TPUs",
@@ -303,15 +332,6 @@
       "source": "Google DeepMind",
       "category": "新模型发布",
       "published_at": "2026-12-10T21:59:25+08:00"
-    },
-    {
-      "id": "2a964702e794",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-10T17:18:08+08:00"
     },
     {
       "id": "ede7fc8631d5",
@@ -349,44 +369,6 @@
       "source": "Google DeepMind",
       "category": "新模型发布",
       "published_at": "2026-12-08T22:20:38+08:00"
-    },
-    {
-      "id": "9dc88386aad0",
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factor…",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "source": "NVIDIA AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-08T07:05:46+08:00"
-    },
-    {
-      "id": "f54128ca3bfc",
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDI…",
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "source": "NVIDIA AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-08T06:09:17+08:00"
-    },
-    {
-      "id": "148bcaa6503c",
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "summary": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "url": "https://www.qbitai.com/2026/12/515954.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-08T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "5fb3341c1a0d",
-      "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-      "summary": "KV Cache成本狂降99.4%！MiniMax源神启动",
-      "url": "https://www.qbitai.com/2026/12/515883.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-08T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -401,16 +383,6 @@
         "source": "量子位",
         "category": "新模型发布",
         "published_at": "2026-12-09T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "148bcaa6503c",
-        "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-        "summary": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-        "url": "https://www.qbitai.com/2026/12/515954.html",
-        "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-12-08T00:00:00+08:00",
         "window_hours": 720
       },
       {
@@ -434,13 +406,23 @@
         "window_hours": 720
       },
       {
-        "id": "5fb3341c1a0d",
-        "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-        "summary": "KV Cache成本狂降99.4%！MiniMax源神启动",
-        "url": "https://www.qbitai.com/2026/12/515883.html",
+        "id": "184f8807af67",
+        "title": "Qwen-SVG离大谱，连声音都能Coding了",
+        "summary": "Qwen-SVG离大谱，连声音都能Coding了",
+        "url": "https://www.qbitai.com/2026/12/516721.html",
         "source": "量子位",
         "category": "中文资讯",
-        "published_at": "2026-12-08T00:00:00+08:00",
+        "published_at": "2026-12-12T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "043929fbd304",
+        "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+        "summary": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+        "url": "https://www.qbitai.com/2026/12/516515.html",
+        "source": "量子位",
+        "category": "新工具上线",
+        "published_at": "2026-12-11T00:00:00+08:00",
         "window_hours": 720
       }
     ]
