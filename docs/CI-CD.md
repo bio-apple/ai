@@ -37,10 +37,23 @@ npm run build && DIST=dist python3 scripts/validate_ci.py
 
 ## Secrets / Variables
 
-| 名称              | 用途                                          |
-| ----------------- | --------------------------------------------- |
-| 分析 ID           | `GA_MEASUREMENT_ID` · `CLARITY_PROJECT_ID` 等 |
-| `YOUTUBE_API_KEY` | `daily-videos.yml` YouTube Data API v3        |
-| 视频同步          | 见 [CLOUDFLARE-SYNC.md](./CLOUDFLARE-SYNC.md) |
+| 名称              | 用途                                                                 |
+| ----------------- | -------------------------------------------------------------------- |
+| 本站页面浏览      | `CLOUDFLARE_BEACON_TOKEN`，仅 `pages.yml` 注入。没有它时发布仍然成功 |
+| 其他分析 ID       | `GA_MEASUREMENT_ID` · `CLARITY_PROJECT_ID` 等，本次不启用            |
+| `YOUTUBE_API_KEY` | `daily-videos.yml` YouTube Data API v3                               |
+| 视频同步          | 见 [CLOUDFLARE-SYNC.md](./CLOUDFLARE-SYNC.md)                        |
 
 分析与 CSP 细节：[SECURITY.md](./SECURITY.md)
+
+## 本站页面浏览
+
+维护者在 [Cloudflare Web Analytics](https://dash.cloudflare.com/) 查看。站点页面上没有入口，也不展示数字。
+
+1. 在 Web Analytics 添加站点，主机名填 `bio-apple.github.io`，不要写成 `/ai/`。
+2. 把 beacon token 放进仓库 Secret `CLOUDFLARE_BEACON_TOKEN`。只有发布构建会把它写入线上的 `analytics-config.json`。没配 Secret 时，发布和 CI 照常成功，只是不记数。
+3. 不要把 token 写进仓库或 `.env.local`。它会随线上页面公开下发，只标识这个站点，不是账号 API token。本地预览即使构建结果里带了 token，也不会发送。
+4. 看数时把 Exclude Bots 设为 Yes。看数电脑的时区设为上海，控制台时区选 Local。
+5. 数字是近似值。近七天按收到的记录计，更早会抽样，大约只能看到最近六个月。查询参数不会出现在路径里。首页路径是 `/ai/`，其余页面带 `.html`。
+
+选择原因见 [adr/0001-cloudflare-web-analytics.md](./adr/0001-cloudflare-web-analytics.md)。

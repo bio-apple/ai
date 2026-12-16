@@ -116,6 +116,11 @@ self.addEventListener('fetch', (event) => {
   }
   if (!sameOrigin(url)) return;
   if (url.pathname.endsWith('/sw.js')) return;
+  // 统计配置每次走网络。配上 token 后不必等旧的空配置过期。
+  if (url.pathname.endsWith('/analytics-config.json')) {
+    event.respondWith(fetch(request));
+    return;
+  }
 
   if (request.mode === 'navigate' || request.headers.get('accept')?.includes('text/html')) {
     event.respondWith(networkFirst(request));

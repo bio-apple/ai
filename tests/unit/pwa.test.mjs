@@ -23,4 +23,5 @@ test('PWA manifest and service worker cover the knowledge shell', () => {
   assert.match(sw, /knowledge\.js/);
   assert.match(sw, /skipWaiting/);
   assert.match(sw, /clients\.claim/);
+  assert.match(sw, /analytics-config\.json[\s\S]*?respondWith\(fetch\(request\)\)/);
 });

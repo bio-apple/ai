@@ -68,8 +68,14 @@ function initUmami() {
   document.head.appendChild(s);
 }
 
+/** 仅线上主机名发送。本地构建即使带了 token 也不记入统计后台。 */
+function isProductionAnalyticsHost() {
+  return location.hostname === 'bio-apple.github.io';
+}
+
 /** 无 cookie：Cloudflare Web Analytics beacon */
 function initCloudflareWebAnalytics() {
+  if (!isProductionAnalyticsHost()) return;
   const token = (analyticsConfig.cloudflare_beacon_token || '').trim();
   if (!token) return;
   const s = document.createElement('script');
@@ -116,7 +122,7 @@ async function loadAnalyticsConfig() {
   const base = document.documentElement?.dataset?.base || document.body?.dataset?.assetBase || '';
   const prefix = String(base).replace(/\/?$/, '/');
   try {
-    const res = await fetch(`${prefix}analytics-config.json`, { cache: 'default' });
+    const res = await fetch(`${prefix}analytics-config.json`, { cache: 'no-store' });
     if (res.ok) {
       const data = await res.json();
       analyticsConfig = { ...analyticsConfig, ...data };
