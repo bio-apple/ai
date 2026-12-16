@@ -5,33 +5,19 @@
 
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
+from pathlib import Path
 from typing import Any
 
-# 标题尾部常见源站名（OG/RSS 常写成「标题 | OpenAI」）
-_KNOWN_TRAILING_SOURCES = (
-    "OpenAI",
-    "Anthropic",
-    "量子位",
-    "机器之心",
-    "新智元",
-    "智源社区",
-    "智源",
-    "Google DeepMind",
-    "DeepMind",
-    "Google AI",
-    "NVIDIA AI",
-    "NVIDIA Blog",
-    "Hugging Face",
-    "HuggingFace",
-    "TechCrunch",
-    "The Verge",
-    "VentureBeat",
-    "arXiv cs.AI",
-    "arXiv",
-    "GitHub Trending",
-    "GitHub",
+# 标题尾部常见源站名（OG/RSS 常写成「标题 | OpenAI」）。名单与浏览器同一份。
+_KNOWN_TRAILING_SOURCES = tuple(
+    json.loads(
+        (Path(__file__).resolve().parents[1] / "lib" / "news-trailing-sources.json").read_text(
+            encoding="utf-8"
+        )
+    )
 )
 
 _TRAILING_SEP = r"[\s\|/·•・\-–—\uFF5C\uFF0F\uFF1A:：]+"

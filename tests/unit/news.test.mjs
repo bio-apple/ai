@@ -26,6 +26,34 @@ test('news page has no standalone qbitai hot section', () => {
   assert.match(newsPage, /hotPayload\.items/);
 });
 
+test('news.js fails when 新闻归一 is not loaded', () => {
+  const document = {
+    readyState: 'loading',
+    addEventListener() {},
+    getElementById() {
+      return null;
+    },
+  };
+  const sandbox = {
+    window: { document },
+    document,
+    Date,
+    Number,
+    String,
+    Array,
+    Map,
+    Set,
+    Math,
+    console,
+  };
+  vm.createContext(sandbox);
+  vm.runInContext(`${newsJs}\nthis.mergeNewsPayload = mergeNewsPayload;`, sandbox);
+  assert.throws(
+    () => sandbox.mergeNewsPayload({ items: [{ title: 'a', url: 'https://example.test' }] }),
+    /新闻归一未加载/,
+  );
+});
+
 test('week filter keeps qbitai hot items via per-item window_hours', () => {
   const document = {
     readyState: 'loading',

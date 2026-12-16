@@ -154,53 +154,18 @@ function truncateText(text, max = 72) {
   return `${t.slice(0, max - 1)}…`;
 }
 
-function normalizeNewsTitle(title) {
-  const fn = window.BioAI?.normalizeNewsTitle;
-  if (typeof fn === 'function') return fn(title);
-  return String(title || '')
-    .normalize('NFKC')
-    .replace(/\u3000/g, ' ')
-    .trim()
-    .toLowerCase()
-    .replace(/\s+/g, ' ');
-}
-
-function stripTrailingSource(title, source = '') {
-  const fn = window.BioAI?.stripTrailingSource;
-  if (typeof fn === 'function') return fn(title, source);
-  return String(title || '')
-    .replace(/\u3000/g, ' ')
-    .trim();
+function newsNormalize(name) {
+  const fn = window.BioAI?.[name];
+  if (typeof fn !== 'function') throw new Error(`新闻归一未加载：${name}`);
+  return fn;
 }
 
 function displayNewsTitle(item) {
-  const fn = window.BioAI?.displayNewsTitle;
-  if (typeof fn === 'function') return fn(item);
-  return stripTrailingSource(item?.title || '', item?.source || '');
+  return newsNormalize('displayNewsTitle')(item);
 }
 
-/** 标题或 URL 相同只保留最新 published_at（与 lib/news-normalize.js 一致） */
 function dedupeNewsItems(items) {
-  const fn = window.BioAI?.dedupeNewsItems;
-  if (typeof fn === 'function') return fn(items);
-  const sorted = [...(items || [])].sort((a, b) => {
-    const ta = String(a?.published_at || '');
-    const tb = String(b?.published_at || '');
-    return ta < tb ? 1 : ta > tb ? -1 : 0;
-  });
-  const seenTitle = new Set();
-  const seenUrl = new Set();
-  const out = [];
-  for (const item of sorted) {
-    const titleKey = normalizeNewsTitle(item.title);
-    const url = String(item.url || '').trim();
-    if (url && seenUrl.has(url)) continue;
-    if (titleKey && seenTitle.has(titleKey)) continue;
-    if (url) seenUrl.add(url);
-    if (titleKey) seenTitle.add(titleKey);
-    out.push(item);
-  }
-  return out;
+  return newsNormalize('dedupeNewsItems')(items);
 }
 
 function groupNewsByCategory(items) {

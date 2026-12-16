@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { countForPath } from '../../lib/pageviews.js';
+import { countForPath, loadPageviewCount } from '../../lib/pageviews.js';
 import { addCounts, collectPaths, dateWindows } from '../../workers/pageviews/src/aggregate.js';
 import { ensureSnapshot, readSnapshot, refresh } from '../../workers/pageviews/src/index.js';
 
@@ -11,6 +11,74 @@ test('countForPath uses the browser path and treats a missing path as zero', () 
   assert.equal(countForPath('/ai/tools/hub.html', snapshot), 0);
   assert.equal(countForPath('/ai/', { ready: false, paths: {} }), null);
   assert.equal(countForPath('/ai/?q=1', snapshot), 0);
+});
+
+function clock() {
+  let t = 0;
+  return {
+    now: () => t,
+    sleep: async (ms) => {
+      t += ms;
+    },
+  };
+}
+
+function jsonResponse(body, ok = true) {
+  return {
+    ok,
+    async json() {
+      return body;
+    },
+  };
+}
+
+test('loadPageviewCount waits until the snapshot is ready', async () => {
+  const time = clock();
+  let snapshots = 0;
+  const count = await loadPageviewCount({
+    pathname: '/ai/',
+    base: '/ai/',
+    now: time.now,
+    sleep: time.sleep,
+    fetchImpl: async (url) => {
+      if (String(url).endsWith('pageviews-config.json')) {
+        return jsonResponse({ api_url: 'https://example.test/' });
+      }
+      snapshots += 1;
+      if (snapshots === 1) return jsonResponse({ ready: false, paths: {} });
+      return jsonResponse({ ready: true, paths: { '/ai/': 10 } });
+    },
+  });
+  assert.equal(count, 10);
+  assert.equal(snapshots, 2);
+});
+
+test('loadPageviewCount shows zero when the ready snapshot lacks the path', async () => {
+  const count = await loadPageviewCount({
+    pathname: '/ai/tools/hub.html',
+    base: '/ai',
+    fetchImpl: async (url) => {
+      if (String(url).endsWith('pageviews-config.json')) {
+        return jsonResponse({ api_url: 'https://example.test' });
+      }
+      return jsonResponse({ ready: true, paths: { '/ai/': 10 } });
+    },
+  });
+  assert.equal(count, 0);
+});
+
+test('loadPageviewCount stays hidden when config has no address', async () => {
+  let snapshots = 0;
+  const count = await loadPageviewCount({
+    pathname: '/ai/',
+    base: '/',
+    fetchImpl: async (url) => {
+      if (String(url).endsWith('pageviews.json')) snapshots += 1;
+      return jsonResponse({ api_url: '' });
+    },
+  });
+  assert.equal(count, null);
+  assert.equal(snapshots, 0);
 });
 
 test('addCounts keeps this host and sums page views', () => {
