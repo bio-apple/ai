@@ -37,7 +37,8 @@ const {
   includeKnowledge = false,
 } = Astro.props;
 
-const scriptList = [...scripts];
+// lib/core.js 提供 window.BioAI 核心工具，始终最先加载；页面 scripts 无需重复声明
+const scriptList = scripts.includes('lib/core.js') ? [...scripts] : ['lib/core.js', ...scripts];
 if (includeKnowledge && !scriptList.includes('vendor/fuse.min.js')) {
   scriptList.unshift('vendor/fuse.min.js');
 }

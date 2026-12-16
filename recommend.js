@@ -30,7 +30,7 @@
     }
   }
 
-  fetch('recommend-rules.json', { cache: 'default' })
+  fetch(window.BioAI.resolveAssetUrl('recommend-rules.json'), { cache: 'default' })
     .then((r) => (r.ok ? r.json() : null))
     .then((rules) => {
       if (rules) applyRules(rules);
@@ -59,10 +59,8 @@
     return bestScore > 0 ? best : null;
   }
 
-  function siteBase() {
-    const raw = document.documentElement.dataset.base || '/';
-    return raw.endsWith('/') ? raw : `${raw}/`;
-  }
+  // window.BioAI 由 lib/core.js 提供
+  const siteBase = window.BioAI.siteBase;
 
   function escape(s) {
     const d = document.createElement('div');

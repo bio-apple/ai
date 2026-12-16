@@ -1,12 +1,8 @@
 const navTabs = document.querySelectorAll('.nav-tab');
-const _navItems = document.querySelectorAll('.nav-tab, .nav-dropdown-item');
 const sections = document.querySelectorAll('.section');
 
-function escapeHtml(s) {
-  const d = document.createElement('div');
-  d.textContent = s;
-  return d.innerHTML;
-}
+// window.BioAI 由 lib/core.js（布局首个脚本）提供
+const { escapeHtml, siteBase } = window.BioAI;
 
 function highlightMatch(text, query) {
   if (!query) return escapeHtml(text);
@@ -251,11 +247,6 @@ const HOME_HASH_ANCHORS = new Set([
   'home-community',
   'home-ai-map',
 ]);
-
-function siteBase() {
-  const raw = document.documentElement.dataset.base || '/ai/';
-  return raw.endsWith('/') ? raw : `${raw}/`;
-}
 
 function applyLocationHash() {
   const hash = location.hash.replace('#', '');

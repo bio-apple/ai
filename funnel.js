@@ -71,10 +71,8 @@
     }
   }
 
-  function siteBase() {
-    const raw = document.documentElement?.dataset?.base || '/';
-    return raw.endsWith('/') ? raw : `${raw}/`;
-  }
+  // window.BioAI 由 lib/core.js 提供
+  const siteBase = window.BioAI.siteBase;
 
   function pageType() {
     const path = (location.pathname || '').replace(/\/+$/, '');

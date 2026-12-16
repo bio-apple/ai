@@ -3,7 +3,7 @@
  * 脚本 URL 带内容哈希（window.__BIOAI_ASSET_V__，由布局注入），避免 CDN/浏览器吃到旧文件。
  */
 (function () {
-  const base = (document.documentElement.dataset.base || '/ai/').replace(/\/?$/, '/');
+  const base = window.BioAI.siteBase();
   /** @type {Map<string, Promise<void>>} */
   const inflight = new Map();
   const loaded = new Set();

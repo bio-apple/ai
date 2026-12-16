@@ -52,10 +52,8 @@
     return `${y}-${m}-${day}`;
   }
 
-  function siteBase() {
-    const raw = document.documentElement.dataset.base || '/';
-    return raw.endsWith('/') ? raw : `${raw}/`;
-  }
+  // window.BioAI 由 lib/core.js 提供
+  const siteBase = window.BioAI.siteBase;
 
   function emptyLocal() {
     return { date: todayKey(), page_views: 0, clicks: 0, by_tool: {} };
@@ -191,11 +189,7 @@
     host.dataset.opsSyncedAt = lastSyncedAt ? String(lastSyncedAt) : '';
   }
 
-  function escapeHtml(s) {
-    const d = document.createElement('div');
-    d.textContent = s == null ? '' : String(s);
-    return d.innerHTML;
-  }
+  const escapeHtml = window.BioAI.escapeHtml;
 
   function escapeAttr(s) {
     return String(s || '')
