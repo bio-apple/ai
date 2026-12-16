@@ -1,11 +1,12 @@
 /** 从 config/csp.json 生成 Content-Security-Policy（_headers 与 SecurityMeta 共用） */
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import cspConfig from '../../config/csp.json' with { type: 'json' };
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const CONFIG_PATH = path.join(ROOT, 'config', 'csp.json');
-const SITE_PATH = path.join(ROOT, 'data', 'site.json');
+function siteJsonPath() {
+  // Astro 预渲染会打包本模块，import.meta.url 不再指向源码树；用 cwd 读 data/
+  return path.join(process.cwd(), 'data', 'site.json');
+}
 
 function videoSyncConnectOrigins() {
   const origins = new Set();
@@ -19,7 +20,7 @@ function videoSyncConnectOrigins() {
   }
   if (!origins.size) {
     try {
-      const site = JSON.parse(fs.readFileSync(SITE_PATH, 'utf8'));
+      const site = JSON.parse(fs.readFileSync(siteJsonPath(), 'utf8'));
       const api = site?.video_preview_sync?.api_url?.trim();
       if (api) origins.add(new URL(api.replace(/\/$/, '')).origin);
     } catch {
@@ -40,7 +41,7 @@ function videoSyncConnectOrigins() {
 
 /** @param {{ forMeta?: boolean }} [opts] */
 export function buildCspPolicy(opts = {}) {
-  const cfg = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf8'));
+  const cfg = cspConfig;
   const omit = new Set(opts.forMeta ? cfg.metaOmit || [] : []);
   const extraConnect = videoSyncConnectOrigins();
   const parts = [];
