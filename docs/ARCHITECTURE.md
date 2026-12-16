@@ -45,12 +45,12 @@ flowchart TB
   JS --> JSON_RT
 ```
 
-| 层级   | 技术                   | 职责                                                         |
-| ------ | ---------------------- | ------------------------------------------------------------ |
-| 内容层 | `data/` + 抓取脚本     | 站点文案、工具、对比、排行、本地部署；新闻/视频/课程定时刷新 |
+| 层级   | 技术                   | 职责                                                                            |
+| ------ | ---------------------- | ------------------------------------------------------------------------------- |
+| 内容层 | `data/` + 抓取脚本     | 站点文案、工具、对比、排行、本地部署；新闻/视频/课程定时刷新                    |
 | 构建层 | Astro 5 SSG + prebuild | 编译约 23–26 个 HTML 页（含 404 / legacy redirects），打包 CSS/JS，生成搜索索引 |
-| 交付层 | GitHub Pages           | 托管 `dist/`，无服务端运行时                                 |
-| 交互层 | 原生 JS + Fuse.js      | Tab、全站搜索、推荐、漏斗埋点、虚拟列表、链接兜底            |
+| 交付层 | GitHub Pages           | 托管 `dist/`，无服务端运行时                                                    |
+| 交互层 | 原生 JS + Fuse.js      | Tab、全站搜索、推荐、漏斗埋点、虚拟列表、链接兜底                               |
 
 ---
 
@@ -84,10 +84,10 @@ flowchart LR
 
 **两种布局壳：**
 
-| 布局                     | 用于                          | 特点                                         |
-| ------------------------ | ----------------------------- | -------------------------------------------- |
+| 布局                     | 用于                          | 特点                                                                |
+| ------------------------ | ----------------------------- | ------------------------------------------------------------------- |
 | `HomeLayout.astro`       | `index.astro`                 | SPA 式 Tab、Hero、知识库 FAB、推荐助手（领域地图在简报后，非 Hero） |
-| `StandaloneLayout.astro` | 工具页 / 对比 / 指南 / 排行等 | 独立 `<main>`、面包屑、可选知识库 FAB        |
+| `StandaloneLayout.astro` | 工具页 / 对比 / 指南 / 排行等 | 独立 `<main>`、面包屑、可选知识库 FAB                               |
 
 关键组件：`HomeAiMap.astro`（领域地图）、`Breadcrumb.astro` / `StandalonePageHeader.astro`、`GlobalSearch.astro`。
 
@@ -186,18 +186,19 @@ flowchart TB
 
 ### 3.4 客户端模块（浏览器）
 
-| 模块     | 文件                            | 职责                                                          |
-| -------- | ------------------------------- | ------------------------------------------------------------- |
-| 搜索     | `app.js` + `GlobalSearch.astro` | 多实例 Fuse；fixed 下拉；`preferSearchHits`；提交按钮 / Enter |
-| 领域地图 | `HomeAiMap.astro`               | 简报后内联 SVG 闭合椭圆关系图；跟主题 / 窄屏；非 Hero、非位图 |
-| 面包屑   | `Breadcrumb.astro`              | 专区「首页 / …」；独立页经 `StandalonePageHeader`             |
-| 漏斗     | `funnel.js` → `analytics.js`    | `journey_id` / `funnel_step` enrich                           |
-| 虚拟列表 | `lib/virtual-list.js`           | 榜单 / GitHub 热门（视频区已改为整页网格）                    |
-| 链接兜底 | `lib/link-guard.js`             | noreferrer、图片兜底、GitHub 404                              |
-| 本地部署 | `HomeLocalDeploy.astro`         | SSG 卡片（`data/local-deploy.json`）；`#section-local`        |
-| 懒加载   | `lazy-sections.js`              | Tab 进入后再拉 `fetch-json` + 业务脚本（不含 section-local）  |
-| 知识助手 | `knowledge.js`                  | idle / FAB 交互后再加载；面板内焦点陷阱                       |
-| 工具中心 | `hub.ts` + `hub.astro`          | 对比表「工具」列 → `tools/{id}.html`（含 jimeng）             |
+| 模块     | 文件                            | 职责                                                                            |
+| -------- | ------------------------------- | ------------------------------------------------------------------------------- |
+| 搜索     | `app.js` + `GlobalSearch.astro` | 多实例 Fuse；fixed 下拉；`preferSearchHits`；提交按钮 / Enter                   |
+| 领域地图 | `HomeAiMap.astro`               | 简报后内联 SVG 闭合椭圆关系图；跟主题 / 窄屏；非 Hero、非位图                   |
+| 面包屑   | `Breadcrumb.astro`              | 专区「首页 / …」；独立页经 `StandalonePageHeader`                               |
+| 漏斗     | `funnel.js` → `analytics.js`    | `journey_id` / `funnel_step` enrich                                             |
+| 虚拟列表 | `lib/virtual-list.js`           | 榜单 / GitHub 热门（视频区已改为整页网格）                                      |
+| 链接兜底 | `lib/link-guard.js`             | noreferrer、图片兜底、GitHub 404                                                |
+| 核心工具 | `lib/core.js`                   | `window.BioAI`（siteBase/resolveAssetUrl/escapeHtml/externalRel）；布局首个脚本 |
+| 本地部署 | `HomeLocalDeploy.astro`         | SSG 卡片（`data/local-deploy.json`）；`#section-local`                          |
+| 懒加载   | `lazy-sections.js`              | Tab 进入后再拉 `fetch-json` + 业务脚本（不含 section-local）                    |
+| 知识助手 | `knowledge.js`                  | idle / FAB 交互后再加载；面板内焦点陷阱                                         |
+| 工具中心 | `hub.ts` + `hub.astro`          | 对比表「工具」列 → `tools/{id}.html`（含 jimeng）                               |
 
 详见 [FRONTEND.md](./FRONTEND.md)。
 
@@ -217,12 +218,12 @@ flowchart LR
   MAIN --> DEPLOY
 ```
 
-| 工作流              | 脚本 / 动作             | 产出 / 作用                                        |
-| ------------------- | ----------------------- | -------------------------------------------------- |
-| `daily-refresh.yml` | 串行调用各 `fetch_*.py` | 视频→课程→排行；一次 push + deploy；lychee         |
-| `daily-news.yml`    | `fetch_ai_news.py`      | 北京 07:30/10:00/12:00/20:00 刷新新闻并派发 deploy |
-| `daily-videos/courses/rankings/link-check.yml` | 单频道（仅手动） | 救急重跑；视频规则变更请 `force=true`（不含已定时的 refresh/news） |
-| `site-health.yml`   | `check_site_health.py`  | 线上 JSON 新鲜度探针                               |
+| 工作流                                         | 脚本 / 动作             | 产出 / 作用                                                        |
+| ---------------------------------------------- | ----------------------- | ------------------------------------------------------------------ |
+| `daily-refresh.yml`                            | 串行调用各 `fetch_*.py` | 视频→课程→排行；一次 push + deploy；lychee                         |
+| `daily-news.yml`                               | `fetch_ai_news.py`      | 北京 07:30/10:00/12:00/20:00 刷新新闻并派发 deploy                 |
+| `daily-videos/courses/rankings/link-check.yml` | 单频道（仅手动）        | 救急重跑；视频规则变更请 `force=true`（不含已定时的 refresh/news） |
+| `site-health.yml`                              | `check_site_health.py`  | 线上 JSON 新鲜度探针                                               |
 
 视频分桶由 `config/video-fetch.yaml` 定义：YouTube/B站各自 24h Top1、3d/7d/30d Top3、100d Top6（阈值 1000/5000/10000/100000/1000000），每平台 ≤16。详见 [CONTENT-OPS.md](./CONTENT-OPS.md) §4.3。
 
@@ -269,8 +270,6 @@ flowchart TB
 | **daily-news.yml**    | cron 07:30/10:00/12:00/20:00（北京）= UTC 23:30 / 02:00 / 04:00 / 12:00 | 新闻热点多档刷新 + deploy                        |
 
 push `main` 时 **ci.yml 与 deploy.yml 并行**；deploy 不推 `gh-pages` 分支，而是使用官方 `actions/deploy-pages` 制品部署。
-
-
 
 ---
 
@@ -329,7 +328,7 @@ src/pages/            # Astro 路由 → HTML
 src/components/       # HomeAiMap / HomeLocalDeploy / Breadcrumb / GlobalSearch / SeoHead …
 src/layouts/          # 页面壳
 src/lib/              # data 加载、路径、hub 对比映射、Schema.org（schema.ts）
-lib/                  # 浏览器共享：fetch-json / virtual-list / link-guard
+lib/                  # 浏览器共享：core / fetch-json / virtual-list / link-guard
 scripts/              # prebuild / 抓取 / 校验
 css/ + *.js           # 样式与运行时脚本
 dist/                 # 构建产物（不提交）
@@ -342,4 +341,3 @@ public/               # prebuild 中间产物（不提交）
 
 - [DATA-MODEL.md](./DATA-MODEL.md) — 核心 JSON 字段与 Schema
 - [FRONTEND.md](./FRONTEND.md) — 浏览器端能力（含漏斗埋点）
-
