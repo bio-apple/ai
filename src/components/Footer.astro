@@ -1,5 +1,5 @@
 ---
-import { asset, homeHref } from '../lib/paths';
+import { asset, assetVersioned, homeHref } from '../lib/paths';
 
 interface FooterLink {
   label: string;
@@ -40,5 +40,7 @@ function resolveHref(href: string) {
       )
     }
     <p class="site-footer-copy">{text}</p>
+    <p class="site-footer-pageviews" data-pageviews hidden>本页浏览</p>
   </div>
+  <script is:inline type="module" src={assetVersioned('lib/pageviews.js')}></script>
 </footer>

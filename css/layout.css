@@ -711,8 +711,13 @@ footer {
   font-weight: 600;
 }
 
-.site-footer-copy {
+.site-footer-copy,
+.site-footer-pageviews {
   margin: 0;
+}
+
+.site-footer-pageviews {
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
 .site-footer a,

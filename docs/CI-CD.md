@@ -48,7 +48,7 @@ npm run build && DIST=dist python3 scripts/validate_ci.py
 
 ## 本站页面浏览
 
-维护者在 [Cloudflare Web Analytics](https://dash.cloudflare.com/) 查看。站点页面上没有入口，也不展示数字。
+维护者在 [Cloudflare Web Analytics](https://dash.cloudflare.com/) 查看。站点页面上不放后台入口。页脚数字见下一节。
 
 1. 在 Web Analytics 添加站点，主机名填 `bio-apple.github.io`，不要写成 `/ai/`。
 2. 把 beacon token 放进仓库 Secret `CLOUDFLARE_BEACON_TOKEN`。只有发布构建会把它写入线上的 `analytics-config.json`。没配 Secret 时，发布和 CI 照常成功，只是不记数。
@@ -57,3 +57,13 @@ npm run build && DIST=dist python3 scripts/validate_ci.py
 5. 数字是近似值。近七天按收到的记录计，更早会抽样，大约只能看到最近六个月。查询参数不会出现在路径里。首页路径是 `/ai/`，其余页面带 `.html`。
 
 选择原因见 [adr/0001-cloudflare-web-analytics.md](./adr/0001-cloudflare-web-analytics.md)。
+
+## 页脚上的本页浏览
+
+每一页页脚在打开后再读一份公开数字，显示「本页浏览」和整数。还没有成功同步过时，这一行不出现。
+
+1. 建一把只能读账号分析数据的 API token，放进 Secret `CLOUDFLARE_ANALYTICS_API_TOKEN`。不要复用 beacon token，也不要复用部署 Worker 的那把 token。
+2. 打开 Web Analytics 里 `bio-apple.github.io` 的管理页，地址中 `web-analytics/edit/` 后面的那段是站点标记。放进 Secret `CLOUDFLARE_WEB_ANALYTICS_SITE_TAG`（已经建好的就是这一项）。同名 Variable 只在 Secret 为空时作后备。
+3. 再跑一次 [Deploy GitHub Pages](https://github.com/bio-apple/ai/actions/workflows/pages.yml)。定时任务每 10 分钟写一次公开数字。第一次成功之前，页脚不出现。
+
+同步失败时，公开数字保持上一份。某页在成功的快照里没有记录，页脚显示 0。

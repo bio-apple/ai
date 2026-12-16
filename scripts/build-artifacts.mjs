@@ -420,6 +420,9 @@ export function buildArtifacts(outDir = path.join(ROOT, 'public')) {
   writeOut(outDir, 'search-index.json', searchIndex);
   writeOut(outDir, 'recommend-rules.json', recommendRules);
   writeOut(outDir, 'analytics-config.json', analyticsCfg);
+  writeOut(outDir, 'pageviews-config.json', {
+    api_url: (process.env.PAGEVIEWS_API_URL || '').trim().replace(/\/$/, ''),
+  });
 
   const localSrc = path.join(DATA, 'local-deploy.json');
   if (fs.existsSync(localSrc)) {
