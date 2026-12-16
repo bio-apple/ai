@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { countForPath } from '../../lib/pageviews.js';
 import { addCounts, collectPaths, dateWindows } from '../../workers/pageviews/src/aggregate.js';
-import { refresh } from '../../workers/pageviews/src/index.js';
+import { ensureSnapshot, readSnapshot, refresh } from '../../workers/pageviews/src/index.js';
 
 test('countForPath uses the browser path and treats a missing path as zero', () => {
   const snapshot = { ready: true, paths: { '/ai/': 12, '/ai/index.html': 3 } };
@@ -92,6 +92,45 @@ test('refresh writes one snapshot and keeps the previous one when a window fails
     ),
   );
   assert.equal(puts.length, 1);
+});
+
+function memoryKv(initial = {}) {
+  const store = new Map(Object.entries(initial));
+  return {
+    store,
+    async get(key) {
+      return store.has(key) ? store.get(key) : null;
+    },
+    async put(key, value) {
+      store.set(key, value);
+    },
+  };
+}
+
+test('ensureSnapshot records a failure without replacing a ready snapshot', async () => {
+  const kv = memoryKv();
+  const env = {
+    CF_ANALYTICS_TOKEN: 'token',
+    CF_ACCOUNT_ID: 'account',
+    CF_WEB_ANALYTICS_SITE_TAG: 'site',
+    PAGEVIEWS_KV: kv,
+  };
+  const denied = async () => ({
+    ok: true,
+    async json() {
+      return { errors: [{ message: 'denied' }] };
+    },
+  });
+  await ensureSnapshot(env, denied, new Date('2026-06-15T00:00:00Z'));
+  assert.deepEqual(await readSnapshot(env), { ready: false, paths: {}, error: 'denied' });
+
+  kv.store.delete('refresh-lock');
+  await kv.put(
+    'snapshot',
+    JSON.stringify({ ready: true, paths: { '/ai/': 4 } }),
+  );
+  await ensureSnapshot(env, denied, new Date('2026-06-15T00:00:00Z'));
+  assert.deepEqual(await readSnapshot(env), { ready: true, paths: { '/ai/': 4 } });
 });
 
 test('collectPaths rejects a graphql error without returning paths', async () => {
