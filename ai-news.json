@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:54:03.858732+08:00",
+  "updated_at": "2026-12-16T15:49:29.934816+08:00",
   "date": "2026-12-16",
   "cadence": "daily",
   "window_hours": 168,
@@ -159,51 +159,6 @@
       "published_at": "2026-12-15T14:00:00+08:00"
     },
     {
-      "id": "b7e79d8a7c8b",
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-      "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but a…",
-      "url": "https://arxiv.org/abs/2612.19048",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-15T13:00:00+08:00"
-    },
-    {
-      "id": "299b6b98a19f",
-      "title": "The Last Mile of Model Safety: Targeted Model Repair",
-      "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastru…",
-      "url": "https://arxiv.org/abs/2612.19057",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-15T13:00:00+08:00"
-    },
-    {
-      "id": "96b0f98fe457",
-      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-      "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with…",
-      "url": "https://arxiv.org/abs/2612.19067",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-15T13:00:00+08:00"
-    },
-    {
-      "id": "2cef7356d2f2",
-      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-      "summary": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields wit…",
-      "url": "https://arxiv.org/abs/2612.19157",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-15T13:00:00+08:00"
-    },
-    {
-      "id": "e5525d798b5d",
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-      "summary": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information …",
-      "url": "https://arxiv.org/abs/2612.19200",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-15T13:00:00+08:00"
-    },
-    {
       "id": "1c1029e3ac6a",
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "summary": "Introducing Diffusers.js: local image, video and music generation in your browser",
@@ -341,16 +296,6 @@
         "window_hours": 720
       },
       {
-        "id": "c7cf57931213",
-        "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-        "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-        "url": "https://www.qbitai.com/2026/12/516571.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-11T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "0c4ee0a0049a",
         "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
         "summary": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
@@ -358,6 +303,16 @@
         "source": "量子位",
         "category": "新工具上线",
         "published_at": "2026-12-13T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "c7cf57931213",
+        "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "url": "https://www.qbitai.com/2026/12/516571.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-11T00:00:00+08:00",
         "window_hours": 720
       },
       {
