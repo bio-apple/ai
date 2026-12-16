@@ -147,7 +147,7 @@
       "title": "LMSYS Chatbot Arena Elo",
       "subtitle": "人类盲测对战 Elo（Arena AI / LMSYS，style control）",
       "metric": "Arena Elo",
-      "month": "2026-11-22",
+      "month": "2026-12-15",
       "source_url": "https://arena.ai/leaderboard/text",
       "source_name": "LMSYS Chatbot Arena",
       "columns": {
@@ -159,30 +159,30 @@
       "items": [
         {
           "rank": 1,
-          "name": "Gemini 4 Carbon (High)",
-          "description": "Google",
-          "metric_value": "1527",
-          "mom": "4.3K votes",
+          "name": "GPT-6.3 Astra (Max)",
+          "description": "OpenAI",
+          "metric_value": "1549",
+          "mom": "2.1K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
         },
         {
           "rank": 2,
-          "name": "Gemini 4 Argon (High)",
+          "name": "Gemini 4 Carbon (High)",
           "description": "Google",
-          "metric_value": "1520",
-          "mom": "28.9K votes",
+          "metric_value": "1528",
+          "mom": "11.6K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
         },
         {
           "rank": 3,
-          "name": "Gemini 4 Neon (High)",
+          "name": "Gemini 4 Argon (High)",
           "description": "Google",
-          "metric_value": "1512",
-          "mom": "5.6K votes",
+          "metric_value": "1523",
+          "mom": "44.6K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
@@ -191,58 +191,58 @@
           "rank": 4,
           "name": "Muse Wonder (Max)",
           "description": "Meta",
-          "metric_value": "1512",
-          "mom": "17.1K votes",
+          "metric_value": "1513",
+          "mom": "24.2K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
         },
         {
           "rank": 5,
-          "name": "Claude Opus 5.5 (High)",
-          "description": "Anthropic",
-          "metric_value": "1507",
-          "mom": "19.0K votes",
+          "name": "Gemini 4 Neon (xHigh)",
+          "description": "Google",
+          "metric_value": "1511",
+          "mom": "13.3K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
         },
         {
           "rank": 6,
-          "name": "Claude Fable 5 (High)",
+          "name": "Claude Fable 5.2 (Max)",
           "description": "Anthropic",
-          "metric_value": "1504",
-          "mom": "45.3K votes",
+          "metric_value": "1507",
+          "mom": "10.1K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
         },
         {
           "rank": 7,
-          "name": "Claude Opus 4.6 (High)",
+          "name": "Claude Opus 5.5 (High)",
           "description": "Anthropic",
-          "metric_value": "1503",
-          "mom": "84.1K votes",
+          "metric_value": "1504",
+          "mom": "24.0K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
         },
         {
           "rank": 8,
-          "name": "Claude Fable 5.2 (Max)",
+          "name": "Claude Fable 5 (High)",
           "description": "Anthropic",
-          "metric_value": "1502",
-          "mom": "5.8K votes",
+          "metric_value": "1504",
+          "mom": "45.0K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
         },
         {
           "rank": 9,
-          "name": "Claude Fable 5.1 (Max)",
+          "name": "Claude Opus 4.6 (High)",
           "description": "Anthropic",
-          "metric_value": "1502",
-          "mom": "22.9K votes",
+          "metric_value": "1503",
+          "mom": "83.8K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
@@ -252,7 +252,7 @@
           "name": "Claude Opus 4.7 (High)",
           "description": "Anthropic",
           "metric_value": "1501",
-          "mom": "64.0K votes",
+          "mom": "63.8K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
@@ -387,7 +387,7 @@
     },
     {
       "medal": "🏟️",
-      "name": "Gemini 4 Carbon (High)",
+      "name": "GPT-6.3 Astra (Max)",
       "dimension": "LMSYS Chatbot Arena Elo Top 1",
       "url": "https://arena.ai/leaderboard/text"
     },
@@ -399,7 +399,7 @@
     }
   ],
   "fetch_status": {
-    "aicpb": "fresh",
+    "aicpb": "cached",
     "lmsys-arena": "fresh",
     "artificial-analysis": "fresh"
   }
