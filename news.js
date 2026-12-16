@@ -286,10 +286,10 @@ function renderNewsFeed(items) {
       const bySource = groupNewsBySource(group.items);
       return `
     <section class="news-group">
-      <h3 class="news-group-title">
+      <div class="news-group-title">
         ${escapeHtml(group.category)}
         <span class="news-group-count">${group.items.length}</span>
-      </h3>
+      </div>
       <div class="news-source-stack">
         ${bySource.map(renderSourceGroup).join('')}
       </div>

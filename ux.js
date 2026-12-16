@@ -101,6 +101,8 @@ function collectHeadings(root) {
   const items = [];
   root.querySelectorAll('h2, h3, h4').forEach((el, index) => {
     if (el.classList.contains('visually-hidden')) return;
+    // 新闻分组标题是筛选 UI，不是页面大纲
+    if (el.classList.contains('news-group-title')) return;
     const text = el.textContent.trim();
     if (!text || seen.has(text)) return;
     seen.add(text);
