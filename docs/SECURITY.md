@@ -95,7 +95,7 @@ cp .env.local.example .env.local
 `connect-src` 相关来源：
 
 - `https://api.github.com` — GitHub 仓库存活探测
-- `https://*.workers.dev` + 构建时注入的 Worker origin — Cloudflare 视频 KV 与 `/meta`（单层 `*` 不匹配 `xxx.account.workers.dev`，见 `scripts/csp-policy.mjs`）
+- `https://*.workers.dev` + 构建时注入的 Worker origin — Cloudflare 视频 KV 与 `/meta`（单层 `*` 不匹配 `xxx.account.workers.dev`，见 `src/lib/csp-policy.mjs`）
 - `https://noembed.com` · `https://api.microlink.io` — 视频 oEmbed / 页面封面
 
 ## 8. CI 密钥扫描

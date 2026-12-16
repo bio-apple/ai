@@ -24,6 +24,6 @@ Workers + KV 保存用户粘贴的视频链接；封面由 Worker `/meta` 抓取
 | ------ | -------------------------------------------------- |
 | 前端   | `videos.js` · `lib/video-preview*.js`              |
 | Worker | `workers/video-sync/`（API 见该目录 README）       |
-| CSP    | 构建注入 Worker origin（`scripts/csp-policy.mjs`） |
+| CSP    | 构建注入 Worker origin（`src/lib/csp-policy.mjs`） |
 
 Token 仅存 Secrets。共享码模式下列表对访客可读写——勿存敏感链接。
