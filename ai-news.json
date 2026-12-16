@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T22:57:06.682989+08:00",
-  "date": "2026-12-16",
+  "updated_at": "2026-12-17T07:17:27.305975+08:00",
+  "date": "2026-12-17",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,69 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "49d14c1f92e5",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "19e31c1d63ba",
+      "title": "Hugging Face Memo Series",
+      "summary": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-16T20:20:44+08:00"
+    },
+    {
+      "id": "5a63369f1e55",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "summary": "用上了5年前的芯片",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-16T18:43:47+08:00"
+    },
+    {
+      "id": "8e5e5fdfd5ad",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-16T18:42:32+08:00"
+    },
+    {
+      "id": "acd62dc992a1",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-16T17:43:28+08:00"
+    },
+    {
+      "id": "ed0c767e01fe",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-16T15:33:27+08:00"
+    },
+    {
+      "id": "1f6938fe0d0f",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "summary": "多场景交互AI硬件解决方案发布",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-16T15:17:20+08:00"
+    },
     {
       "id": "66353d85ff89",
       "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
@@ -69,6 +132,24 @@
       "published_at": "2026-12-16T08:00:00+08:00"
     },
     {
+      "id": "4c652b419848",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-16T08:00:00+08:00"
+    },
+    {
+      "id": "f258e33b5eb5",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-16T08:00:00+08:00"
+    },
+    {
       "id": "0eed3d618a97",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -76,15 +157,6 @@
       "source": "Hugging Face",
       "category": "新模型发布",
       "published_at": "2026-12-16T02:00:53+08:00"
-    },
-    {
-      "id": "cfa097ca476c",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-16T02:00:00+08:00"
     },
     {
       "id": "4474ad40f155",
@@ -105,6 +177,15 @@
       "published_at": "2026-12-16T02:00:00+08:00"
     },
     {
+      "id": "cfa097ca476c",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-16T02:00:00+08:00"
+    },
+    {
       "id": "4655025a1918",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
@@ -112,6 +193,16 @@
       "source": "Google AI",
       "category": "新模型发布",
       "published_at": "2026-12-16T01:30:00+08:00"
+    },
+    {
+      "id": "0d594a80eba8",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "summary": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "ba2aeecae33d",
@@ -150,60 +241,6 @@
       "published_at": "2026-12-15T22:00:00+08:00"
     },
     {
-      "id": "4003730d8f91",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "summary": "商汤SenseNova 6.9 Flash",
-      "url": "https://www.qbitai.com/2026/12/517454.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-15T21:06:02+08:00"
-    },
-    {
-      "id": "4a688ecfa686",
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-      "url": "https://www.qbitai.com/2026/12/517395.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-15T19:05:05+08:00"
-    },
-    {
-      "id": "daf3681d2e58",
-      "title": "国产超节点，“旗舰”来了！",
-      "summary": "单柜192卡全互连",
-      "url": "https://www.qbitai.com/2026/12/517388.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-15T18:59:50+08:00"
-    },
-    {
-      "id": "50f353ef4be5",
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-      "url": "https://www.qbitai.com/2026/12/517377.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-15T17:41:45+08:00"
-    },
-    {
-      "id": "43b4ec8eb046",
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "summary": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "url": "https://www.qbitai.com/2026/12/517350.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-15T16:49:21+08:00"
-    },
-    {
-      "id": "b998739adf02",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-15T16:00:00+08:00"
-    },
-    {
       "id": "6276ecf02783",
       "title": "AI use is accelerating. So is the gap between companies.",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprise…",
@@ -211,24 +248,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-15T14:00:00+08:00"
-    },
-    {
-      "id": "1c1029e3ac6a",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "summary": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face",
-      "category": "新工具上线",
-      "published_at": "2026-12-15T08:00:00+08:00"
-    },
-    {
-      "id": "a914997cff1f",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "summary": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face",
-      "category": "新模型发布",
-      "published_at": "2026-12-15T08:00:00+08:00"
     },
     {
       "id": "263a017c80a5",
@@ -297,31 +316,12 @@
       "published_at": "2026-12-11T01:00:35+08:00"
     },
     {
-      "id": "d6611e3edd57",
-      "title": "New updates to SynthID Detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-11T01:00:00+08:00"
-    },
-    {
       "id": "c7cf57931213",
       "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
       "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
       "url": "https://www.qbitai.com/2026/12/516571.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-11T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "043929fbd304",
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "summary": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "url": "https://www.qbitai.com/2026/12/516515.html",
-      "source": "量子位",
-      "category": "新工具上线",
       "published_at": "2026-12-11T00:00:00+08:00",
       "window_hours": 720
     }
@@ -351,13 +351,13 @@
         "window_hours": 720
       },
       {
-        "id": "184f8807af67",
-        "title": "Qwen-SVG离大谱，连声音都能Coding了",
-        "summary": "Qwen-SVG离大谱，连声音都能Coding了",
-        "url": "https://www.qbitai.com/2026/12/516721.html",
+        "id": "0d594a80eba8",
+        "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+        "summary": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+        "url": "https://www.qbitai.com/2026/12/517519.html",
         "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-12T00:00:00+08:00",
+        "category": "开源项目",
+        "published_at": "2026-12-16T00:00:00+08:00",
         "window_hours": 720
       },
       {
@@ -371,13 +371,13 @@
         "window_hours": 720
       },
       {
-        "id": "043929fbd304",
-        "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-        "summary": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-        "url": "https://www.qbitai.com/2026/12/516515.html",
+        "id": "184f8807af67",
+        "title": "Qwen-SVG离大谱，连声音都能Coding了",
+        "summary": "Qwen-SVG离大谱，连声音都能Coding了",
+        "url": "https://www.qbitai.com/2026/12/516721.html",
         "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-12-11T00:00:00+08:00",
+        "category": "中文资讯",
+        "published_at": "2026-12-12T00:00:00+08:00",
         "window_hours": 720
       }
     ]
