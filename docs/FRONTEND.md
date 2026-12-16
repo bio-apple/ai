@@ -8,18 +8,18 @@
 
 ## 1. 全局搜索
 
-| 项   | 说明                                                                              |
-| ---- | --------------------------------------------------------------------------------- |
-| 入口 | 顶栏（全站）+ 首页 Hero（`GlobalSearch.astro`）                                   |
-| 提交 | 输入框右侧放大镜按钮（`.site-search-submit`）；支持 Enter / `search` 事件跳转首条 |
-| 下拉 | Hero / Nav 展开时均为 `position: fixed`，避免 sticky / overflow 裁切              |
-| 排序 | `preferSearchHits`：精确标签与 `tools/*.html` 优先，压低 `hub.html#hub-compare`   |
+| 项   | 说明                                                                                 |
+| ---- | ------------------------------------------------------------------------------------ |
+| 入口 | 顶栏（全站）+ 首页 Hero（`GlobalSearch.astro`）                                      |
+| 提交 | 输入框右侧放大镜按钮（`.site-search-submit`）；支持 Enter / `search` 事件跳转首条    |
+| 下拉 | Hero / Nav 展开时均为 `position: fixed`，避免 sticky / overflow 裁切                 |
+| 排序 | `preferSearchHits`：精确标签与 `tools/*.html` 优先，压低 `hub.html#hub-compare`      |
 | 索引 | 构建时 `scripts/build-artifacts.mjs` → `search-index.json`（约 120+ 条，随内容浮动） |
-| 覆盖 | 工具教程、对比、资讯、本地部署、课程、视频、排行榜模型名、频道/导航               |
-| 工具 | 条目来自 `tools.json`，`label` 为工具原名，`url` 为 `tools/{id}.html`             |
-| 联想 | 聚焦空输入显示 `site.hero.search_suggestions` chips                               |
-| 历史 | `localStorage` 键 `bioai.search.history.v1`（最多 8 条）                          |
-| 引擎 | Fuse.js（`vendor/fuse.min.js`）                                                   |
+| 覆盖 | 工具教程、对比、资讯、本地部署、课程、视频、排行榜模型名、频道/导航                  |
+| 工具 | 条目来自 `tools.json`，`label` 为工具原名，`url` 为 `tools/{id}.html`                |
+| 联想 | 聚焦空输入显示 `site.hero.search_suggestions` chips                                  |
+| 历史 | `localStorage` 键 `bioai.search.history.v1`（最多 8 条）                             |
+| 引擎 | Fuse.js（`vendor/fuse.min.js`）                                                      |
 
 **注意**：工具中心对比表只写入一条「导航」索引；**不再**为每个工具名写入指向 `#hub-compare` 的重复「工具」项，避免搜「ChatGPT」误跳对比表。
 
@@ -49,7 +49,7 @@ E2E：`npx playwright test tests/e2e/smoke.spec.js -g "搜索|顶栏全局"`
 | 组件     | `Breadcrumb.astro`；独立页经 `StandalonePageHeader.astro` 复用         |
 | 首页专区 | 本地部署 / 课程 / 新闻 / 视频：`首页 / {专区名}`；「首页」可切回主 Tab |
 | 独立页   | 如 `首页 / 工具中心`、`首页 / 工具中心 / ChatGPT 教程`                 |
-| SEO      | JSON-LD `BreadcrumbList`（`src/lib/schema.ts`）                         |
+| SEO      | JSON-LD `BreadcrumbList`（`src/lib/schema.ts`）                        |
 
 ---
 
@@ -146,15 +146,15 @@ Tab：`#section-local`（nav id `local`）；无需懒加载脚本。
 
 ## 9. AI 视频
 
-| 项   | 说明                                                                                              |
-| ---- | ------------------------------------------------------------------------------------------------- |
-| 页面 | `#section-videos` · `videos.js`                                                                   |
-| 数据 | `daily-videos.latest.json`（构建时由完整 `daily-videos.json` 瘦身生成；完整文件不再发布到 CDN）   |
+| 项   | 说明                                                                                                                                        |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| 页面 | `#section-videos` · `videos.js`                                                                                                             |
+| 数据 | `daily-videos.latest.json`（构建时由完整 `daily-videos.json` 瘦身生成；完整文件不再发布到 CDN）                                             |
 | 规则 | YouTube / B站**各自独立**：24h Top1、3d Top3、7d Top3、30d Top3、100d Top6；对应最低播放量 1000/5000/10000/100000/1000000；每平台去重后 ≤16 |
-| 过滤 | 展示/历史回填：时间窗 + 分桶 `min_views`；AI 关键词仅在抓取阶段过滤                               |
-| 展示 | YouTube / B站分块网格，**整页平铺**（无内部滚动虚拟列表）                                         |
-| 筛选 | 平台（全部 / YouTube / B站）+ 排序（最新 / 热门）                                                 |
-| 配置 | `config/video-fetch.yaml`（24h/3d/7d/30d/100d 对应阈值：1000/5000/10000/100000/1000000）；抓取见 [CONTENT-OPS.md](./CONTENT-OPS.md) §4.3   |
+| 过滤 | 展示/历史回填：时间窗 + 分桶 `min_views`；AI 关键词仅在抓取阶段过滤                                                                         |
+| 展示 | YouTube / B站分块网格，**整页平铺**（无内部滚动虚拟列表）                                                                                   |
+| 筛选 | 平台（全部 / YouTube / B站）+ 排序（最新 / 热门）                                                                                           |
+| 配置 | `config/video-fetch.yaml`（24h/3d/7d/30d/100d 对应阈值：1000/5000/10000/100000/1000000）；抓取见 [CONTENT-OPS.md](./CONTENT-OPS.md) §4.3    |
 
 ---
 
@@ -185,15 +185,15 @@ CSP：`config/csp.json` → `connect-src` 含 `https://api.github.com`。
 
 ## 12. 首页产品入口
 
-| 组件                     | 作用                                      |
-| ------------------------ | ----------------------------------------- |
+| 组件                     | 作用                                       |
+| ------------------------ | ------------------------------------------ |
 | `HomeAiMap.astro`        | AI 领域关系图（内联 SVG 闭合椭圆，简报后） |
-| `HomeQuickFilters.astro` | 快筛：本地部署 / AI 资讯 / 工具教程       |
-| `HomeAiDaily.astro`      | 简报四宫格（模型 / GitHub / 行业 / 视频） |
-| `HomeRecommend.astro`    | AI 推荐助手（含现实实例）                 |
-| `HomeLocalDeploy.astro`  | 本地部署（SSG，`#section-local`）         |
-| `Breadcrumb.astro`       | 专区页「首页 / …」面包屑                  |
-| 新闻列表                 | `今日` / `本周` 时间过滤 + 分类筛选       |
+| `HomeQuickFilters.astro` | 快筛：本地部署 / AI 资讯 / 工具教程        |
+| `HomeAiDaily.astro`      | 简报四宫格（模型 / GitHub / 行业 / 视频）  |
+| `HomeRecommend.astro`    | AI 推荐助手（含现实实例）                  |
+| `HomeLocalDeploy.astro`  | 本地部署（SSG，`#section-local`）          |
+| `Breadcrumb.astro`       | 专区页「首页 / …」面包屑                   |
+| 新闻列表                 | `今日` / `本周` 时间过滤 + 分类筛选        |
 
 内容类型徽章：资讯（蓝）/ 本地（绿）/ 视频（红角标）。
 
