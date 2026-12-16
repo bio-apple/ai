@@ -197,7 +197,11 @@
 
   async function loadIndex() {
     try {
-      const res = await fetch('search-index.json', { cache: 'default' });
+      // lib/core.js（布局静态加载）提供 resolveAssetUrl；缺失时退回相对路径
+      const indexUrl = window.BioAI?.resolveAssetUrl
+        ? window.BioAI.resolveAssetUrl('search-index.json')
+        : 'search-index.json';
+      const res = await fetch(indexUrl, { cache: 'default' });
       if (!res.ok) return;
       index = await res.json();
       if (typeof Fuse !== 'undefined' && Array.isArray(index) && index.length) {
