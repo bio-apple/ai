@@ -36,6 +36,16 @@ export function homeHref(hash = ''): string {
   return `${asset('index.html')}${hash}`;
 }
 
+/** `module:lib/foo.js` → type=module（须在相邻 defer 经典脚本之前列出）。 */
+export const MODULE_SCRIPT_PREFIX = 'module:';
+
+export function resolveScriptEntry(src: string): { href: string; type?: 'module' } {
+  if (src.startsWith(MODULE_SCRIPT_PREFIX)) {
+    return { href: assetVersioned(src.slice(MODULE_SCRIPT_PREFIX.length)), type: 'module' };
+  }
+  return { href: assetVersioned(src) };
+}
+
 /** 在 app.js 前插入已拆出的运行时模块，页面仍只需声明 app.js */
 export function withAppModules(scripts: string[]): string[] {
   if (!scripts.includes('app.js')) return [...scripts];

@@ -21,7 +21,7 @@
     'section-courses': 'ai-courses.json',
   };
 
-  const LIB_SCRIPTS = ['lib/fetch-json.js'];
+  const LIB_SCRIPTS = ['lib/fetch-json.js', 'module:lib/news-normalize.browser.js'];
   const prefetched = new Set();
 
   function prefetchSectionData(sectionId) {
@@ -46,15 +46,16 @@
   }
 
   function scriptAlreadyPresent(name) {
+    const file = name.startsWith('module:') ? name.slice('module:'.length) : name;
     return [...document.querySelectorAll('script[src]')].some((el) => {
       const src = el.getAttribute('src') || '';
       if (el.dataset.lazySrc === name) return true;
       // 忽略 query：同名脚本（含旧 ?v=）视为已加载
       try {
         const path = new URL(src, window.location.origin).pathname;
-        return path === base + name || path.endsWith('/' + name);
+        return path === base + file || path.endsWith('/' + file);
       } catch {
-        return src.includes(name);
+        return src.includes(file);
       }
     });
   }
@@ -66,9 +67,17 @@
     }
     if (inflight.has(name)) return inflight.get(name);
 
+    let file = name;
+    let isModule = false;
+    if (file.startsWith('module:')) {
+      isModule = true;
+      file = file.slice('module:'.length);
+    }
+
     const p = new Promise((resolve, reject) => {
       const el = document.createElement('script');
-      el.src = versionedSrc(name);
+      el.src = versionedSrc(file);
+      if (isModule) el.type = 'module';
       el.async = true;
       el.dataset.lazySrc = name;
       el.onload = () => {

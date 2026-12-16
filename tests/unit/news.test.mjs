@@ -8,6 +8,13 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 
+import {
+  dedupeNewsItems,
+  displayNewsTitle,
+  normalizeNewsTitle,
+  stripTrailingSource,
+} from '../../lib/news-normalize.js';
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const newsJs = readFileSync(path.join(ROOT, 'news.js'), 'utf8');
 const newsPage = readFileSync(path.join(ROOT, 'src/pages/news/daily-ai-news.astro'), 'utf8');
@@ -28,7 +35,15 @@ test('week filter keeps qbitai hot items via per-item window_hours', () => {
     },
   };
   const sandbox = {
-    window: { BioAI: {}, document },
+    window: {
+      BioAI: {
+        dedupeNewsItems,
+        displayNewsTitle,
+        normalizeNewsTitle,
+        stripTrailingSource,
+      },
+      document,
+    },
     document,
     Date,
     Number,

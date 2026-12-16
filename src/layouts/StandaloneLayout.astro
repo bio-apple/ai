@@ -10,7 +10,7 @@ import KnowledgeAssistant from '../components/KnowledgeAssistant.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import { BRAND, site } from '../lib/data';
-import { BASE, asset, assetVersioned, homeHref, withAppModules } from '../lib/paths';
+import { BASE, asset, assetVersioned, homeHref, resolveScriptEntry, withAppModules } from '../lib/paths';
 import { stringifyJsonLd } from '../lib/schema';
 
 interface Props {
@@ -101,7 +101,14 @@ const home = homeHref();
     </main>
     <Footer text={site.footer.text} links={site.footer.links || []} />
     {knowledgeBoot && <script is:inline set:html={knowledgeBoot} />}
-    {scriptList.map((src) => <script src={assetVersioned(src)} defer />)}
+    {scriptList.map((src) => {
+      const entry = resolveScriptEntry(src);
+      return entry.type === 'module' ? (
+        <script type="module" src={entry.href} />
+      ) : (
+        <script src={entry.href} defer />
+      );
+    })}
     <script src={pwaSrc} defer />
   </body>
 </html>

@@ -10,7 +10,7 @@ import KnowledgeAssistant from '../components/KnowledgeAssistant.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import { BRAND, site } from '../lib/data';
-import { BASE, asset, assetVersioned, withAppModules } from '../lib/paths';
+import { BASE, asset, assetVersioned, resolveScriptEntry, withAppModules } from '../lib/paths';
 import { stringifyJsonLd } from '../lib/schema';
 
 interface Props {
@@ -95,7 +95,14 @@ const deferredBoot = `(function(){
     </main>
     <Footer text={site.footer.text} links={site.footer.links || []} />
     <script is:inline set:html={deferredBoot} />
-    {scriptList.map((src) => <script src={assetVersioned(src)} defer />)}
+    {scriptList.map((src) => {
+      const entry = resolveScriptEntry(src);
+      return entry.type === 'module' ? (
+        <script type="module" src={entry.href} />
+      ) : (
+        <script src={entry.href} defer />
+      );
+    })}
     <script src={pwaSrc} defer />
   </body>
 </html>
