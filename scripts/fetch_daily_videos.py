@@ -20,6 +20,14 @@ import yaml
 from fetch_resilience import atomic_write_json, retry_with_backoff
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from lib.video_policy import (  # noqa: E402
+    LEGACY_CATEGORY_WINDOW_DAYS,
+    LEGACY_MERGE_BUCKET_SUFFIXES,
+    PLATFORM_TOTAL_CAP as POLICY_PLATFORM_TOTAL_CAP,
+)
 DATA_FILE = ROOT / "daily-videos.json"
 CONFIG_FILE = ROOT / "config" / "video-fetch.yaml"
 BILIBILI_THUMB_DIR = ROOT / "video-thumbs" / "bilibili"
@@ -36,7 +44,7 @@ PICK_ORDER = (
     "youtube_recent_30d",
 )
 PLATFORM_ORDER = ("youtube", "bilibili")
-DEFAULT_PLATFORM_TOTAL_CAP = 3
+DEFAULT_PLATFORM_TOTAL_CAP = POLICY_PLATFORM_TOTAL_CAP
 
 # ≤30 天视为窄窗口（min_views 回退用）
 NARROW_WINDOW_HOURS = 30 * 24
@@ -265,18 +273,6 @@ def is_within_hours(upload_dt: datetime, now: datetime, hours: float) -> bool:
     return (now - upload_dt).total_seconds() <= hours * 3600
 
 
-CATEGORY_WINDOW_DAYS: dict[str, int] = {
-    "youtube_recent_24h": 1,
-    "youtube_recent_30d": 30,
-    "youtube_recent_100d": 100,
-    "youtube_top_views": 100,
-    "bilibili_recent_24h": 1,
-    "bilibili_recent_30d": 30,
-    "bilibili_recent_100d": 100,
-    "bilibili_top_views": 100,
-}
-
-
 def video_published_dt(video: dict) -> datetime | None:
     raw = video.get("published_at") or video.get("upload_date")
     if not raw:
@@ -304,7 +300,7 @@ def category_window_hours_for_key(key: str, cfg: dict | None = None) -> float | 
             return float(cat["hours"])
         if "days" in cat:
             return float(cat["days"]) * 24
-    days = CATEGORY_WINDOW_DAYS.get(key)
+    days = LEGACY_CATEGORY_WINDOW_DAYS.get(key)
     return None if days is None else float(days) * 24
 
 
@@ -932,13 +928,7 @@ def finalize_platform_top_by_views(
         key_30 = f"{platform}_recent_30d"
         pool: list[dict] = []
         selected_ids: set[str] = set()
-        for key in (
-            key_30,
-            f"{platform}_recent_24h",
-            f"{platform}_recent_100d",
-            f"{platform}_top_views",
-            f"{platform}_recent_3d",
-        ):
+        for key in (key_30, *(f"{platform}_{suffix}" for suffix in LEGACY_MERGE_BUCKET_SUFFIXES)):
             filtered = filter_videos_for_category(
                 list(buckets.get(key) or []),
                 key_30,
@@ -954,12 +944,8 @@ def finalize_platform_top_by_views(
         pool.sort(key=lambda v: int(v.get("views") or 0), reverse=True)
         cap = min(limit, int(limits.get(key_30) or DEFAULT_PLATFORM_TOTAL_CAP))
         buckets[key_30] = pool[:cap]
-        for legacy in (
-            f"{platform}_recent_24h",
-            f"{platform}_recent_100d",
-            f"{platform}_top_views",
-            f"{platform}_recent_3d",
-        ):
+        for suffix in LEGACY_MERGE_BUCKET_SUFFIXES:
+            legacy = f"{platform}_{suffix}"
             if legacy in buckets:
                 buckets[legacy] = []
     return buckets

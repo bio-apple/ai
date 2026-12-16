@@ -1,6 +1,7 @@
-/** 专区 SSG 列表：与 courses.js / oss.js / news.js / videos.js 展示结构对齐 */
+/** 专区 SSG 列表（课程 / 开源 / 资讯 / 视频） */
 import { ossAudienceTags, ossHeatLabel } from './content-display';
 import { isDisplayableVideo } from '../../lib/video-quality.js';
+import { PLATFORM_MONTHLY_TOP, VIDEO_WINDOW_DAYS } from '../../lib/video-policy.js';
 
 export const OSS_CATEGORY_LABELS: Record<string, string> = {
   agent: 'Agent',
@@ -192,8 +193,14 @@ export function groupOssByCategory(items: OssItem[]) {
   return [...groups.entries()].filter(([, list]) => list.length);
 }
 
-export function formatStars(n: number) {
+/** 千分位整数（1,234）；勿与 runtime.formatCompactCount 混淆 */
+export function formatLocaleInt(n: number) {
   return Number(n || 0).toLocaleString('en-US');
+}
+
+/** @deprecated 使用 formatLocaleInt */
+export function formatStars(n: number) {
+  return formatLocaleInt(n);
 }
 
 export function formatZhDate(raw?: string) {
@@ -331,8 +338,7 @@ export type VideoItem = {
   published_at?: string;
 };
 
-export const VIDEO_WINDOW_DAYS = 30;
-export const PLATFORM_MONTHLY_TOP = 3;
+export { PLATFORM_MONTHLY_TOP, VIDEO_WINDOW_DAYS };
 
 function sortByViews(list: VideoItem[]) {
   return [...list].sort((a, b) => (b.views || 0) - (a.views || 0));

@@ -1,7 +1,4 @@
-/**
- * 与 videos.js `withCategoryFallback` 同算法的轻量单测。
- * 固定 nowMs，避免时间窗单测随「今天」漂移失败。
- */
+/** scripts/video-fallback.mjs — 固定 nowMs，避免时间窗单测随「今天」漂移。 */
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { withCategoryFallback } from '../../scripts/video-fallback.mjs';

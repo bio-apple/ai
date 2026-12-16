@@ -1,68 +1,16 @@
 /**
- * 与 videos.js `withCategoryFallback` 同算法，供构建产物与单测复用。
+ * Category fallback for daily-videos batches (build + unit tests).
+ * Policy thresholds: lib/video-policy.js (yaml source of truth).
  */
 
-const LEGACY_CATEGORY_ALIASES = {
-  youtube_recent_100d: ['youtube_recent_100d', 'youtube_top_views'],
-  bilibili_recent_100d: ['bilibili_recent_100d', 'bilibili_top_views'],
-};
+import {
+  LEGACY_CATEGORY_ALIASES,
+  categoryMaxAgeMs,
+  categoryMaxDays,
+  categoryMinViews,
+} from '../lib/video-policy.js';
 
-/** 与 config/video-fetch.yaml 对齐：各分桶最低播放量 10000，仅按时间窗过滤 */
-export const CATEGORY_MIN_VIEWS = {
-  youtube_recent_24h: 10_000,
-  youtube_recent_30d: 10_000,
-  youtube_recent_100d: 10_000,
-  youtube_top_views: 10_000,
-  youtube_recent_3d: 10_000,
-  bilibili_recent_24h: 10_000,
-  bilibili_recent_30d: 10_000,
-  bilibili_recent_100d: 10_000,
-  bilibili_top_views: 10_000,
-  bilibili_recent_3d: 10_000,
-};
-
-export const CATEGORY_MAX_HOURS = {
-  youtube_recent_24h: 24,
-  bilibili_recent_24h: 24,
-};
-
-export const CATEGORY_MAX_DAYS = {
-  youtube_recent_30d: 30,
-  youtube_recent_100d: 100,
-  youtube_top_views: 100,
-  youtube_recent_3d: 3,
-  bilibili_recent_30d: 30,
-  bilibili_recent_100d: 100,
-  bilibili_top_views: 100,
-  bilibili_recent_3d: 3,
-};
-
-export function categoryMinViews(key) {
-  if (Object.prototype.hasOwnProperty.call(CATEGORY_MIN_VIEWS, key)) {
-    return CATEGORY_MIN_VIEWS[key];
-  }
-  return 10_000;
-}
-
-export function categoryMaxAgeMs(key) {
-  if (Object.prototype.hasOwnProperty.call(CATEGORY_MAX_HOURS, key)) {
-    return CATEGORY_MAX_HOURS[key] * 60 * 60 * 1000;
-  }
-  if (/_recent_24h$/.test(key)) return 24 * 60 * 60 * 1000;
-  let days = null;
-  if (Object.prototype.hasOwnProperty.call(CATEGORY_MAX_DAYS, key)) {
-    days = CATEGORY_MAX_DAYS[key];
-  } else if (/_recent_3d$/.test(key)) days = 3;
-  else if (/_recent_30d$/.test(key)) days = 30;
-  else if (/_recent_100d$|_top_views$/.test(key)) days = 100;
-  return days == null ? null : days * 24 * 60 * 60 * 1000;
-}
-
-/** @deprecated use categoryMaxAgeMs */
-export function categoryMaxDays(key) {
-  const ms = categoryMaxAgeMs(key);
-  return ms == null ? null : Math.round(ms / (24 * 60 * 60 * 1000));
-}
+export { categoryMaxAgeMs, categoryMaxDays, categoryMinViews };
 
 function intViews(v) {
   return Number.parseInt(String(v?.views ?? 0), 10) || 0;
