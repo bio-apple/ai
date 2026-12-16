@@ -13,10 +13,12 @@ import json
 import re
 import ssl
 import subprocess
+import sys
 from datetime import datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,8 +46,29 @@ ROW_RE = re.compile(
 )
 MONTH_RE = re.compile(r"Website (?:Monthly )?Visits in ([A-Za-z]+ \d{4})")
 
-ARENA_API = "https://api.wulong.dev/arena-ai-leaderboards/v1/leaderboard?name=text"
+# 官方 Arena 快照（Hugging Face datasets-server）；wulong 镜像常空，不再作为主源
+ARENA_HF_ROWS = (
+    "https://datasets-server.huggingface.co/rows?"
+    + urlencode(
+        {
+            "dataset": "lmarena-ai/leaderboard-dataset",
+            "config": "text_style_control",
+            "split": "latest",
+            "offset": "0",
+            "length": "40",
+        }
+    )
+)
 AA_PAGE = "https://artificialanalysis.ai/leaderboards/models"
+
+# Artificial Analysis RSC：slug 嵌在 release 内，与 shortName 不再相邻
+AA_MODEL_RE = re.compile(
+    r'\{"id":"[^"]+","release":\{"slug":"([^"]+)","name":"[^"]*"\},'
+    r'"name":"[^"]*","shortName":"([^"]+)".{0,800}?'
+    r'"modelCreatorName":"([^"]*)".{0,400}?'
+    r'"intelligenceIndex":([0-9.]+|null)',
+    re.S,
+)
 
 
 def ssl_context() -> ssl.SSLContext:
@@ -93,6 +116,23 @@ def format_votes(n: int | float | None) -> str:
     return f"{int(val)} votes"
 
 
+def title_org(raw: str) -> str:
+    name = clean_text(raw)
+    if not name:
+        return ""
+    known = {
+        "google": "Google",
+        "openai": "OpenAI",
+        "anthropic": "Anthropic",
+        "meta": "Meta",
+        "xai": "xAI",
+        "deepseek": "DeepSeek",
+        "alibaba": "Alibaba",
+        "mistral": "Mistral",
+    }
+    return known.get(name.lower(), name[:1].upper() + name[1:] if name.islower() else name)
+
+
 def parse_aicpb_board(meta: dict[str, str]) -> dict[str, Any]:
     base = "https://www.aicpb.com"
     source_url = f"{base}{meta['path']}"
@@ -135,26 +175,30 @@ def parse_aicpb_board(meta: dict[str, str]) -> dict[str, Any]:
 
 
 def parse_lmsys_arena() -> dict[str, Any]:
-    payload = json.loads(fetch_text(ARENA_API))
-    models = payload.get("models") or []
-    meta = payload.get("meta") or {}
-    if len(models) < TOP_N:
-        raise RuntimeError(f"lmsys-arena: expected ≥{TOP_N}, got {len(models)}")
+    payload = json.loads(fetch_text(ARENA_HF_ROWS, timeout=60))
+    rows = [
+        r.get("row") or {}
+        for r in (payload.get("rows") or [])
+        if (r.get("row") or {}).get("category") == "overall"
+    ]
+    if len(rows) < TOP_N:
+        raise RuntimeError(f"lmsys-arena: expected ≥{TOP_N} overall rows, got {len(rows)}")
 
-    month = meta.get("last_updated") or ""
-    source_url = meta.get("source_url") or "https://arena.ai/leaderboard/text"
+    rows = sorted(rows, key=lambda r: int(r.get("rank") or 10**9))[:TOP_N]
+    publish = str(rows[0].get("leaderboard_publish_date") or "").strip()
+    source_url = "https://arena.ai/leaderboard/text"
     items: list[dict[str, Any]] = []
-    for row in models[:TOP_N]:
-        score = row.get("score")
-        vendor = row.get("vendor") or ""
-        name = row.get("model") or ""
+    for row in rows:
+        score = row.get("rating")
+        vendor = title_org(str(row.get("organization") or ""))
+        name = str(row.get("model_name") or "").strip()
         items.append(
             {
                 "rank": int(row.get("rank") or len(items) + 1),
                 "name": name,
                 "description": vendor,
-                "metric_value": str(int(score)) if score is not None else "—",
-                "mom": format_votes(row.get("votes")),
+                "metric_value": str(int(round(float(score)))) if score is not None else "—",
+                "mom": format_votes(row.get("vote_count")),
                 "mom_bar_pct": 0,
                 "url": source_url,
                 "source": "LMSYS Arena",
@@ -165,9 +209,9 @@ def parse_lmsys_arena() -> dict[str, Any]:
         "id": "lmsys-arena",
         "label": "LMSYS Chatbot Arena Elo",
         "title": "LMSYS Chatbot Arena Elo",
-        "subtitle": "人类盲测对战 Elo（Arena AI / LMSYS）",
+        "subtitle": "人类盲测对战 Elo（Arena AI / LMSYS，style control）",
         "metric": "Arena Elo",
-        "month": month,
+        "month": publish,
         "source_url": source_url,
         "source_name": "LMSYS Chatbot Arena",
         "columns": {"name": "模型", "primary": "Arena Elo", "secondary": "Votes"},
@@ -185,27 +229,26 @@ def parse_artificial_analysis() -> dict[str, Any]:
 
     text = bytes(max(candidates, key=len), "utf-8").decode("unicode_escape")
     parsed: list[dict[str, Any]] = []
-    for m in re.finditer(r'"shortName":"([^"]+)","slug":"([^"]+)"', text):
-        snip = text[m.start() : m.start() + 3000]
-        score_m = re.search(r'"intelligenceIndex":([0-9.]+|null)', snip)
-        creator_m = re.search(r'"modelCreatorName":"([^"]+)"', snip)
-        if not score_m or score_m.group(1) == "null":
+    for m in AA_MODEL_RE.finditer(text):
+        slug, short_name, creator, score_s = m.groups()
+        if score_s == "null":
             continue
         parsed.append(
             {
-                "name": m.group(1),
-                "slug": m.group(2),
-                "creator": creator_m.group(1) if creator_m else "",
-                "score": float(score_m.group(1)),
+                "name": short_name,
+                "slug": slug,
+                "creator": creator,
+                "score": float(score_s),
             }
         )
 
     seen: set[str] = set()
     uniq: list[dict[str, Any]] = []
     for row in sorted(parsed, key=lambda x: -x["score"]):
-        if row["slug"] in seen:
+        key = row["name"]
+        if key in seen:
             continue
-        seen.add(row["slug"])
+        seen.add(key)
         uniq.append(row)
     if len(uniq) < TOP_N:
         raise RuntimeError(f"artificial-analysis: expected ≥{TOP_N}, got {len(uniq)}")
@@ -257,10 +300,44 @@ def enrich_legacy_boards(boards: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return out
 
 
+def load_previous_boards() -> dict[str, dict[str, Any]]:
+    if not OUT.exists():
+        return {}
+    try:
+        prev = json.loads(OUT.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return {b["id"]: b for b in (prev.get("boards") or []) if b.get("id")}
+
+
+def fetch_board(
+    board_id: str,
+    fetcher: Callable[[], dict[str, Any]],
+    previous: dict[str, dict[str, Any]],
+) -> tuple[dict[str, Any], bool]:
+    try:
+        board = fetcher()
+        print(f"✓ {board_id}: fresh Top {len(board.get('items') or [])}", file=sys.stderr)
+        return board, True
+    except Exception as err:
+        cached = previous.get(board_id)
+        if cached and len(cached.get("items") or []) >= TOP_N:
+            print(f"⚠ {board_id}: {err}; keep previous snapshot", file=sys.stderr)
+            return cached, False
+        raise RuntimeError(f"{board_id}: fetch failed and no usable cache ({err})") from err
+
+
 def main() -> None:
-    aicpb = parse_aicpb_board(AICPB_BOARD)
-    arena = parse_lmsys_arena()
-    aa = parse_artificial_analysis()
+    previous = load_previous_boards()
+    aicpb, aicpb_fresh = fetch_board(
+        "aicpb", lambda: parse_aicpb_board(AICPB_BOARD), previous
+    )
+    arena, arena_fresh = fetch_board("lmsys-arena", parse_lmsys_arena, previous)
+    aa, aa_fresh = fetch_board("artificial-analysis", parse_artificial_analysis, previous)
+    fresh_count = sum(1 for ok in (aicpb_fresh, arena_fresh, aa_fresh) if ok)
+    if fresh_count == 0:
+        raise RuntimeError("all ranking sources failed; refusing to rewrite rankings.json")
+
     boards = enrich_legacy_boards([aicpb, arena, aa])
 
     updated_at = datetime.now(TZ).strftime("%Y-%m-%d")
@@ -284,10 +361,10 @@ def main() -> None:
         ),
         "methodology": [
             "AICPB：引用 Global AI Website 访问量、排名与月环比。",
-            "LMSYS Chatbot Arena Elo：引用文本对战 Arena Elo 与投票数。",
+            "LMSYS Chatbot Arena Elo：引用 Hugging Face `lmarena-ai/leaderboard-dataset`（text_style_control / overall）的 Arena Score 与投票数。",
             "Artificial Analysis Intelligence Index：引用公开榜单分数与厂商信息。",
             "展示：仅上述三榜，各保留前 10 名；完整榜单请跳转原文。",
-            "更新：每日尝试同步；若某一源失败则整次抓取失败，保留仓库内上一版。页面按 updated_at 标明是否过期。",
+            "更新：每日尝试同步；单榜失败时保留该榜上一版并继续写入其余榜，页面按 updated_at 标明是否过期。",
         ],
         "boards": boards,
         "highlights": [
@@ -310,10 +387,15 @@ def main() -> None:
                 "url": aa["items"][0]["url"],
             },
         ],
+        "fetch_status": {
+            "aicpb": "fresh" if aicpb_fresh else "cached",
+            "lmsys-arena": "fresh" if arena_fresh else "cached",
+            "artificial-analysis": "fresh" if aa_fresh else "cached",
+        },
     }
 
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"✓ {OUT} ({len(boards)} 榜 × Top {TOP_N})")
+    print(f"✓ {OUT} ({len(boards)} 榜 × Top {TOP_N}; fresh={fresh_count}/3)")
 
 
 if __name__ == "__main__":

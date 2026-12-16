@@ -31,21 +31,21 @@ npm run quality && npm run test:unit && npm run build && DIST=dist python3 scrip
 
 ## 改哪里
 
-| 目标         | 改哪里                                                                                    |
-| ------------ | ----------------------------------------------------------------------------------------- |
-| 导航 / 文案  | `data/site.json`                                                                          |
-| 工具教程     | `data/tools.json` + `home_tool_categories`                                                |
-| 排行榜       | `data/rankings.json` / `fetch_rankings.py`（LMSYS/AA 写 `metric_value`，不塞进 `visits`） |
-| 开源精选     | `config/oss-fetch.yaml` → `fetch_oss_heating.py`；卡片热度条 `lib/content-display.js`     |
-| 新闻主列表   | `config/news-fetch.yaml` 的 `feeds`（7×24h）                                              |
-| 量子位热门   | `config/news-fetch.yaml` 的 `qbitai_hot`；按既有分类并入 `news.js` 主列表                 |
-| 课程         | `config/courses-fetch.yaml`                                                               |
-| 日更视频榜   | `config/video-fetch.yaml` → `fetch_daily_videos.py`；展示过滤 `lib/video-quality.js`      |
-| 首页视频片单 | `data/home-video-picks.json`                                                              |
-| 视频收藏     | `videos.js` · `lib/video-preview*.js` · [CLOUDFLARE-SYNC.md](./docs/CLOUDFLARE-SYNC.md)   |
-| 进阶指南     | `data/site.json` 的 `guides` + `learning_paths`                                           |
-| 知识版图     | `src/components/HomeAiMap.astro`（绿圈链接，黄圈图示）                                    |
-| 本地部署文稿 | `content/local-deploy/*.md`（搜索与 `local/{id}.html`）                                   |
-| CSP          | `config/csp.json`（`npm run build` 同步 `_headers`）                                      |
+| 目标         | 改哪里                                                                                                                         |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| 导航 / 文案  | `data/site.json`                                                                                                               |
+| 工具教程     | `data/tools.json` + `home_tool_categories`                                                                                     |
+| 排行榜       | `data/rankings.json` / `fetch_rankings.py`（Arena 走 HF dataset；LMSYS/AA 写 `metric_value`，不塞进 `visits`；单榜可缓存回退） |
+| 开源精选     | `config/oss-fetch.yaml` → `fetch_oss_heating.py`；卡片热度条 `lib/content-display.js`                                          |
+| 新闻主列表   | `config/news-fetch.yaml` 的 `feeds`（7×24h）                                                                                   |
+| 量子位热门   | `config/news-fetch.yaml` 的 `qbitai_hot`；按既有分类并入 `news.js` 主列表                                                      |
+| 课程         | `config/courses-fetch.yaml`                                                                                                    |
+| 日更视频榜   | `config/video-fetch.yaml` → `fetch_daily_videos.py`；展示过滤 `lib/video-quality.js`                                           |
+| 首页视频片单 | `data/home-video-picks.json`                                                                                                   |
+| 视频收藏     | `videos.js` · `lib/video-preview*.js` · [CLOUDFLARE-SYNC.md](./docs/CLOUDFLARE-SYNC.md)                                        |
+| 进阶指南     | `data/site.json` 的 `guides` + `learning_paths`                                                                                |
+| 知识版图     | `src/components/HomeAiMap.astro`（绿圈链接，黄圈图示）                                                                         |
+| 本地部署文稿 | `content/local-deploy/*.md`（搜索与 `local/{id}.html`）                                                                        |
+| CSP          | `config/csp.json`（`npm run build` 同步 `_headers`）                                                                           |
 
 站内链接用 `src/lib/paths.ts` 的 `asset()`。推送 `main` → `pages.yml` + `ci.yml`。

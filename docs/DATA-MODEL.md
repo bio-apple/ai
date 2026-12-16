@@ -98,7 +98,8 @@ Schema：`schemas/*.json`
 | `mom_bar_pct`           | AICPB 柱宽                                               |
 | `pick_reason`           | 可选；仅展示人工写好的对照表。未写则留空，不按榜单编套话 |
 
-页头写出 `updated_at`；超过 2 天显示「数据停在 YYYY-MM-DD（未日更）」（`rankingUpdatedLabel`）。
+页头写出 `updated_at`；超过 2 天显示「数据停在 YYYY-MM-DD（未日更）」（`rankingUpdatedLabel`）。  
+日更脚本：AICPB / Arena（HF `lmarena-ai/leaderboard-dataset`）/ Artificial Analysis；单榜失败时保留该榜缓存并继续写入其余榜。
 
 ### 3.4 其他
 
