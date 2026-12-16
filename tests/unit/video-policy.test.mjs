@@ -17,10 +17,7 @@ const YAML_PATH = path.join(ROOT, 'config', 'video-fetch.yaml');
 
 function yamlBlock(key) {
   const text = fs.readFileSync(YAML_PATH, 'utf8');
-  const re = new RegExp(
-    `^\\s{2}${key}:\\s*\\n(?:^\\s{4}.+\\n)+`,
-    'm',
-  );
+  const re = new RegExp(`^\\s{2}${key}:\\s*\\n(?:^\\s{4}.+\\n)+`, 'm');
   const m = text.match(re);
   assert.ok(m, `missing video_categories.${key} in yaml`);
   return m[0];

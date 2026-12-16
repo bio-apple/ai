@@ -59,6 +59,8 @@ test('week filter keeps qbitai hot items via per-item window_hours', () => {
     `${newsJs}\nthis.mergeNewsPayload = mergeNewsPayload;\nthis.filterByTimeWindow = filterByTimeWindow;\nthis.newsState = newsState;`,
     sandbox,
   );
+  const now = Date.now();
+  const hoursAgo = (h) => new Date(now - h * 3600_000).toISOString();
   const merged = sandbox.mergeNewsPayload({
     window_hours: 168,
     items: [
@@ -67,7 +69,7 @@ test('week filter keeps qbitai hot items via per-item window_hours', () => {
         url: 'https://www.qbitai.com/2026/09/rss.html',
         source: '量子位',
         category: '中文资讯',
-        published_at: '2026-09-08T10:00:00+08:00',
+        published_at: hoursAgo(12),
       },
     ],
     qbitai_hot: {
@@ -78,7 +80,7 @@ test('week filter keeps qbitai hot items via per-item window_hours', () => {
           url: 'https://www.qbitai.com/2026/09/483101.html',
           source: '量子位',
           category: '新模型发布',
-          published_at: '2026-08-20T00:00:00+08:00',
+          published_at: hoursAgo(20 * 24),
         },
       ],
     },

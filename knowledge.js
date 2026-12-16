@@ -195,13 +195,18 @@
   }
 
   function siteBase() {
+    if (typeof window.BioAI?.siteBase === 'function') return window.BioAI.siteBase();
     const raw = document.documentElement?.dataset?.base || '/ai/';
     return raw.endsWith('/') ? raw : `${raw}/`;
   }
 
   async function loadIndex() {
     try {
-      const res = await fetch(`${siteBase()}search-index.json`, { cache: 'default' });
+      const url =
+        typeof window.BioAI?.resolveAssetUrl === 'function'
+          ? window.BioAI.resolveAssetUrl('search-index.json')
+          : `${siteBase()}search-index.json`;
+      const res = await fetch(url, { cache: 'default' });
       if (!res.ok) return;
       index = await res.json();
       if (typeof Fuse !== 'undefined' && Array.isArray(index) && index.length) {

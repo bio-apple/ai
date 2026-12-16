@@ -13,7 +13,7 @@ const COPY_FILES = [
   'analytics.js',
   'app.js',
   'ux.js',
-  'lazy-sections.js',
+  // lazy-sections.js：旧 Tab 首页遗留，当前布局未引用，不再同步到 public/
   'videos.js',
   'news.js',
   'courses.js',

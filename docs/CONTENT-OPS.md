@@ -16,26 +16,26 @@
 
 ## 2. 定时任务（北京时间）
 
-| 工作流                                                                                           | Cron              | 说明                                      |
-| ------------------------------------------------------------------------------------------------ | ----------------- | ----------------------------------------- |
-| [daily-news.yml](https://github.com/bio-apple/ai/actions/workflows/daily-news.yml)               | **01:00 / 12:00** | 新闻（RSS + 量子位官网首页热门 30 天）    |
-| [daily-courses.yml](https://github.com/bio-apple/ai/actions/workflows/daily-courses.yml)         | **02:00**         | 课程                                      |
-| [daily-oss.yml](https://github.com/bio-apple/ai/actions/workflows/daily-oss.yml)                 | **02:00**         | 开源加热（含 OpenHands / AutoGPT 优先仓） |
-| [daily-rankings.yml](https://github.com/bio-apple/ai/actions/workflows/daily-rankings.yml)       | **03:00**         | 排行榜                                    |
+| 工作流                                                                                           | Cron              | 说明                                                |
+| ------------------------------------------------------------------------------------------------ | ----------------- | --------------------------------------------------- |
+| [daily-news.yml](https://github.com/bio-apple/ai/actions/workflows/daily-news.yml)               | **01:00 / 12:00** | 新闻（RSS + 量子位官网首页热门 30 天）              |
+| [daily-courses.yml](https://github.com/bio-apple/ai/actions/workflows/daily-courses.yml)         | **02:00**         | 课程                                                |
+| [daily-oss.yml](https://github.com/bio-apple/ai/actions/workflows/daily-oss.yml)                 | **02:00**         | 开源加热（含 OpenHands / AutoGPT 优先仓）           |
+| [daily-rankings.yml](https://github.com/bio-apple/ai/actions/workflows/daily-rankings.yml)       | **03:00**         | 排行榜                                              |
 | [daily-videos.yml](https://github.com/bio-apple/ai/actions/workflows/daily-videos.yml)           | **04:00**         | YouTube / B站近 1 个月，关键词+拒绝表后每平台 Top 3 |
-| [site-health.yml](https://github.com/bio-apple/ai/actions/workflows/site-health.yml)             | **08:00 / 20:00** | 新鲜度探针 + 顶栏独立页内容探针           |
-| [weekly-link-check.yml](https://github.com/bio-apple/ai/actions/workflows/weekly-link-check.yml) | 定时              | lychee（软告警）                          |
+| [site-health.yml](https://github.com/bio-apple/ai/actions/workflows/site-health.yml)             | **08:00 / 20:00** | 新鲜度探针 + 顶栏独立页内容探针                     |
+| [weekly-link-check.yml](https://github.com/bio-apple/ai/actions/workflows/weekly-link-check.yml) | 定时              | lychee（软告警）                                    |
 
 链路：抓取 → Prettier → commit → **显式派发** `pages.yml`（token push 不会自动触发 Deploy）。
 
 ## 3. 抓取脚本
 
-| 脚本                    | 配置                        | 产出                                                               |
-| ----------------------- | --------------------------- | ------------------------------------------------------------------ |
-| `fetch_ai_news.py`      | `config/news-fetch.yaml`    | `ai-news.json`（主列表 7×24h + `qbitai_hot` 官网热门 30 天）       |
-| `fetch_oss_heating.py`  | `config/oss-fetch.yaml`     | `oss-projects.json` + `site.json`                                  |
-| `fetch_ai_courses.py`   | `config/courses-fetch.yaml` | `ai-courses.json`                                                  |
-| `fetch_rankings.py`     | —                           | `data/rankings.json`                                               |
+| 脚本                    | 配置                        | 产出                                                                              |
+| ----------------------- | --------------------------- | --------------------------------------------------------------------------------- |
+| `fetch_ai_news.py`      | `config/news-fetch.yaml`    | `ai-news.json`（主列表 7×24h + `qbitai_hot` 官网热门 30 天）                      |
+| `fetch_oss_heating.py`  | `config/oss-fetch.yaml`     | `oss-projects.json` + `site.json`                                                 |
+| `fetch_ai_courses.py`   | `config/courses-fetch.yaml` | `ai-courses.json`                                                                 |
+| `fetch_rankings.py`     | —                           | `data/rankings.json`                                                              |
 | `fetch_daily_videos.py` | `config/video-fetch.yaml`   | `daily-videos.json`（近 1 个月、关键词+拒绝表、每平台 Top 3、`min_views: 10000`） |
 
 本地：`python3 scripts/fetch_ai_news.py`（或对应脚本）→ `npm run build`。

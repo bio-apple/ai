@@ -48,10 +48,14 @@ export function resolveScriptEntry(src: string): { href: string; type?: 'module'
 
 /** 在 app.js 前插入已拆出的运行时模块，页面仍只需声明 app.js */
 export function withAppModules(scripts: string[]): string[] {
-  if (!scripts.includes('app.js')) return [...scripts];
+  const core = 'lib/core.js';
   const extras = ['lib/navigation.js', 'lib/search.js'];
-  const out = scripts.filter((s) => !extras.includes(s));
-  const i = out.indexOf('app.js');
-  out.splice(i, 0, ...extras);
+  const out = scripts.filter((s) => s !== core && !extras.includes(s));
+  if (scripts.includes('app.js')) {
+    const i = out.indexOf('app.js');
+    out.splice(i, 0, ...extras);
+  }
+  // core 始终最先：siteBase / escapeHtml / resolveAssetUrl
+  if (!out.includes(core)) out.unshift(core);
   return out;
 }

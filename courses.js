@@ -61,8 +61,23 @@ function formatCourseDate(raw) {
   return String(raw).slice(0, 10);
 }
 
+function readEmbeddedCoursesData() {
+  const el = document.getElementById('courses-data');
+  if (!el?.textContent?.trim()) return null;
+  try {
+    return JSON.parse(el.textContent);
+  } catch {
+    return null;
+  }
+}
+
 function fetchCoursesData() {
   if (!coursesDataPromise) {
+    const embedded = readEmbeddedCoursesData();
+    if (embedded) {
+      coursesDataPromise = Promise.resolve(embedded);
+      return coursesDataPromise;
+    }
     if (!window.BioAI?.fetchJson) {
       return Promise.reject(new Error('加载器未就绪，请稍后重试'));
     }

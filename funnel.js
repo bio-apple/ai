@@ -72,7 +72,8 @@
   }
 
   function siteBase() {
-    const raw = document.documentElement?.dataset?.base || '/';
+    if (typeof window.BioAI?.siteBase === 'function') return window.BioAI.siteBase();
+    const raw = document.documentElement?.dataset?.base || '/ai/';
     return raw.endsWith('/') ? raw : `${raw}/`;
   }
 

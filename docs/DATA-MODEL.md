@@ -88,24 +88,24 @@ Schema：`schemas/*.json`
 
 `boards[].items[]`：
 
-| 字段                    | 说明                                                            |
-| ----------------------- | --------------------------------------------------------------- |
-| `rank` / `name` / `url` | 基础                                                            |
-| `visits`                | 仅 AICPB 访问量                                                 |
-| `metric_value`          | 该榜主指标（AICPB 访问量 / LMSYS Elo / AA Index）               |
-| `mom`                   | 次指标（月环比 / votes / 厂商）                                 |
-| `description`           | 厂商或备注，可空                                                |
-| `mom_bar_pct`           | AICPB 柱宽                                                      |
+| 字段                    | 说明                                                     |
+| ----------------------- | -------------------------------------------------------- |
+| `rank` / `name` / `url` | 基础                                                     |
+| `visits`                | 仅 AICPB 访问量                                          |
+| `metric_value`          | 该榜主指标（AICPB 访问量 / LMSYS Elo / AA Index）        |
+| `mom`                   | 次指标（月环比 / votes / 厂商）                          |
+| `description`           | 厂商或备注，可空                                         |
+| `mom_bar_pct`           | AICPB 柱宽                                               |
 | `pick_reason`           | 可选；仅展示人工写好的对照表。未写则留空，不按榜单编套话 |
 
 页头写出 `updated_at`；超过 2 天显示「数据停在 YYYY-MM-DD（未日更）」（`rankingUpdatedLabel`）。
 
 ### 3.4 其他
 
-| 文件                | 关键字段                                        |
-| ------------------- | ----------------------------------------------- |
-| `ai-courses.json`   | `updated_at`, 按 track 分组的课程               |
-| `daily-videos.json` | `updated_at`, `batches[]`；CDN 用 slim `latest` |
+| 文件                    | 关键字段                                                                                |
+| ----------------------- | --------------------------------------------------------------------------------------- |
+| `ai-courses.json`       | `updated_at`, 按 track 分组的课程                                                       |
+| `daily-videos.json`     | `updated_at`, `batches[]`；CDN 用 slim `latest`                                         |
 | `home-video-picks.json` | `updated_at`, `items[]`（`id` / `platform` / `title` / `url` / `author` / `thumbnail`） |
 
 `daily-videos.json`：近 1 个月、`min_views ≥ 10000`、关键词 + 拒绝表（`涉黄` / `绕过审核` / `锟斤拷`）、每平台 Top 3（`config/video-fetch.yaml`）。  

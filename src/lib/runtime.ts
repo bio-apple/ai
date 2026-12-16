@@ -3,18 +3,21 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isVideoWithinDays, prepareVideos } from './ssr-lists';
 import { isDisplayableVideo } from '../../lib/video-quality.js';
+import { dedupeNewsItems } from '../../lib/news-normalize.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
+/**
+ * 运行时 JSON 解析顺序：data/（配置与部分抓取）→ 仓库根（日更产物）→ public/（构建副本，最末）。
+ * 约定：抓取真相优先 data/ 或根目录；public/ 仅作 prebuild 同步后的静态副本。
+ */
 export function loadRuntimeJson<T = unknown>(name: string): T | null {
-  const candidates = [
-    path.join(ROOT, name),
-    path.join(ROOT, 'public', name),
-    path.join(ROOT, 'data', name),
-    path.join(process.cwd(), name),
-    path.join(process.cwd(), 'public', name),
-    path.join(process.cwd(), 'data', name),
-  ];
+  const roots = [ROOT, process.cwd()];
+  const candidates = roots.flatMap((root) => [
+    path.join(root, 'data', name),
+    path.join(root, name),
+    path.join(root, 'public', name),
+  ]);
   for (const file of candidates) {
     if (!existsSync(file)) continue;
     return JSON.parse(readFileSync(file, 'utf8')) as T;
@@ -60,7 +63,8 @@ export type VideosPayload = {
   }>;
 };
 
-export function formatStars(n?: number): string {
+/** 紧凑计数（1.2K / 1.5万 / 2.0M）；勿与 ssr-lists.formatLocaleInt 混淆 */
+export function formatCompactCount(n?: number): string {
   if (!n) return '—';
   if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`;
   if (n >= 10_000) return `${(n / 10_000).toFixed(1)}万`;
@@ -68,11 +72,14 @@ export function formatStars(n?: number): string {
   return String(n);
 }
 
+/** @deprecated 使用 formatCompactCount */
+export function formatStars(n?: number): string {
+  return formatCompactCount(n);
+}
+
 export function formatNumber(n = 0): string {
-  if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`;
-  if (n >= 10_000) return `${(n / 10_000).toFixed(1)}万`;
-  if (n >= 1_000) return `${(n / 1_000).toFixed(1)}K`;
-  return String(n);
+  if (!n) return '0';
+  return formatCompactCount(n);
 }
 
 export function formatNewsDate(iso?: string): string {
@@ -99,6 +106,7 @@ export {
   normalizeNewsTitle,
   stripTrailingSource,
 } from '../../lib/news-normalize.js';
+// dedupeNewsItems also imported above for pickHomeNews / pickAiDailyBrief
 
 export function pickHomeNews(limit = 4): NewsItem[] {
   const data = loadRuntimeJson<NewsPayload>('ai-news.json');

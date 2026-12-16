@@ -110,7 +110,10 @@ function newsSourceMeta(source) {
 function newsSourceChip(source) {
   const meta = newsSourceMeta(source);
   if (!meta) return '';
-  const base = (document.documentElement?.dataset?.base || '/').replace(/\/?$/, '/');
+  const base =
+    typeof window.BioAI?.siteBase === 'function'
+      ? window.BioAI.siteBase()
+      : (document.documentElement?.dataset?.base || '/ai/').replace(/\/?$/, '/');
   const logo = meta.logo
     ? `<img class="news-source-logo" src="${escapeHtml(base + meta.logo)}" alt="" width="18" height="18" loading="lazy" decoding="async">`
     : '';
@@ -362,8 +365,23 @@ function paintNewsList() {
   });
 }
 
+function readEmbeddedNewsData() {
+  const el = document.getElementById('news-data');
+  if (!el?.textContent?.trim()) return null;
+  try {
+    return JSON.parse(el.textContent);
+  } catch {
+    return null;
+  }
+}
+
 function fetchNewsData() {
   if (!newsDataPromise) {
+    const embedded = readEmbeddedNewsData();
+    if (embedded) {
+      newsDataPromise = Promise.resolve(embedded);
+      return newsDataPromise;
+    }
     if (!window.BioAI?.fetchJson) {
       return Promise.reject(new Error('加载器未就绪，请稍后重试'));
     }

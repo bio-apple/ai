@@ -68,6 +68,18 @@ const ssrItems = prepareNewsItems(mergedItems, 48);
         <SsrNewsList items={ssrItems} />
       </div>
       <div id="news-watch-sources" class="news-watch-sources"></div>
+      <script
+        type="application/json"
+        id="news-data"
+        set:html={JSON.stringify({
+          updated_at: newsPayload.updated_at,
+          window_hours: newsPayload.window_hours,
+          window_days: newsPayload.window_days,
+          watch_sources: newsPayload.watch_sources || [],
+          items: newsPayload.items || [],
+          qbitai_hot: hotPayload,
+        })}
+      />
     </section>
 
     <div class="standalone-cta">

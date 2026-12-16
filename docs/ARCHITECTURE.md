@@ -24,11 +24,20 @@ flowchart TB
 | 交互 | 原生 JS                        | 搜索、推荐、新闻、视频页、漏斗 |
 | 云端 | Cloudflare Worker              | 视频列表 KV + `/meta` 封面     |
 
+## 运行时 seam（浏览器）
+
+- `lib/core.js`：最先加载，提供 `BioAI.siteBase` / `resolveAssetUrl` / `escapeHtml`
+- `lib/news-normalize.js`：新闻标题剥离与去重（SSR 经 `runtime.ts`；浏览器经 `news-normalize.browser.js`）
+- `lib/video-policy.js`（+ `lib/video_policy.py`）：与 `config/video-fetch.yaml` 对齐的 30d Top3 策略
+- `src/lib/csp-policy.mjs`：CSP 单源（`_headers` 与 `SecurityMeta` 共用）
+- 列表页惯例：SSR 列表 + `#*-data` 嵌入 JSON，客户端优先读嵌入再筛选
+
 ## 构建要点
 
 - `base: '/ai/'` · `output: 'static'` · `build.format: 'file'`
 - `scripts/prebuild.mjs`：同步 public、CSP `_headers`、搜索索引、视频 slim JSON、本地部署文稿
 - Layout：`HomeLayout`（首页）· `StandaloneLayout`（独立页；有可见 `h2–h4` 才显示本页目录，空栏不占位）
+- JSON 解析顺序（`loadRuntimeJson`）：`data/` → 仓库根 → `public/`
 - PWA：`sw.js` scope `/ai/`；改版核对需强制刷新，避免旧 HTML
 
 ## 页面

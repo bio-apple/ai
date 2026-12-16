@@ -16,12 +16,12 @@
 
 ## 3. 首页结构
 
-| 区块     | id / 组件                        | 说明                                             |
-| -------- | -------------------------------- | ------------------------------------------------ |
-| 匹配 | Hero 内 `HomeRecommend`          | 先说要做什么                                     |
-| AI 简报  | `#home-daily`                    | 资讯 / 开源升温 / 编辑视频各 1 条              |
-| 知识版图 | `#home-ai-map` `HomeAiMap.astro` | 绿色圈层可点并讲解；黄色基础学科只作图示         |
-| 下一步   | `#home-community`                | 工具中心三榜、开源精选                           |
+| 区块     | id / 组件                        | 说明                                     |
+| -------- | -------------------------------- | ---------------------------------------- |
+| 匹配     | Hero 内 `HomeRecommend`          | 先说要做什么                             |
+| AI 简报  | `#home-daily`                    | 资讯 / 开源升温 / 编辑视频各 1 条        |
+| 知识版图 | `#home-ai-map` `HomeAiMap.astro` | 绿色圈层可点并讲解；黄色基础学科只作图示 |
+| 下一步   | `#home-community`                | 工具中心三榜、开源精选                   |
 
 独立页（开源 / 课程 / 新闻 / 视频）用 `StandaloneLayout`。左侧「本页目录」只扫可见的 `h2–h4`（跳过 `.visually-hidden`）。没有标题时不给 `body` 加 `toc-enabled`，侧栏不显示，避免空栏盖住正文左缘。日更视频卡片标题不用 `h4`，以免目录被每条标题撑满。
 
@@ -72,11 +72,11 @@
 
 ## 11. AI 视频
 
-| 类型         | 入口                 | 数据                                                             |
-| ------------ | -------------------- | ---------------------------------------------------------------- |
-| 首页编辑片单 | `#home-video-picks`  | `data/home-video-picks.json`，不按播放量                       |
+| 类型         | 入口                 | 数据                                                            |
+| ------------ | -------------------- | --------------------------------------------------------------- |
+| 首页编辑片单 | `#home-video-picks`  | `data/home-video-picks.json`，不按播放量                        |
 | 专区完整列表 | `videos.html` 日更区 | 近 30 天、`lib/video-quality.js`（关键词+拒绝表）后每平台 Top 3 |
-| 用户粘贴     | `videos.html` 收藏   | `localStorage` + Cloudflare KV                                   |
+| 用户粘贴     | `videos.html` 收藏   | `localStorage` + Cloudflare KV                                  |
 
 展示：`src/components/SsrVideosList.astro` + `css/videos.css`。JSON 可含 `summary`，日更卡片不渲染摘要。  
 用户页：`videos.js` · `lib/video-preview*.js` · Worker `/meta` 封面。手删收藏同样写入 `bioai.flywheel`。跨设备见 [CLOUDFLARE-SYNC.md](./CLOUDFLARE-SYNC.md)。  

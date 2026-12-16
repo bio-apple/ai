@@ -1,4 +1,5 @@
 /**
+ * @deprecated 旧 Tab 首页懒加载；Standalone 页面已各自声明脚本，布局不再引用本文件。
  * 按 Tab section 懒加载业务脚本。首页主路径（推荐/简报/工具）已 SSG。
  * 脚本 URL 带内容哈希（window.__BIOAI_ASSET_V__，由布局注入），避免 CDN/浏览器吃到旧文件。
  */

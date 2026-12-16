@@ -10,22 +10,33 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
 function withAppModules(scripts) {
-  if (!scripts.includes('app.js')) return [...scripts];
+  const core = 'lib/core.js';
   const extras = ['lib/navigation.js', 'lib/search.js'];
-  const out = scripts.filter((s) => !extras.includes(s));
-  const i = out.indexOf('app.js');
-  out.splice(i, 0, ...extras);
+  const out = scripts.filter((s) => s !== core && !extras.includes(s));
+  if (scripts.includes('app.js')) {
+    const i = out.indexOf('app.js');
+    out.splice(i, 0, ...extras);
+  }
+  if (!out.includes(core)) out.unshift(core);
   return out;
 }
 
-test('withAppModules inserts navigation and search before app.js', () => {
+test('withAppModules inserts core then navigation and search before app.js', () => {
   assert.deepEqual(withAppModules(['lib/link-guard.js', 'ux.js', 'app.js']), [
+    'lib/core.js',
     'lib/link-guard.js',
     'ux.js',
     'lib/navigation.js',
     'lib/search.js',
     'app.js',
   ]);
+});
+
+test('lib/core.js exposes BioAI helpers', () => {
+  const src = readFileSync(path.join(ROOT, 'lib/core.js'), 'utf8');
+  assert.match(src, /BioAI\.siteBase/);
+  assert.match(src, /BioAI\.resolveAssetUrl/);
+  assert.match(src, /BioAI\.escapeHtml/);
 });
 
 test('app.js only boots navigation and search', () => {

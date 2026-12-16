@@ -25,13 +25,6 @@
     fallback = rules.fallback || fallback;
   }
 
-  fetch('recommend-rules.json', { cache: 'default' })
-    .then((r) => (r.ok ? r.json() : null))
-    .then((rules) => {
-      if (rules) applyRules(rules);
-    })
-    .catch(() => {});
-
   function matchOption(query) {
     const q = query.trim().toLowerCase();
     if (!q) return null;
@@ -55,15 +48,28 @@
   }
 
   function siteBase() {
-    const raw = document.documentElement.dataset.base || '/';
+    if (typeof window.BioAI?.siteBase === 'function') return window.BioAI.siteBase();
+    const raw = document.documentElement.dataset.base || '/ai/';
     return raw.endsWith('/') ? raw : `${raw}/`;
   }
 
   function escape(s) {
+    if (typeof window.BioAI?.escapeHtml === 'function') return window.BioAI.escapeHtml(s);
     const d = document.createElement('div');
     d.textContent = s == null ? '' : String(s);
     return d.innerHTML;
   }
+
+  const rulesUrl =
+    typeof window.BioAI?.resolveAssetUrl === 'function'
+      ? window.BioAI.resolveAssetUrl('recommend-rules.json')
+      : `${siteBase()}recommend-rules.json`;
+  fetch(rulesUrl, { cache: 'default' })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((rules) => {
+      if (rules) applyRules(rules);
+    })
+    .catch(() => {});
 
   function toolHref(id) {
     const meta = toolMeta[id];

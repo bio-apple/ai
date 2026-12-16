@@ -54,6 +54,7 @@ const schema = mergeSchemaGraphs(
       <div id="courses-list" class="courses-list">
         <SsrCoursesList groups={prepared.groups} />
       </div>
+      <script type="application/json" id="courses-data" set:html={JSON.stringify(coursesPayload)} />
     </section>
     <div class="standalone-cta">
       <a href={homeHref()} class="cta-btn cta-btn-outline">返回首页</a>

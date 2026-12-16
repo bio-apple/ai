@@ -2,7 +2,7 @@
 import {
   type OssItem,
   groupOssByCategory,
-  formatStars,
+  formatLocaleInt,
   formatOssGrowth,
   OSS_CATEGORY_LABELS,
 } from '../lib/ssr-lists';
@@ -47,7 +47,7 @@ const groups = groupOssByCategory(items);
                         )
                       }
                       <span class="oss-card-stars" title="GitHub Stars">
-                        <span aria-hidden="true">★</span> {formatStars(item.stars)}
+                        <span aria-hidden="true">★</span> {formatLocaleInt(item.stars)}
                       </span>
                     </div>
                   </div>
