@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:38:38.187349+08:00",
-  "date": "2026-12-17",
+  "updated_at": "2026-12-18T04:52:26.760164+08:00",
+  "date": "2026-12-18",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,114 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "826ff95d406e",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-12-18T03:24:18+08:00"
+    },
+    {
+      "id": "f4110be563fa",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "category": "新模型发布",
+      "published_at": "2026-12-18T01:52:43+08:00"
+    },
+    {
+      "id": "baf7193e75c1",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended…",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-18T01:00:35+08:00"
+    },
+    {
+      "id": "68b223ca4c39",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-18T01:00:00+08:00"
+    },
+    {
+      "id": "7379159793ef",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-18T01:00:00+08:00"
+    },
+    {
+      "id": "839530fbda48",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-18T01:00:00+08:00"
+    },
+    {
+      "id": "9536f9f14d79",
+      "title": "What artists taught us about creative tools in 2026",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-17T22:00:00+08:00"
+    },
+    {
+      "id": "117e77df9afb",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "summary": "跨本体跨任务零样本泛化",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-17T19:50:19+08:00"
+    },
+    {
+      "id": "757e7b3e0a7d",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "summary": "24小时AI自主科研系统，完全开源",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-17T19:48:44+08:00"
+    },
+    {
+      "id": "3d57441a6211",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "summary": "国产算力生态迎来新变量",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-17T18:54:26+08:00"
+    },
+    {
+      "id": "8353171cdda1",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-17T18:00:11+08:00"
+    },
+    {
+      "id": "866e9d20a061",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-17T17:49:46+08:00"
+    },
     {
       "id": "19ec5b89925c",
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
@@ -69,6 +177,24 @@
       "published_at": "2026-12-17T08:00:00+08:00"
     },
     {
+      "id": "2521eacaea28",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-17T08:00:00+08:00"
+    },
+    {
+      "id": "824bc9422260",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-17T08:00:00+08:00"
+    },
+    {
       "id": "1b0d3f6ab7d7",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -96,51 +222,6 @@
       "published_at": "2026-12-16T20:20:44+08:00"
     },
     {
-      "id": "5a63369f1e55",
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "summary": "用上了5年前的芯片",
-      "url": "https://www.qbitai.com/2026/12/517567.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-16T18:43:47+08:00"
-    },
-    {
-      "id": "8e5e5fdfd5ad",
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
-      "url": "https://www.qbitai.com/2026/12/517585.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-16T18:42:32+08:00"
-    },
-    {
-      "id": "acd62dc992a1",
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-      "url": "https://www.qbitai.com/2026/12/517538.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-16T17:43:28+08:00"
-    },
-    {
-      "id": "ed0c767e01fe",
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-      "url": "https://www.qbitai.com/2026/12/517531.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-16T15:33:27+08:00"
-    },
-    {
-      "id": "1f6938fe0d0f",
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "summary": "多场景交互AI硬件解决方案发布",
-      "url": "https://www.qbitai.com/2026/12/517527.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-16T15:17:20+08:00"
-    },
-    {
       "id": "bab42aca1526",
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating inno…",
@@ -159,15 +240,6 @@
       "published_at": "2026-12-16T08:00:00+08:00"
     },
     {
-      "id": "f258e33b5eb5",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-16T08:00:00+08:00"
-    },
-    {
       "id": "c89a305ded37",
       "title": "Lyria 4: Evolving music generation into co-production",
       "summary": "Lyria 4: Evolving music generation into co-production",
@@ -175,24 +247,6 @@
       "source": "Google DeepMind",
       "category": "新模型发布",
       "published_at": "2026-12-16T02:01:30+08:00"
-    },
-    {
-      "id": "0eed3d618a97",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "category": "新模型发布",
-      "published_at": "2026-12-16T02:00:53+08:00"
-    },
-    {
-      "id": "cfa097ca476c",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-16T02:00:00+08:00"
     },
     {
       "id": "3234257a61f6",
@@ -204,12 +258,12 @@
       "published_at": "2026-12-16T02:00:00+08:00"
     },
     {
-      "id": "4474ad40f155",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previou…",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "category": "新模型发布",
+      "id": "cfa097ca476c",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "category": "行业新闻",
       "published_at": "2026-12-16T02:00:00+08:00"
     },
     {
@@ -232,40 +286,14 @@
       "window_hours": 720
     },
     {
-      "id": "ba2aeecae33d",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-15T23:47:52+08:00"
-    },
-    {
-      "id": "7b1a45eb0a6a",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face",
+      "id": "5f77e90727d0",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "summary": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-15T23:13:08+08:00"
-    },
-    {
-      "id": "a4534d543522",
-      "title": "How scientists really use AI, according to new data",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-15T23:00:00+08:00"
-    },
-    {
-      "id": "77ed80f7ef22",
-      "title": "3 things we learned from 60 million AI interactions",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-15T22:00:00+08:00"
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "ff2380d1c077",
@@ -315,16 +343,6 @@
       "window_hours": 720
     },
     {
-      "id": "184f8807af67",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "summary": "Qwen-SVG离大谱，连声音都能Coding了",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-12T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
       "id": "fc2ed65c0ac1",
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across bu…",
@@ -332,15 +350,6 @@
       "source": "Microsoft AI",
       "category": "学术论文",
       "published_at": "2026-12-11T10:00:19+08:00"
-    },
-    {
-      "id": "baf7193e75c1",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended…",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "source": "NVIDIA AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-11T01:00:35+08:00"
     },
     {
       "id": "c7cf57931213",
@@ -398,13 +407,13 @@
         "window_hours": 720
       },
       {
-        "id": "184f8807af67",
-        "title": "Qwen-SVG离大谱，连声音都能Coding了",
-        "summary": "Qwen-SVG离大谱，连声音都能Coding了",
-        "url": "https://www.qbitai.com/2026/12/516721.html",
+        "id": "5f77e90727d0",
+        "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+        "summary": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+        "url": "https://www.qbitai.com/2026/12/517511.html",
         "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-12T00:00:00+08:00",
+        "category": "新模型发布",
+        "published_at": "2026-12-16T00:00:00+08:00",
         "window_hours": 720
       }
     ]
