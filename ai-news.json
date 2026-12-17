@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:17:27.305975+08:00",
+  "updated_at": "2026-12-17T18:38:38.187349+08:00",
   "date": "2026-12-17",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,13 +15,76 @@
   },
   "items": [
     {
-      "id": "49d14c1f92e5",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI",
+      "id": "19ec5b89925c",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorit…",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-17T13:00:00+08:00"
+    },
+    {
+      "id": "266c64539698",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. …",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-17T13:00:00+08:00"
+    },
+    {
+      "id": "e617365201db",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of thei…",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-17T13:00:00+08:00"
+    },
+    {
+      "id": "79a1e89b9da7",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit me…",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-17T13:00:00+08:00"
+    },
+    {
+      "id": "caa4b0f5df49",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but …",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-17T13:00:00+08:00"
+    },
+    {
+      "id": "3bf7f4bcfffb",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
       "category": "新模型发布",
-      "published_at": "2026-12-17T00:00:00+08:00"
+      "published_at": "2026-12-17T08:00:00+08:00"
+    },
+    {
+      "id": "1b0d3f6ab7d7",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-17T04:03:38+08:00"
+    },
+    {
+      "id": "486cd75f8f63",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-17T00:00:35+08:00"
     },
     {
       "id": "19e31c1d63ba",
@@ -78,51 +141,6 @@
       "published_at": "2026-12-16T15:17:20+08:00"
     },
     {
-      "id": "66353d85ff89",
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowle…",
-      "url": "https://arxiv.org/abs/2612.22966",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
-      "id": "37e3705db564",
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods im…",
-      "url": "https://arxiv.org/abs/2612.22969",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
-      "id": "e9119fe8bdc6",
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use ag…",
-      "url": "https://arxiv.org/abs/2612.22981",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
-      "id": "6950492700fc",
-      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-      "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous…",
-      "url": "https://arxiv.org/abs/2612.22994",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
-      "id": "6f063dad7e18",
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether…",
-      "url": "https://arxiv.org/abs/2612.22997",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
       "id": "bab42aca1526",
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating inno…",
@@ -150,6 +168,15 @@
       "published_at": "2026-12-16T08:00:00+08:00"
     },
     {
+      "id": "c89a305ded37",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-16T02:01:30+08:00"
+    },
+    {
       "id": "0eed3d618a97",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -159,12 +186,12 @@
       "published_at": "2026-12-16T02:00:53+08:00"
     },
     {
-      "id": "4474ad40f155",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previou…",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "category": "新模型发布",
+      "id": "cfa097ca476c",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "category": "行业新闻",
       "published_at": "2026-12-16T02:00:00+08:00"
     },
     {
@@ -177,22 +204,22 @@
       "published_at": "2026-12-16T02:00:00+08:00"
     },
     {
-      "id": "cfa097ca476c",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "category": "行业新闻",
+      "id": "4474ad40f155",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previou…",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "category": "新模型发布",
       "published_at": "2026-12-16T02:00:00+08:00"
     },
     {
-      "id": "4655025a1918",
+      "id": "c082269cff0e",
       "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI",
+      "summary": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
       "category": "新模型发布",
-      "published_at": "2026-12-16T01:30:00+08:00"
+      "published_at": "2026-12-16T01:53:30+08:00"
     },
     {
       "id": "0d594a80eba8",
@@ -241,13 +268,13 @@
       "published_at": "2026-12-15T22:00:00+08:00"
     },
     {
-      "id": "6276ecf02783",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprise…",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
+      "id": "ff2380d1c077",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
       "category": "新模型发布",
-      "published_at": "2026-12-15T14:00:00+08:00"
+      "published_at": "2026-12-15T17:55:26+08:00"
     },
     {
       "id": "263a017c80a5",
@@ -331,6 +358,16 @@
     "window_days": 30,
     "items": [
       {
+        "id": "0d594a80eba8",
+        "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+        "summary": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+        "url": "https://www.qbitai.com/2026/12/517519.html",
+        "source": "量子位",
+        "category": "开源项目",
+        "published_at": "2026-12-16T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
         "id": "0c4ee0a0049a",
         "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
         "summary": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
@@ -348,16 +385,6 @@
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-12-11T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "0d594a80eba8",
-        "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-        "summary": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-        "url": "https://www.qbitai.com/2026/12/517519.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-12-16T00:00:00+08:00",
         "window_hours": 720
       },
       {
