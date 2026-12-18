@@ -48,7 +48,7 @@ flowchart TB
 | `/ai/tools/hub.html`          | AI 工具中心（三榜 Top 10）                                   |
 | `/ai/ai-tools-ranking.html`   | 完整三榜排行（工具中心可进入）                               |
 | `/ai/tools/{id}.html`         | 工具详情                                                     |
-| `/ai/oss.html`                | 开源精选                                                     |
+| `/ai/oss.html`                | 开源精选：全部方向每向 3 条，点进方向最多 10 条              |
 | `/ai/courses.html`            | 课程资源                                                     |
 | `/ai/news/daily-ai-news.html` | 新闻热点：7×24h 资讯 + 量子位官网热门（30 天，并入既有分类） |
 | `/ai/videos.html`             | AI 视频：近 1 个月每平台 Top 3 + 粘贴收藏                    |

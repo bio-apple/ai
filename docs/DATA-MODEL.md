@@ -65,7 +65,7 @@ Schema：`schemas/*.json`
 ### 3.2 `oss-projects.json` · OssItem
 
 根：`updated_at`, `window`, `items[]`  
-`site.oss_frameworks` 是同一套字段的精简同步。开源页优先读 `oss-projects.json`。
+`site.oss_frameworks` 只同步每个方向的前 3 条，给首页和站内搜索。开源页读 `oss-projects.json` 的完整方向名单（最多 10 条）。
 
 | 字段                                           | 说明                                                         |
 | ---------------------------------------------- | ------------------------------------------------------------ |
@@ -73,12 +73,12 @@ Schema：`schemas/*.json`
 | `summary`                                      | GitHub description，卡片「一句话」                           |
 | `heat_score`                                   | 排序用；展示写成「日榜 #N · 热度 205」                       |
 | `sources`                                      | `trending:daily` / `trending:weekly` / `search` / `priority` |
-| `rank`                                         | 方向内 1–3                                                   |
+| `rank`                                         | 方向名单内名次，1–10。全部方向、站内搜索和首页只用 1–3       |
 | `trending_daily_rank` / `trending_weekly_rank` | 可空                                                         |
 | `pushed_at` / `created_at`                     | ISO 时间                                                     |
 | `stars_weekly`                                 | 按仓库年龄估算的周均 Star                                    |
 | `stars_delta`                                  | 相对上次快照的 Star 差                                       |
-| `is_new` / `is_fastest`                        | 上周新增 / 方向内上升最快                                    |
+| `is_new` / `is_fastest`                        | 上周新增 / 整份方向名单里本周上升最快（可以不在前 3 条）     |
 
 构建期派生 `audienceTags`（如 `写代码` / `社区主流`），不写回 JSON。热度展示只走 `ossHeatLabel` 一枚条。
 

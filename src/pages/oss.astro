@@ -11,7 +11,7 @@ import { loadRuntimeJson } from '../lib/runtime';
 const base = site.meta.base_url;
 const title = '开源精选';
 const lead =
-  '收集近期 GitHub 上正在升温的 AI 开源项目（非纯 Star 榜，入选至少 ★1 万）。数据源：GitHub Trending + Search/API；重点：Agent / MCP / Coding Agent / Agent Harness / Skills / Memory；每天更新，每方向最多 Top 3。';
+  '收集近期 GitHub 上正在升温的 AI 开源项目（非纯 Star 榜，入选至少 ★1 万）。数据源：GitHub Trending + Search/API；重点：Agent / MCP / Coding Agent / Agent Harness / Skills / Memory。全部方向看每方向前 3 条，点进一个方向最多 10 条。';
 const ossPayload = loadRuntimeJson<{ items?: Parameters<typeof buildOssItems>[0] }>(
   'oss-projects.json',
 );
@@ -44,6 +44,28 @@ const schema = mergeSchemaGraphs(
     'oss.js',
   ]}
 >
+  <script>
+    import {
+      OSS_DIRECTION_PREVIEW,
+      isOssPreviewItem,
+      ossPreviewCount,
+      ossVisibleItems,
+    } from '../../lib/oss-view.js';
+
+    interface OssViewApi {
+      OSS_DIRECTION_PREVIEW: number;
+      isOssPreviewItem: typeof isOssPreviewItem;
+      ossPreviewCount: typeof ossPreviewCount;
+      ossVisibleItems: typeof ossVisibleItems;
+    }
+
+    (window as Window & { OssView?: OssViewApi }).OssView = {
+      OSS_DIRECTION_PREVIEW,
+      isOssPreviewItem,
+      ossPreviewCount,
+      ossVisibleItems,
+    };
+  </script>
   <div class="standalone-page">
     <StandalonePageHeader
       crumbs={[{ label: '首页', href: homeHref() }, { label: title }]}

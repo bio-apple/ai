@@ -1,4 +1,5 @@
 import { BRAND, site } from './data';
+import { isOssPreviewItem } from '../../lib/oss-view.js';
 
 function siteUrl() {
   return String(site.meta.canonical || site.meta.base_url || 'https://bio-apple.github.io/ai/');
@@ -429,6 +430,7 @@ export function buildHomeSchema(input: {
   ];
 
   const oss = [...(input.oss_frameworks || [])]
+    .filter((fw) => isOssPreviewItem(fw))
     .map((fw) => ({
       ...fw,
       stars: Number(fw.stars || 0),

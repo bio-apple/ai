@@ -45,8 +45,9 @@
 
 ## 7. 开源精选
 
-- 数据：`site.oss_frameworks`（`fetch_oss_heating.py` 日更）；开源页优先读 `oss-projects.json`
-- 页：`oss.html`；Hero「今日升温」取 `heat_score` 最高项
+- 数据：开源页读 `oss-projects.json`（每方向最多 10 条）。`site.oss_frameworks` 只同步前 3 条
+- 页：`oss.html`。全部方向每向画前 3 条；点方向名只看该方向名单。Hero「今日升温」取前 3 条里 `heat_score` 最高项
+- 第 4 到第 10 名不进站内搜索。本周上升最快在整份方向名单里算，不在前 3 条时全部方向上不显示这枚标记
 - 卡片右上角一枚热度条（`ossHeatLabel`，如 `日榜 #6 · 热度 205`）；升温直接用 `heat_score`，不再塞进访问量字段
 - `audienceTags` 不含与顶栏 chip 重复的方向名（Agent / Coding Agent 等）
 - 「本周上升最快」是方向内升幅，与 Trending 名次不是同一信号

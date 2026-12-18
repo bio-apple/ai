@@ -1,8 +1,8 @@
 # 开源精选：收集近期升温的 AI 开源（非纯 Star 榜）
 # 数据源：GitHub Trending HTML + GitHub Search API + 优先仓库
-# 每天更新；每个方向最多 top3
+# 每天更新。方向名单最多 10 条；全部方向、站内搜索和首页只用前 3 条。
 
-max_per_direction: 3
+max_per_direction: 10
 summary_max_length: 120
 min_stars: 10000
 exclude_archived: true

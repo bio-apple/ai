@@ -44,11 +44,34 @@ function categoryFromHash() {
   return OSS_CATEGORY_ORDER.includes(key) ? key : 'all';
 }
 
-function filterOssItems(items) {
-  return (items || []).filter((item) => {
-    const catOk = ossState.category === 'all' || item.category === ossState.category;
-    return catOk;
-  });
+function ossView() {
+  return window.OssView || null;
+}
+
+function directionPreviewLimit() {
+  return ossView()?.OSS_DIRECTION_PREVIEW || 3;
+}
+
+function visibleOssItems(items) {
+  const view = ossView();
+  if (view?.ossVisibleItems)
+    return view.ossVisibleItems(items, ossState.category, OSS_CATEGORY_ORDER);
+  if (ossState.category === 'all') {
+    return groupByCategory(items).flatMap(([, list]) => list.slice(0, directionPreviewLimit()));
+  }
+  return (items || []).filter((item) => item.category === ossState.category);
+}
+
+function toolbarCount(items, cat) {
+  if (cat === 'all') {
+    const view = ossView();
+    if (view?.ossPreviewCount) return view.ossPreviewCount(items, OSS_CATEGORY_ORDER);
+    return groupByCategory(items).reduce(
+      (sum, [, list]) => sum + Math.min(directionPreviewLimit(), list.length),
+      0,
+    );
+  }
+  return (items || []).filter((item) => item.category === cat).length;
 }
 
 function sourceBadge(item) {
@@ -135,22 +158,38 @@ function groupByCategory(items) {
   return [...groups.entries()].filter(([, list]) => list.length);
 }
 
+function directionTitle(cat, count, linked) {
+  const label = `${html(OSS_CATEGORY_LABELS[cat] || cat)} <span class="oss-cat-count">${count}</span>`;
+  if (!linked) {
+    return `<h3 class="oss-cat-block-title" id="oss-direction-title">${label}</h3>`;
+  }
+  return `<h3 class="oss-cat-block-title"><a href="#${html(cat)}" data-oss-category="${html(cat)}">${label}</a></h3>`;
+}
+
 function renderOssGrid(items) {
-  if (!items.length) {
+  const visible = visibleOssItems(items);
+  if (!visible.length) {
     return '<p class="loading-hint">当前筛选下暂无开源项目，请切换类别。</p>';
   }
   if (ossState.category !== 'all') {
-    return `<div class="oss-grid">${items.map(renderOssCard).join('')}</div>`;
+    const count = toolbarCount(items, ossState.category);
+    return `
+      <section class="oss-cat-block" data-oss-cat="${html(ossState.category)}">
+        ${directionTitle(ossState.category, count, false)}
+        <div class="oss-grid">${visible.map(renderOssCard).join('')}</div>
+      </section>
+    `;
   }
   return groupByCategory(items)
-    .map(
-      ([cat, list]) => `
+    .map(([cat, list]) => {
+      const shown = list.slice(0, directionPreviewLimit());
+      return `
       <section class="oss-cat-block" data-oss-cat="${html(cat)}">
-        <h3 class="oss-cat-block-title">${html(OSS_CATEGORY_LABELS[cat] || cat)}</h3>
-        <div class="oss-grid">${list.map(renderOssCard).join('')}</div>
+        ${directionTitle(cat, list.length, true)}
+        <div class="oss-grid">${shown.map(renderOssCard).join('')}</div>
       </section>
-    `,
-    )
+    `;
+    })
     .join('');
 }
 
@@ -167,7 +206,7 @@ function renderToolbar(items) {
   const catHtml = categories
     .map((c) => {
       const label = c === 'all' ? '全部方向' : OSS_CATEGORY_LABELS[c] || c;
-      const count = c === 'all' ? items.length : items.filter((i) => i.category === c).length;
+      const count = toolbarCount(items, c);
       const active = ossState.category === c;
       return `<a class="oss-filter${active ? ' active' : ''}" href="#${html(c)}" data-oss-category="${html(c)}" aria-pressed="${active}">${html(label)} · ${count}</a>`;
     })
@@ -191,10 +230,13 @@ function setOssCategory(cat, source) {
   const changed = ossState.category !== next;
   ossState.category = next;
   const want = `#${next}`;
-  if (location.hash !== want) {
-    history.replaceState(null, '', want);
+  if (source === 'click' && changed && location.hash !== want) {
+    history.pushState({ ossCategory: next }, '', want);
   }
   paintOss();
+  if (changed && source === 'click' && next !== 'all') {
+    document.getElementById('oss-direction-title')?.scrollIntoView({ block: 'start' });
+  }
   if (changed && source === 'click' && typeof trackEvent === 'function') {
     trackEvent('oss-filter-category', { category: ossState.category });
   }
@@ -203,9 +245,14 @@ function setOssCategory(cat, source) {
 function paintOss() {
   const list = document.getElementById('oss-list');
   if (!list) return;
-  const filtered = filterOssItems(ossState.items);
-  list.innerHTML = renderOssGrid(filtered);
+  list.innerHTML = renderOssGrid(ossState.items);
   renderToolbar(ossState.items);
+  list.querySelectorAll('[data-oss-category]').forEach((btn) => {
+    btn.addEventListener('click', (ev) => {
+      ev.preventDefault();
+      setOssCategory(btn.dataset.ossCategory || 'all', 'click');
+    });
+  });
 }
 
 function renderOssMeta(data) {
@@ -221,12 +268,13 @@ function renderOssMeta(data) {
     .join(' · ');
   if (leadEl) {
     leadEl.textContent =
-      '收集近期 GitHub 上正在升温的 AI 开源项目（非纯 Star 榜，入选至少 ★1 万）。数据源：GitHub Trending + Search/API；方向：Agent / MCP / Coding Agent / Agent Harness / Skills / Memory；每天更新，每方向最多 Top 3。';
+      '收集近期 GitHub 上正在升温的 AI 开源项目（非纯 Star 榜，入选至少 ★1 万）。数据源：GitHub Trending + Search/API；重点：Agent / MCP / Coding Agent / Agent Harness / Skills / Memory。全部方向看每方向前 3 条，点进一个方向最多 10 条。';
   }
   if (meta) {
+    const shown = toolbarCount(data || [], 'all');
     meta.textContent = catCounts
-      ? `日更加热精选 ${n} 个 · ${catCounts}`
-      : `日更加热精选 ${n} 个 · 每方向 Top 3`;
+      ? `方向名单 ${n} 个 · 全部方向 ${shown} 条 · ${catCounts}`
+      : `方向名单 ${n} 个 · 全部方向 ${shown} 条`;
   }
 }
 
@@ -252,6 +300,9 @@ function initOssSection() {
     paintOss();
     window.addEventListener('hashchange', () => {
       setOssCategory(categoryFromHash(), 'hash');
+    });
+    window.addEventListener('popstate', () => {
+      setOssCategory(categoryFromHash(), 'pop');
     });
   } catch (err) {
     list.innerHTML = window.BioAI?.renderErrorBlock

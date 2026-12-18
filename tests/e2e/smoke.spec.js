@@ -169,6 +169,23 @@ test.describe('AI 导航 关键路径', () => {
     await expect(page.locator('#oss-list .oss-card-stars').first()).toBeVisible();
     await expect(page.locator('#oss-list .oss-audience').first()).toBeVisible();
     await expect(page.locator('#oss-list .oss-card-heat').first()).toBeVisible();
+    await expect(page.locator('.standalone-lead')).toContainText('点进一个方向最多 10 条');
+    const blockCounts = await page
+      .locator('#oss-list .oss-cat-block')
+      .evaluateAll((nodes) => nodes.map((node) => node.querySelectorAll('.oss-card-item').length));
+    expect(blockCounts.length).toBeGreaterThan(0);
+    expect(blockCounts.every((count) => count > 0 && count <= 3)).toBeTruthy();
+    const skillsTitle = page.locator(
+      '#oss-list .oss-cat-block-title a[data-oss-category="skills"]',
+    );
+    await expect(skillsTitle).toBeVisible();
+    await skillsTitle.click();
+    await expect(page).toHaveURL(/oss\.html#skills/);
+    await expect(page.locator('#oss-direction-title')).toContainText('Skills');
+    await expect(page.locator('#oss-list .oss-card-item').first()).toBeVisible();
+    await expect(page.locator('#oss-list [data-oss-cat="skills"]').first()).toBeVisible();
+    await page.goBack();
+    await expect(page.locator('#oss-list .oss-cat-block-title a').first()).toBeVisible();
     const mcpFilter = page.locator('#oss-toolbar .oss-filter[data-oss-category="mcp"]');
     if (await mcpFilter.count()) {
       await mcpFilter.click();

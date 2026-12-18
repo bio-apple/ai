@@ -36,7 +36,7 @@ npm run quality && npm run test:unit && npm run build && DIST=dist python3 scrip
 | 导航 / 文案  | `data/site.json`                                                                                                               |
 | 工具教程     | `data/tools.json` + `home_tool_categories`                                                                                     |
 | 排行榜       | `data/rankings.json` / `fetch_rankings.py`（Arena 走 HF dataset；LMSYS/AA 写 `metric_value`，不塞进 `visits`；单榜可缓存回退） |
-| 开源精选     | `config/oss-fetch.yaml` → `fetch_oss_heating.py`；卡片热度条 `lib/content-display.js`                                          |
+| 开源精选     | `config/oss-fetch.yaml` → `fetch_oss_heating.py`（方向名单最多 10，首页和搜索只用前 3）；卡片热度条 `lib/content-display.js`   |
 | 新闻主列表   | `config/news-fetch.yaml` 的 `feeds`（7×24h）                                                                                   |
 | 量子位热门   | `config/news-fetch.yaml` 的 `qbitai_hot`；按既有分类并入 `news.js` 主列表                                                      |
 | 课程         | `config/courses-fetch.yaml`                                                                                                    |

@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { withCategoryFallback } from './video-fallback.mjs';
+import { isOssPreviewItem } from '../lib/oss-view.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -99,7 +100,7 @@ const OSS_CATEGORY_LABELS = {
 function appendOpenSourceSearchItems(items, site, aiNews, { limit = 20 } = {}) {
   const curated = site?.oss_frameworks || [];
   for (const fw of curated) {
-    if (!fw?.repo || !fw?.name) continue;
+    if (!fw?.repo || !fw?.name || !isOssPreviewItem(fw)) continue;
     const category = fw.category || 'agent';
     const categoryLabel = OSS_CATEGORY_LABELS[category] || '开源项目';
     items.push({

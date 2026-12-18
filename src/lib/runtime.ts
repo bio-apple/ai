@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { isVideoWithinDays, prepareVideos } from './ssr-lists';
 import { isDisplayableVideo } from '../../lib/video-quality.js';
 import { dedupeNewsItems } from '../../lib/news-normalize.js';
+import { isOssPreviewItem } from '../../lib/oss-view.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -165,6 +166,7 @@ export type OssHeatRow = {
   stars_weekly?: number | null;
   trending_weekly_rank?: number | null;
   is_fastest?: boolean;
+  rank?: number;
 };
 
 function ossWeeklyRise(fw: OssHeatRow): number {
@@ -185,7 +187,7 @@ function loadOssHeatRows(): OssHeatRow[] {
 
 /** 本周开源升温 Top N：优先 weekly Trending，其次周均 Star / 加热分。 */
 export function pickOssWeeklyTop(limit = 3, rows?: OssHeatRow[]): NewsItem[] {
-  const list = (rows || loadOssHeatRows()).filter((r) => r.repo && r.name);
+  const list = (rows || loadOssHeatRows()).filter((r) => r.repo && r.name && isOssPreviewItem(r));
   return [...list]
     .sort((a, b) => ossWeeklyRise(b) - ossWeeklyRise(a))
     .slice(0, limit)

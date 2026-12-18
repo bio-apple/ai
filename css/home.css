@@ -472,6 +472,23 @@
   font-size: 1.1rem;
   letter-spacing: -0.02em;
   color: var(--text);
+  scroll-margin-top: 88px;
+}
+
+.oss-cat-block-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.oss-cat-block-title a:hover {
+  color: var(--accent);
+}
+
+.oss-cat-count {
+  margin-left: 0.35rem;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 650;
 }
 
 .oss-grid {

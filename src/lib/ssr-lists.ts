@@ -1,6 +1,7 @@
 /** 专区 SSG 列表（课程 / 开源 / 资讯 / 视频） */
 import { ossAudienceTags, ossHeatLabel } from './content-display';
 import { isDisplayableVideo } from '../../lib/video-quality.js';
+import { ossPreviewCount } from '../../lib/oss-view.js';
 import { PLATFORM_MONTHLY_TOP, VIDEO_WINDOW_DAYS } from '../../lib/video-policy.js';
 
 export const OSS_CATEGORY_LABELS: Record<string, string> = {
@@ -81,7 +82,7 @@ export function formatOssGrowth(
 export function ossToolbarCategories(items: OssItem[]) {
   const present = new Set(items.map((i) => i.category));
   return [
-    { id: 'all', label: '全部方向', count: items.length },
+    { id: 'all', label: '全部方向', count: ossPreviewCount(items, [...OSS_CATEGORY_ORDER]) },
     ...OSS_CATEGORY_ORDER.filter((c) => present.has(c)).map((c) => ({
       id: c,
       label: OSS_CATEGORY_LABELS[c],

@@ -5,7 +5,8 @@
   1. GitHub Trending HTML（daily / weekly）
   2. GitHub Search API（按方向 query + 近期 pushed）
 
-每个方向最多 top3，写入 data/oss-projects.json，并同步 site.json → oss_frameworks。
+每个方向的方向名单最多 10 条，写入 data/oss-projects.json。
+site.json → oss_frameworks 只同步每方向前 3 条，供首页和站内搜索。
 """
 
 from __future__ import annotations
@@ -513,6 +514,16 @@ def annotate_growth(
     return picked
 
 
+def preview_for_site(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """首页和站内搜索只收每方向前 3 名。缺 rank 的旧数据整条保留。"""
+    kept: list[dict[str, Any]] = []
+    for it in items:
+        rank = it.get("rank")
+        if rank is None or int(rank) <= 3:
+            kept.append(it)
+    return kept
+
+
 def sync_site_json(items: list[dict[str, Any]]) -> None:
     site = load_json(SITE_FILE)
     if not isinstance(site, dict):
@@ -535,7 +546,7 @@ def sync_site_json(items: list[dict[str, Any]]) -> None:
             "trending_daily_rank": it.get("trending_daily_rank"),
             "trending_weekly_rank": it.get("trending_weekly_rank"),
         }
-        for it in items
+        for it in preview_for_site(items)
     ]
     atomic_write_json(SITE_FILE, site)
 
@@ -550,7 +561,7 @@ def main() -> int:
     trending = collect_trending(cfg)
     search_hits = collect_search(cfg, directions) + collect_priority_repos(cfg)
     classified = merge_candidates(trending, search_hits, directions, cfg)
-    max_n = int(cfg.get("max_per_direction", 3))
+    max_n = int(cfg.get("max_per_direction", 10))
     picked = pick_top(classified, directions, max_n)
     previous = load_json(OUT_FILE)
     prev_items = previous.get("items") if isinstance(previous, dict) else []

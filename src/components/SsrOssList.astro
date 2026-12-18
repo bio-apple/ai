@@ -6,6 +6,7 @@ import {
   formatOssGrowth,
   OSS_CATEGORY_LABELS,
 } from '../lib/ssr-lists';
+import { OSS_DIRECTION_PREVIEW } from '../../lib/oss-view.js';
 
 interface Props {
   items: OssItem[];
@@ -20,9 +21,14 @@ const groups = groupOssByCategory(items);
     <div data-ssr-oss>
       {groups.map(([cat, list]) => (
         <section class="oss-cat-block" data-oss-cat={cat}>
-          <h3 class="oss-cat-block-title">{OSS_CATEGORY_LABELS[cat] || cat}</h3>
+          <h3 class="oss-cat-block-title">
+            <a href={`#${cat}`} data-oss-category={cat}>
+              {OSS_CATEGORY_LABELS[cat] || cat}{' '}
+              <span class="oss-cat-count">{list.length}</span>
+            </a>
+          </h3>
           <div class="oss-grid">
-            {list.map((item) => {
+            {list.slice(0, OSS_DIRECTION_PREVIEW).map((item) => {
               const growth = formatOssGrowth(item);
               const heat = item.heatLabel;
               return (
