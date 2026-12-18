@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:52:26.760164+08:00",
+  "updated_at": "2026-12-18T18:10:06.230116+08:00",
   "date": "2026-12-18",
   "cadence": "daily",
   "window_hours": 168,
@@ -14,6 +14,15 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "e86c773126ef",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-18T13:00:13+08:00"
+    },
     {
       "id": "826ff95d406e",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -123,51 +132,6 @@
       "published_at": "2026-12-17T17:49:46+08:00"
     },
     {
-      "id": "19ec5b89925c",
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorit…",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-17T13:00:00+08:00"
-    },
-    {
-      "id": "266c64539698",
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. …",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-17T13:00:00+08:00"
-    },
-    {
-      "id": "e617365201db",
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of thei…",
-      "url": "https://arxiv.org/abs/2612.25177",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-17T13:00:00+08:00"
-    },
-    {
-      "id": "79a1e89b9da7",
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit me…",
-      "url": "https://arxiv.org/abs/2612.25198",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-17T13:00:00+08:00"
-    },
-    {
-      "id": "caa4b0f5df49",
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but …",
-      "url": "https://arxiv.org/abs/2612.25217",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-17T13:00:00+08:00"
-    },
-    {
       "id": "3bf7f4bcfffb",
       "title": "PerfectTed is making AI everyone’s advantage",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -211,15 +175,6 @@
       "source": "Google DeepMind",
       "category": "新模型发布",
       "published_at": "2026-12-17T00:00:35+08:00"
-    },
-    {
-      "id": "19e31c1d63ba",
-      "title": "Hugging Face Memo Series",
-      "summary": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-16T20:20:44+08:00"
     },
     {
       "id": "bab42aca1526",
@@ -341,15 +296,6 @@
       "category": "学术论文",
       "published_at": "2026-12-13T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "fc2ed65c0ac1",
-      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
-      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across bu…",
-      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
-      "source": "Microsoft AI",
-      "category": "学术论文",
-      "published_at": "2026-12-11T10:00:19+08:00"
     },
     {
       "id": "c7cf57931213",
