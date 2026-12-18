@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T18:10:06.230116+08:00",
-  "date": "2026-12-18",
+  "updated_at": "2026-12-19T04:53:56.435955+08:00",
+  "date": "2026-12-19",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,6 +15,87 @@
   },
   "items": [
     {
+      "id": "2311d667b147",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "d9ee6f1891c2",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-18T22:40:25+08:00"
+    },
+    {
+      "id": "cb926cb8e6fe",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "summary": "大Bench理论是对的",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-18T21:33:17+08:00"
+    },
+    {
+      "id": "7937d54a3be5",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-18T19:30:00+08:00"
+    },
+    {
+      "id": "db3aa1a0537c",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-18T17:38:37+08:00"
+    },
+    {
+      "id": "568fe487d6c9",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "summary": "Livo要做仿生大脑。",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-18T17:38:27+08:00"
+    },
+    {
+      "id": "4c9bc0c69cfd",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "summary": "还是算力的问题",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-18T17:32:41+08:00"
+    },
+    {
+      "id": "d7e1ba763c15",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-18T16:00:00+08:00"
+    },
+    {
+      "id": "3aeade938fba",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "category": "新工具上线",
+      "published_at": "2026-12-18T16:00:00+08:00"
+    },
+    {
       "id": "e86c773126ef",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -22,6 +103,69 @@
       "source": "Hugging Face",
       "category": "开源项目",
       "published_at": "2026-12-18T13:00:13+08:00"
+    },
+    {
+      "id": "ac3f27054104",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmac…",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-18T13:00:00+08:00"
+    },
+    {
+      "id": "d2de5fd19c4f",
+      "title": "Reliable Activation Steering under Sampling",
+      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its …",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-18T13:00:00+08:00"
+    },
+    {
+      "id": "803b9f5d4a97",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This…",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-18T13:00:00+08:00"
+    },
+    {
+      "id": "5325968aaefd",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs…",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-18T13:00:00+08:00"
+    },
+    {
+      "id": "8526c3b6e8b4",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central t…",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-18T13:00:00+08:00"
+    },
+    {
+      "id": "73dd2a7b8870",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-18T08:00:00+08:00"
+    },
+    {
+      "id": "2bce7c1a0227",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-18T08:00:00+08:00"
     },
     {
       "id": "826ff95d406e",
@@ -51,21 +195,21 @@
       "published_at": "2026-12-18T01:00:35+08:00"
     },
     {
-      "id": "68b223ca4c39",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-18T01:00:00+08:00"
-    },
-    {
       "id": "7379159793ef",
       "title": "Global post-election report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "url": "https://openai.com/index/global-post-election-report",
       "source": "OpenAI",
       "category": "新模型发布",
+      "published_at": "2026-12-18T01:00:00+08:00"
+    },
+    {
+      "id": "68b223ca4c39",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "category": "新工具上线",
       "published_at": "2026-12-18T01:00:00+08:00"
     },
     {
@@ -87,73 +231,10 @@
       "published_at": "2026-12-17T22:00:00+08:00"
     },
     {
-      "id": "117e77df9afb",
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "summary": "跨本体跨任务零样本泛化",
-      "url": "https://www.qbitai.com/2026/12/517829.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-17T19:50:19+08:00"
-    },
-    {
-      "id": "757e7b3e0a7d",
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "summary": "24小时AI自主科研系统，完全开源",
-      "url": "https://www.qbitai.com/2026/12/517821.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-17T19:48:44+08:00"
-    },
-    {
-      "id": "3d57441a6211",
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "summary": "国产算力生态迎来新变量",
-      "url": "https://www.qbitai.com/2026/12/517805.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-17T18:54:26+08:00"
-    },
-    {
-      "id": "8353171cdda1",
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-      "url": "https://www.qbitai.com/2026/12/517786.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-17T18:00:11+08:00"
-    },
-    {
-      "id": "866e9d20a061",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-      "url": "https://www.qbitai.com/2026/12/517780.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-17T17:49:46+08:00"
-    },
-    {
-      "id": "3bf7f4bcfffb",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-17T08:00:00+08:00"
-    },
-    {
       "id": "2521eacaea28",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-17T08:00:00+08:00"
-    },
-    {
-      "id": "824bc9422260",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "summary": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
       "source": "Hugging Face",
       "category": "开源项目",
       "published_at": "2026-12-17T08:00:00+08:00"
@@ -177,24 +258,6 @@
       "published_at": "2026-12-17T00:00:35+08:00"
     },
     {
-      "id": "bab42aca1526",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating inno…",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-16T08:00:00+08:00"
-    },
-    {
-      "id": "4c652b419848",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-16T08:00:00+08:00"
-    },
-    {
       "id": "c89a305ded37",
       "title": "Lyria 4: Evolving music generation into co-production",
       "summary": "Lyria 4: Evolving music generation into co-production",
@@ -202,24 +265,6 @@
       "source": "Google DeepMind",
       "category": "新模型发布",
       "published_at": "2026-12-16T02:01:30+08:00"
-    },
-    {
-      "id": "3234257a61f6",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-16T02:00:00+08:00"
-    },
-    {
-      "id": "cfa097ca476c",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-16T02:00:00+08:00"
     },
     {
       "id": "c082269cff0e",
@@ -298,13 +343,13 @@
       "window_hours": 720
     },
     {
-      "id": "c7cf57931213",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "id": "184f8807af67",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "summary": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_at": "2026-12-12T00:00:00+08:00",
       "window_hours": 720
     }
   ],
@@ -333,16 +378,6 @@
         "window_hours": 720
       },
       {
-        "id": "c7cf57931213",
-        "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-        "summary": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-        "url": "https://www.qbitai.com/2026/12/516571.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-11T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "10f494f37ac0",
         "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
         "summary": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
@@ -360,6 +395,16 @@
         "source": "量子位",
         "category": "新模型发布",
         "published_at": "2026-12-16T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "184f8807af67",
+        "title": "Qwen-SVG离大谱，连声音都能Coding了",
+        "summary": "Qwen-SVG离大谱，连声音都能Coding了",
+        "url": "https://www.qbitai.com/2026/12/516721.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-12T00:00:00+08:00",
         "window_hours": 720
       }
     ]
