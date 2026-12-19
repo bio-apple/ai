@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:53:56.435955+08:00",
+  "updated_at": "2026-12-19T17:41:09.080078+08:00",
   "date": "2026-12-19",
   "cadence": "daily",
   "window_hours": 168,
@@ -105,55 +105,19 @@
       "published_at": "2026-12-18T13:00:13+08:00"
     },
     {
-      "id": "ac3f27054104",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmac…",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-18T13:00:00+08:00"
+      "id": "82e2ef08ecd1",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-18T08:00:00+08:00"
     },
     {
-      "id": "d2de5fd19c4f",
-      "title": "Reliable Activation Steering under Sampling",
-      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its …",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-18T13:00:00+08:00"
-    },
-    {
-      "id": "803b9f5d4a97",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This…",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-18T13:00:00+08:00"
-    },
-    {
-      "id": "5325968aaefd",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs…",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "source": "arXiv cs.AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-18T13:00:00+08:00"
-    },
-    {
-      "id": "8526c3b6e8b4",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central t…",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-18T13:00:00+08:00"
-    },
-    {
-      "id": "73dd2a7b8870",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "url": "https://openai.com/index/market-beyond-your-means",
+      "id": "d0c14dbf5a76",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-18T08:00:00+08:00"
@@ -193,15 +157,6 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-18T01:00:35+08:00"
-    },
-    {
-      "id": "7379159793ef",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-18T01:00:00+08:00"
     },
     {
       "id": "68b223ca4c39",
@@ -256,6 +211,16 @@
       "source": "Google DeepMind",
       "category": "新模型发布",
       "published_at": "2026-12-17T00:00:35+08:00"
+    },
+    {
+      "id": "a06ed531d36b",
+      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+      "summary": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+      "url": "https://www.qbitai.com/2026/12/517636.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "c89a305ded37",
@@ -341,16 +306,6 @@
       "category": "学术论文",
       "published_at": "2026-12-13T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "184f8807af67",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "summary": "Qwen-SVG离大谱，连声音都能Coding了",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-12T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -398,13 +353,13 @@
         "window_hours": 720
       },
       {
-        "id": "184f8807af67",
-        "title": "Qwen-SVG离大谱，连声音都能Coding了",
-        "summary": "Qwen-SVG离大谱，连声音都能Coding了",
-        "url": "https://www.qbitai.com/2026/12/516721.html",
+        "id": "a06ed531d36b",
+        "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+        "summary": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+        "url": "https://www.qbitai.com/2026/12/517636.html",
         "source": "量子位",
         "category": "中文资讯",
-        "published_at": "2026-12-12T00:00:00+08:00",
+        "published_at": "2026-12-17T00:00:00+08:00",
         "window_hours": 720
       }
     ]
