@@ -1,7 +1,7 @@
 {
   "month": "2026-06",
   "month_label": "Jun 2026",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "cadence": "daily",
   "title": "2026 AI 工具排行榜",
   "lead": "同步 AICPB、LMSYS Chatbot Arena Elo，以及 Artificial Analysis Intelligence Index；各榜展示 Top 10。",
@@ -147,7 +147,7 @@
       "title": "LMSYS Chatbot Arena Elo",
       "subtitle": "人类盲测对战 Elo（Arena AI / LMSYS，style control）",
       "metric": "Arena Elo",
-      "month": "2026-12-15",
+      "month": "2026-12-18",
       "source_url": "https://arena.ai/leaderboard/text",
       "source_name": "LMSYS Chatbot Arena",
       "columns": {
@@ -161,8 +161,8 @@
           "rank": 1,
           "name": "GPT-6.3 Astra (Max)",
           "description": "OpenAI",
-          "metric_value": "1549",
-          "mom": "2.1K votes",
+          "metric_value": "1550",
+          "mom": "4.1K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
@@ -171,8 +171,8 @@
           "rank": 2,
           "name": "Gemini 4 Carbon (High)",
           "description": "Google",
-          "metric_value": "1528",
-          "mom": "11.6K votes",
+          "metric_value": "1527",
+          "mom": "12.1K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
@@ -189,20 +189,20 @@
         },
         {
           "rank": 4,
-          "name": "Muse Wonder (Max)",
-          "description": "Meta",
-          "metric_value": "1513",
-          "mom": "24.2K votes",
+          "name": "Gemini 4 Neon (xHigh)",
+          "description": "Google",
+          "metric_value": "1514",
+          "mom": "13.8K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
         },
         {
           "rank": 5,
-          "name": "Gemini 4 Neon (xHigh)",
-          "description": "Google",
-          "metric_value": "1511",
-          "mom": "13.3K votes",
+          "name": "Muse Wonder (Max)",
+          "description": "Meta",
+          "metric_value": "1513",
+          "mom": "24.7K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
@@ -212,23 +212,13 @@
           "name": "Claude Fable 5.2 (Max)",
           "description": "Anthropic",
           "metric_value": "1507",
-          "mom": "10.1K votes",
+          "mom": "10.3K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
         },
         {
           "rank": 7,
-          "name": "Claude Opus 5.5 (High)",
-          "description": "Anthropic",
-          "metric_value": "1504",
-          "mom": "24.0K votes",
-          "mom_bar_pct": 0,
-          "url": "https://arena.ai/leaderboard/text",
-          "source": "LMSYS Arena"
-        },
-        {
-          "rank": 8,
           "name": "Claude Fable 5 (High)",
           "description": "Anthropic",
           "metric_value": "1504",
@@ -238,11 +228,21 @@
           "source": "LMSYS Arena"
         },
         {
+          "rank": 8,
+          "name": "Claude Opus 5.5 (High)",
+          "description": "Anthropic",
+          "metric_value": "1504",
+          "mom": "24.2K votes",
+          "mom_bar_pct": 0,
+          "url": "https://arena.ai/leaderboard/text",
+          "source": "LMSYS Arena"
+        },
+        {
           "rank": 9,
           "name": "Claude Opus 4.6 (High)",
           "description": "Anthropic",
           "metric_value": "1503",
-          "mom": "83.8K votes",
+          "mom": "83.7K votes",
           "mom_bar_pct": 0,
           "url": "https://arena.ai/leaderboard/text",
           "source": "LMSYS Arena"
