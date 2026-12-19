@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T17:41:09.080078+08:00",
-  "date": "2026-12-19",
+  "updated_at": "2026-12-20T03:59:41.860775+08:00",
+  "date": "2026-12-20",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,6 +15,51 @@
   },
   "items": [
     {
+      "id": "97ebb147f2c4",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "summary": "想成为死前发财的游戏界梵高。",
+      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-19T23:59:08+08:00"
+    },
+    {
+      "id": "b02263a62ba6",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "summary": "没拍到的东西，也能被AI猜出来了！",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-19T23:56:44+08:00"
+    },
+    {
+      "id": "bdd126b079ee",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "summary": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-19T15:39:59+08:00"
+    },
+    {
+      "id": "d053a94b63fd",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-19T08:48:24+08:00"
+    },
+    {
+      "id": "6266b9df85f2",
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "summary": "未来数学论文的价值更多体现在叙事上",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "source": "量子位",
+      "category": "学术论文",
+      "published_at": "2026-12-19T08:44:48+08:00"
+    },
+    {
       "id": "2311d667b147",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
@@ -24,24 +69,6 @@
       "published_at": "2026-12-19T00:00:00+08:00"
     },
     {
-      "id": "d9ee6f1891c2",
-      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-      "url": "https://www.qbitai.com/2026/12/517984.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-18T22:40:25+08:00"
-    },
-    {
-      "id": "cb926cb8e6fe",
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "summary": "大Bench理论是对的",
-      "url": "https://www.qbitai.com/2026/12/517972.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-18T21:33:17+08:00"
-    },
-    {
       "id": "7937d54a3be5",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
@@ -49,33 +76,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-18T19:30:00+08:00"
-    },
-    {
-      "id": "db3aa1a0537c",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "url": "https://www.qbitai.com/2026/12/517873.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-18T17:38:37+08:00"
-    },
-    {
-      "id": "568fe487d6c9",
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
-      "summary": "Livo要做仿生大脑。",
-      "url": "https://www.qbitai.com/2026/12/517876.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-18T17:38:27+08:00"
-    },
-    {
-      "id": "4c9bc0c69cfd",
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "summary": "还是算力的问题",
-      "url": "https://www.qbitai.com/2026/12/517864.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-18T17:32:41+08:00"
     },
     {
       "id": "d7e1ba763c15",
@@ -298,12 +298,12 @@
       "window_hours": 720
     },
     {
-      "id": "10f494f37ac0",
-      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-      "summary": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "id": "ab4a661aebfb",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "summary": "2026年度AI十大趋势发布｜量子位智库",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
       "source": "量子位",
-      "category": "学术论文",
+      "category": "新工具上线",
       "published_at": "2026-12-13T00:00:00+08:00",
       "window_hours": 720
     }
@@ -333,16 +333,6 @@
         "window_hours": 720
       },
       {
-        "id": "10f494f37ac0",
-        "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-        "summary": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-        "url": "https://www.qbitai.com/2026/12/516751.html",
-        "source": "量子位",
-        "category": "学术论文",
-        "published_at": "2026-12-13T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "5f77e90727d0",
         "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
         "summary": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
@@ -360,6 +350,16 @@
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-12-17T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "ab4a661aebfb",
+        "title": "2026年度AI十大趋势发布｜量子位智库",
+        "summary": "2026年度AI十大趋势发布｜量子位智库",
+        "url": "https://www.qbitai.com/2026/12/516918.html",
+        "source": "量子位",
+        "category": "新工具上线",
+        "published_at": "2026-12-13T00:00:00+08:00",
         "window_hours": 720
       }
     ]
