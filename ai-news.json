@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:59:41.860775+08:00",
+  "updated_at": "2026-12-20T17:46:42.454440+08:00",
   "date": "2026-12-20",
   "cadence": "daily",
   "window_hours": 168,
@@ -223,6 +223,16 @@
       "window_hours": 720
     },
     {
+      "id": "117e77df9afb",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "summary": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
       "id": "c89a305ded37",
       "title": "Lyria 4: Evolving music generation into co-production",
       "summary": "Lyria 4: Evolving music generation into co-production",
@@ -288,16 +298,6 @@
       "published_at": "2026-12-15T01:00:57+08:00"
     },
     {
-      "id": "0c4ee0a0049a",
-      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-      "summary": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-      "url": "https://www.qbitai.com/2026/12/516739.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-13T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
       "id": "ab4a661aebfb",
       "title": "2026年度AI十大趋势发布｜量子位智库",
       "summary": "2026年度AI十大趋势发布｜量子位智库",
@@ -323,16 +323,6 @@
         "window_hours": 720
       },
       {
-        "id": "0c4ee0a0049a",
-        "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-        "summary": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-        "url": "https://www.qbitai.com/2026/12/516739.html",
-        "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-12-13T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "5f77e90727d0",
         "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
         "summary": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
@@ -349,6 +339,16 @@
         "url": "https://www.qbitai.com/2026/12/517636.html",
         "source": "量子位",
         "category": "中文资讯",
+        "published_at": "2026-12-17T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "117e77df9afb",
+        "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "summary": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "url": "https://www.qbitai.com/2026/12/517829.html",
+        "source": "量子位",
+        "category": "新模型发布",
         "published_at": "2026-12-17T00:00:00+08:00",
         "window_hours": 720
       },
