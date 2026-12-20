@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T17:46:42.454440+08:00",
-  "date": "2026-12-20",
+  "updated_at": "2026-12-21T04:22:19.366609+08:00",
+  "date": "2026-12-21",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -15,49 +15,49 @@
   },
   "items": [
     {
-      "id": "97ebb147f2c4",
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "summary": "想成为死前发财的游戏界梵高。",
-      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "id": "7308d39b6427",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "summary": "模型与硬件的协同边界，正在被重新定义",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-19T23:59:08+08:00"
+      "published_at": "2026-12-20T21:21:15+08:00"
     },
     {
-      "id": "b02263a62ba6",
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "summary": "没拍到的东西，也能被AI猜出来了！",
-      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "id": "47b58e0c3f21",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "summary": "从算得更少转向硬件代价最小",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-20T21:10:09+08:00"
+    },
+    {
+      "id": "4c58e7cfdac9",
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "summary": "俄罗斯方块专治顶级AI",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-19T23:56:44+08:00"
+      "published_at": "2026-12-20T20:53:41+08:00"
     },
     {
-      "id": "bdd126b079ee",
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "summary": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "id": "73c90c7e7fe9",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-19T15:39:59+08:00"
+      "published_at": "2026-12-20T20:47:42+08:00"
     },
     {
-      "id": "d053a94b63fd",
-      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-      "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
-      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "id": "da86a67d4c64",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "summary": "科学大模型正在突破人类感知极限",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
       "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-19T08:48:24+08:00"
-    },
-    {
-      "id": "6266b9df85f2",
-      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-      "summary": "未来数学论文的价值更多体现在叙事上",
-      "url": "https://www.qbitai.com/2026/12/517995.html",
-      "source": "量子位",
-      "category": "学术论文",
-      "published_at": "2026-12-19T08:44:48+08:00"
+      "category": "新模型发布",
+      "published_at": "2026-12-20T17:23:58+08:00"
     },
     {
       "id": "2311d667b147",
@@ -195,22 +195,13 @@
       "published_at": "2026-12-17T08:00:00+08:00"
     },
     {
-      "id": "1b0d3f6ab7d7",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-17T04:03:38+08:00"
-    },
-    {
-      "id": "486cd75f8f63",
+      "id": "49d14c1f92e5",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
       "category": "新模型发布",
-      "published_at": "2026-12-17T00:00:35+08:00"
+      "published_at": "2026-12-17T00:00:00+08:00"
     },
     {
       "id": "a06ed531d36b",
@@ -233,24 +224,6 @@
       "window_hours": 720
     },
     {
-      "id": "c89a305ded37",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-16T02:01:30+08:00"
-    },
-    {
-      "id": "c082269cff0e",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-16T01:53:30+08:00"
-    },
-    {
       "id": "0d594a80eba8",
       "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
       "summary": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
@@ -269,15 +242,6 @@
       "category": "新模型发布",
       "published_at": "2026-12-16T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "ff2380d1c077",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "summary": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-15T17:55:26+08:00"
     },
     {
       "id": "263a017c80a5",
