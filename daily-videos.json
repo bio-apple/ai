@@ -256,9 +256,143 @@
     "youtube:8ccw0DznyRQ",
     "youtube:_9XYq_LOtfM",
     "youtube:7cX9Jqgi7_I",
-    "youtube:QQBEzI00z1U"
+    "youtube:QQBEzI00z1U",
+    "bilibili:BV1ySkfzwEVF"
   ],
   "batches": [
+    {
+      "date": "2026-12-21",
+      "timezone": "Asia/Shanghai",
+      "criteria": {
+        "search_sources": [
+          "youtube",
+          "bilibili"
+        ],
+        "platform_total_cap": 3,
+        "video_categories": {
+          "youtube_recent_30d": {
+            "label": "YouTube：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          },
+          "bilibili_recent_30d": {
+            "label": "B站：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          }
+        }
+      },
+      "categories": {
+        "youtube_recent_30d": {
+          "label": "YouTube：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "youtube:4U6uNznuO98",
+              "platform": "youtube",
+              "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+              "summary": "📧 Join my free AI newsletter - If you tried #GoogleGemini in a chat window and wondered what the hype was about, the app might be…",
+              "url": "https://www.youtube.com/watch?v=4U6uNznuO98",
+              "thumbnail": "https://i.ytimg.com/vi/4U6uNznuO98/maxresdefault.jpg",
+              "channel": "Jeff Su",
+              "subscribers": 0,
+              "views": 945570,
+              "duration": "15:17",
+              "max_height": 1080,
+              "published_at": "2026-12-07T21:00:33+08:00"
+            },
+            {
+              "id": "youtube:8ccw0DznyRQ",
+              "platform": "youtube",
+              "title": "15 Mind Blowing Ways to Use Claude in 2027",
+              "summary": "6 FREE Clay skills to land your first clients: How I built an AI agency from 0 to over $1 million per year: My FREE resources: My…",
+              "url": "https://www.youtube.com/watch?v=8ccw0DznyRQ",
+              "thumbnail": "https://i.ytimg.com/vi/8ccw0DznyRQ/maxresdefault.jpg",
+              "channel": "Nate Herk | AI Automation",
+              "subscribers": 0,
+              "views": 374642,
+              "duration": "14:54",
+              "max_height": 1080,
+              "published_at": "2026-12-13T23:15:57+08:00"
+            },
+            {
+              "id": "youtube:_9XYq_LOtfM",
+              "platform": "youtube",
+              "title": "Gemini for Seniors (Google's AI): Learn the Basics in 15 Minutes",
+              "summary": "【Robert Hayes | AI for Seniors】讲解 AI 工具实战应用，围绕「Gemini for Seniors (Google's AI): Learn the Basi」展示操作步骤与使用技巧。",
+              "url": "https://www.youtube.com/watch?v=_9XYq_LOtfM",
+              "thumbnail": "https://i.ytimg.com/vi/_9XYq_LOtfM/maxresdefault.jpg",
+              "channel": "Robert Hayes | AI for Seniors",
+              "subscribers": 0,
+              "views": 199560,
+              "duration": "16:53",
+              "max_height": 1080,
+              "published_at": "2026-12-07T18:44:17+08:00"
+            }
+          ]
+        },
+        "bilibili_recent_30d": {
+          "label": "B站：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "bilibili:BV1k7yXz2Ehg",
+              "platform": "bilibili",
+              "title": "【AI漫剧教程】赋魂：让图会动，豆包工作让声音落人",
+              "summary": "【涌现纪元观测站】讲解 AI 工具实战应用，围绕「【AI漫剧教程】赋魂：让图会动，豆包工作让声音落人」展示操作步骤与使用技巧。",
+              "url": "https://www.bilibili.com/video/BV1k7yXz2Ehg",
+              "thumbnail": "video-thumbs/bilibili/BV1k7yXz2Ehg.jpg",
+              "channel": "涌现纪元观测站",
+              "subscribers": 0,
+              "views": 2023898,
+              "duration": "5:29",
+              "max_height": 720,
+              "published_at": "2026-11-23T23:36:00+08:00"
+            },
+            {
+              "id": "bilibili:BV12R17ztEQh",
+              "platform": "bilibili",
+              "title": "【豆包工作｜漫剧资产进阶教程】：年代重生一眼假？肤色质感全做旧，每次开工不排查",
+              "summary": "豆包工作漫剧资产进阶教程，搞定年代重生漫剧质感失真问题。很多年代剧人物光影、肤质太现代，一眼出戏，每次出片都要挨个排查修改。这期教你统一肤色、复古质感的资产模板，做好做旧风格基准。提前固化年代质感参数，交给 agent 直接调用，每次开工不用再反复调试画风、…",
+              "url": "https://www.bilibili.com/video/BV12R17ztEQh",
+              "thumbnail": "video-thumbs/bilibili/BV12R17ztEQh.jpg",
+              "channel": "剧作AI漫剧小课堂",
+              "subscribers": 0,
+              "views": 1020600,
+              "duration": "4:30",
+              "max_height": 720,
+              "published_at": "2026-11-26T18:04:55+08:00"
+            },
+            {
+              "id": "bilibili:BV1ySkfzwEVF",
+              "platform": "bilibili",
+              "title": "【2026全新】豆包工作 AI Agent 保姆级教程：AI时代我们用豆包工作，人人“豆”能成为高手！从对话到实战教学，少走 99% 的弯路，存下吧很难找全了！",
+              "summary": "这可能是 B 站全新的豆包工作（AI agent）最实用的教程。咱们把付费课程做成了免费合集，感谢观众大老爷的厚爱，有喜欢的也可以一键三连。评论 &quot;豆包工作&quot; 领取全套资料。 我花了整整一周，把豆包工作agent彻底跑明白，做成这个零基础…",
+              "url": "https://www.bilibili.com/video/BV1ySkfzwEVF",
+              "thumbnail": "video-thumbs/bilibili/BV1ySkfzwEVF.jpg",
+              "channel": "豆包工作AI小课堂",
+              "subscribers": 0,
+              "views": 926786,
+              "duration": "4:58",
+              "max_height": 720,
+              "published_at": "2026-12-08T12:26:43+08:00"
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-20",
       "timezone": "Asia/Shanghai",
@@ -7578,140 +7712,7 @@
           ]
         }
       }
-    },
-    {
-      "date": "2026-10-21",
-      "timezone": "Asia/Shanghai",
-      "criteria": {
-        "search_sources": [
-          "youtube",
-          "bilibili"
-        ],
-        "platform_total_cap": 3,
-        "video_categories": {
-          "youtube_recent_30d": {
-            "label": "YouTube：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          },
-          "bilibili_recent_30d": {
-            "label": "B站：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          }
-        }
-      },
-      "categories": {
-        "youtube_recent_30d": {
-          "label": "YouTube：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "youtube:YJ_e-dsMruc",
-              "platform": "youtube",
-              "title": "Gemini Has A New AI Super App | Here’s How To Master It",
-              "summary": "Download the Gemini desktop app: Learn how to use the new Gemini desktop app, from Tasks and local files to connectors, skills, a…",
-              "url": "https://www.youtube.com/watch?v=YJ_e-dsMruc",
-              "thumbnail": "https://i.ytimg.com/vi/YJ_e-dsMruc/maxresdefault.jpg",
-              "channel": "Paul J Lipsky",
-              "subscribers": 0,
-              "views": 296410,
-              "duration": "14:44",
-              "max_height": 1080,
-              "published_at": "2026-10-18T21:00:20+08:00"
-            },
-            {
-              "id": "youtube:Ge1B-Ok1Pfk",
-              "platform": "youtube",
-              "title": "Claude Makes a New Kind of Video - Full Tutorial",
-              "summary": "*Free: 86 prompts to build Animated Explainer Videos with Claude* More from Futurepedia: 👉 Get your free AI plan on Futurepedia 2",
-              "url": "https://www.youtube.com/watch?v=Ge1B-Ok1Pfk",
-              "thumbnail": "https://i.ytimg.com/vi/Ge1B-Ok1Pfk/maxresdefault.jpg",
-              "channel": "Futurepedia",
-              "subscribers": 0,
-              "views": 126645,
-              "duration": "11:19",
-              "max_height": 1080,
-              "published_at": "2026-10-19T23:24:55+08:00"
-            },
-            {
-              "id": "youtube:7XzjQa8z0uc",
-              "platform": "youtube",
-              "title": "How to Use OpenAI Codex (Step-by-Step Tutorial)",
-              "summary": "Learn how to use OpenAI Codex step by step",
-              "url": "https://www.youtube.com/watch?v=7XzjQa8z0uc",
-              "thumbnail": "https://i.ytimg.com/vi/7XzjQa8z0uc/maxresdefault.jpg",
-              "channel": "Kevin Stratvert",
-              "subscribers": 0,
-              "views": 116322,
-              "duration": "17:11",
-              "max_height": 1080,
-              "published_at": "2026-10-08T15:00:27+08:00"
-            }
-          ]
-        },
-        "bilibili_recent_30d": {
-          "label": "B站：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "bilibili:BV1goem6uEMq",
-              "platform": "bilibili",
-              "title": "什么叫豆包工作把我的活全干了？我只管爽玩！",
-              "summary": "【大狸子切切里】讲解 AI 工具实战应用，围绕「什么叫豆包工作把我的活全干了？我只管爽玩！」展示操作步骤与使用技巧。",
-              "url": "https://www.bilibili.com/video/BV1goem6uEMq",
-              "thumbnail": "video-thumbs/bilibili/BV1goem6uEMq.jpg",
-              "channel": "大狸子切切里",
-              "subscribers": 0,
-              "views": 499092,
-              "duration": "",
-              "max_height": 720,
-              "published_at": "2026-10-09T19:00:00+08:00"
-            },
-            {
-              "id": "bilibili:BV1NXH661EpG",
-              "platform": "bilibili",
-              "title": "deepseek harness的安装和实战教程",
-              "summary": "本期视频介绍了deepseek harness官方桌面端的安装及简单的实战教程。包含了deepseek harness官方桌面端的下载安装教程，插件推荐与安装示例，skill的安装示例及简单的实战教程。",
-              "url": "https://www.bilibili.com/video/BV1NXH661EpG",
-              "thumbnail": "video-thumbs/bilibili/BV1NXH661EpG.jpg",
-              "channel": "清清小风风",
-              "subscribers": 0,
-              "views": 330096,
-              "duration": "8:59",
-              "max_height": 720,
-              "published_at": "2026-10-04T14:49:03+08:00"
-            },
-            {
-              "id": "bilibili:BV1XAa96QE4F",
-              "platform": "bilibili",
-              "title": "我被AI史诗级加强！",
-              "summary": "视觉创意千万条，和豆包工作聊一聊！这是一期关于用人工智能制作视觉艺术的入门AI教程~",
-              "url": "https://www.bilibili.com/video/BV1XAa96QE4F",
-              "thumbnail": "video-thumbs/bilibili/BV1XAa96QE4F.jpg",
-              "channel": "设计师深海",
-              "subscribers": 0,
-              "views": 241013,
-              "duration": "3:33",
-              "max_height": 720,
-              "published_at": "2026-10-12T17:30:00+08:00"
-            }
-          ]
-        }
-      }
     }
   ],
-  "updated_at": "2026-12-20T06:54:44.807560+08:00"
+  "updated_at": "2026-12-21T07:17:27.640835+08:00"
 }
