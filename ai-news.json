@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T19:16:22.137082+08:00",
-  "date": "2026-12-21",
+  "updated_at": "2026-12-22T07:22:04.398279+08:00",
+  "date": "2026-12-22",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,105 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "fe64f4ab6a82",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "summary": "“把AI当外挂换不来生产力”",
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-22T02:42:33+08:00"
+    },
+    {
+      "id": "b6808cbbb626",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "summary": "聚焦物理世界感知和本体控制",
+      "url": "https://www.qbitai.com/2026/12/518393.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-22T02:26:18+08:00"
+    },
+    {
+      "id": "a1a890e0b687",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-22T02:12:39+08:00"
+    },
+    {
+      "id": "d7185ea5b9e1",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-22T01:08:49+08:00"
+    },
+    {
+      "id": "7bf8937b38a7",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "category": "新模型发布",
+      "published_at": "2026-12-22T00:00:00+08:00"
+    },
+    {
+      "id": "6c6bf9729b70",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve p…",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "category": "新工具上线",
+      "published_at": "2026-12-21T22:00:00+08:00"
+    },
+    {
+      "id": "6d2fc551ca5e",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+      "url": "https://www.qbitai.com/2026/12/518369.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-21T18:55:33+08:00"
+    },
+    {
+      "id": "873bc648b0ec",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "summary": "一场实操、六场分享，全景透视大模型高性能推理",
+      "url": "https://www.qbitai.com/2026/12/518337.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-21T18:35:36+08:00"
+    },
+    {
+      "id": "56789aa35770",
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "summary": "行业首个RUA实时动态操作评测基准",
+      "url": "https://www.qbitai.com/2026/12/518311.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-21T16:34:59+08:00"
+    },
+    {
+      "id": "161319e6b534",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-21T14:00:00+08:00"
+    },
+    {
+      "id": "f63c4d8b71c5",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-21T13:44:00+08:00"
+    },
     {
       "id": "893eb9a437b3",
       "title": "Consilient persona induction from observed behaviour for user simulation by language models",
@@ -60,49 +159,13 @@
       "published_at": "2026-12-21T13:00:00+08:00"
     },
     {
-      "id": "7308d39b6427",
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "summary": "模型与硬件的协同边界，正在被重新定义",
-      "url": "https://www.qbitai.com/2026/12/518200.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-20T21:21:15+08:00"
-    },
-    {
-      "id": "47b58e0c3f21",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "summary": "从算得更少转向硬件代价最小",
-      "url": "https://www.qbitai.com/2026/12/518186.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-20T21:10:09+08:00"
-    },
-    {
-      "id": "4c58e7cfdac9",
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-      "summary": "俄罗斯方块专治顶级AI",
-      "url": "https://www.qbitai.com/2026/12/518072.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-20T20:53:41+08:00"
-    },
-    {
-      "id": "73c90c7e7fe9",
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-      "url": "https://www.qbitai.com/2026/12/518024.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-20T20:47:42+08:00"
-    },
-    {
-      "id": "da86a67d4c64",
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "summary": "科学大模型正在突破人类感知极限",
-      "url": "https://www.qbitai.com/2026/12/518027.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-20T17:23:58+08:00"
+      "id": "996a2b0ffaad",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "category": "新工具上线",
+      "published_at": "2026-12-21T08:00:00+08:00"
     },
     {
       "id": "2311d667b147",
@@ -131,51 +194,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-18T19:30:00+08:00"
-    },
-    {
-      "id": "d7e1ba763c15",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-18T16:00:00+08:00"
-    },
-    {
-      "id": "3aeade938fba",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "category": "新工具上线",
-      "published_at": "2026-12-18T16:00:00+08:00"
-    },
-    {
-      "id": "e86c773126ef",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-18T13:00:13+08:00"
-    },
-    {
-      "id": "82e2ef08ecd1",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-18T08:00:00+08:00"
-    },
-    {
-      "id": "d0c14dbf5a76",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-18T08:00:00+08:00"
     },
     {
       "id": "2bce7c1a0227",
@@ -241,22 +259,22 @@
       "published_at": "2026-12-17T22:00:00+08:00"
     },
     {
-      "id": "2521eacaea28",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-17T08:00:00+08:00"
+      "id": "1b0d3f6ab7d7",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-17T04:03:38+08:00"
     },
     {
-      "id": "49d14c1f92e5",
+      "id": "486cd75f8f63",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
       "category": "新模型发布",
-      "published_at": "2026-12-17T00:00:00+08:00"
+      "published_at": "2026-12-17T00:00:35+08:00"
     },
     {
       "id": "a06ed531d36b",
@@ -279,6 +297,24 @@
       "window_hours": 720
     },
     {
+      "id": "c89a305ded37",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-16T02:01:30+08:00"
+    },
+    {
+      "id": "c082269cff0e",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-16T01:53:30+08:00"
+    },
+    {
       "id": "0d594a80eba8",
       "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
       "summary": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
@@ -299,22 +335,13 @@
       "window_hours": 720
     },
     {
-      "id": "263a017c80a5",
-      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
-      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that mak…",
-      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
-      "source": "Microsoft AI",
+      "id": "ff2380d1c077",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
       "category": "新模型发布",
-      "published_at": "2026-12-15T01:01:03+08:00"
-    },
-    {
-      "id": "ef287b396fa4",
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses …",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "source": "NVIDIA AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-15T01:00:57+08:00"
+      "published_at": "2026-12-15T17:55:26+08:00"
     }
   ],
   "qbitai_hot": {
