@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:22:19.366609+08:00",
+  "updated_at": "2026-12-21T19:16:22.137082+08:00",
   "date": "2026-12-21",
   "cadence": "daily",
   "window_hours": 168,
@@ -14,6 +14,51 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "893eb9a437b3",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which…",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-21T13:00:00+08:00"
+    },
+    {
+      "id": "b8cbc89d036b",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them comp…",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-21T13:00:00+08:00"
+    },
+    {
+      "id": "91b99727ebc4",
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zer…",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-21T13:00:00+08:00"
+    },
+    {
+      "id": "a9469c245d76",
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A va…",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-21T13:00:00+08:00"
+    },
+    {
+      "id": "f789244ec6b3",
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes target…",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-21T13:00:00+08:00"
+    },
     {
       "id": "7308d39b6427",
       "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
@@ -67,6 +112,16 @@
       "source": "Google AI",
       "category": "行业新闻",
       "published_at": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "1759a95e5e6b",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "summary": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "7937d54a3be5",
@@ -260,16 +315,6 @@
       "source": "NVIDIA AI",
       "category": "新模型发布",
       "published_at": "2026-12-15T01:00:57+08:00"
-    },
-    {
-      "id": "ab4a661aebfb",
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "summary": "2026年度AI十大趋势发布｜量子位智库",
-      "url": "https://www.qbitai.com/2026/12/516918.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-13T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -317,13 +362,13 @@
         "window_hours": 720
       },
       {
-        "id": "ab4a661aebfb",
-        "title": "2026年度AI十大趋势发布｜量子位智库",
-        "summary": "2026年度AI十大趋势发布｜量子位智库",
-        "url": "https://www.qbitai.com/2026/12/516918.html",
+        "id": "1759a95e5e6b",
+        "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+        "summary": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+        "url": "https://www.qbitai.com/2026/12/517989.html",
         "source": "量子位",
         "category": "新工具上线",
-        "published_at": "2026-12-13T00:00:00+08:00",
+        "published_at": "2026-12-19T00:00:00+08:00",
         "window_hours": 720
       }
     ]
