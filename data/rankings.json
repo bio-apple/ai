@@ -1,7 +1,7 @@
 {
   "month": "2026-06",
   "month_label": "Jun 2026",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "cadence": "daily",
   "title": "2026 AI 工具排行榜",
   "lead": "同步 AICPB、LMSYS Chatbot Arena Elo，以及 Artificial Analysis Intelligence Index；各榜展示 Top 10。",
@@ -277,6 +277,26 @@
       "items": [
         {
           "rank": 1,
+          "name": "Claude Opus 5.6 (max)",
+          "description": "Anthropic",
+          "metric_value": "64.8",
+          "mom": "Anthropic",
+          "mom_bar_pct": 0,
+          "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+          "source": "Artificial Analysis"
+        },
+        {
+          "rank": 2,
+          "name": "Claude Opus 5.6 (xhigh)",
+          "description": "Anthropic",
+          "metric_value": "62.0",
+          "mom": "Anthropic",
+          "mom_bar_pct": 0,
+          "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+          "source": "Artificial Analysis"
+        },
+        {
+          "rank": 3,
           "name": "Claude Fable 5.2 (max)",
           "description": "Anthropic",
           "metric_value": "61.6",
@@ -286,7 +306,7 @@
           "source": "Artificial Analysis"
         },
         {
-          "rank": 2,
+          "rank": 4,
           "name": "GPT-6.3 Astra (max)",
           "description": "OpenAI",
           "metric_value": "61.5",
@@ -296,7 +316,27 @@
           "source": "Artificial Analysis"
         },
         {
-          "rank": 3,
+          "rank": 5,
+          "name": "Claude Opus 5.6 (high)",
+          "description": "Anthropic",
+          "metric_value": "61.2",
+          "mom": "Anthropic",
+          "mom_bar_pct": 0,
+          "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+          "source": "Artificial Analysis"
+        },
+        {
+          "rank": 6,
+          "name": "Claude Sonnet 5.6 (max)",
+          "description": "Anthropic",
+          "metric_value": "59.1",
+          "mom": "Anthropic",
+          "mom_bar_pct": 0,
+          "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6",
+          "source": "Artificial Analysis"
+        },
+        {
+          "rank": 7,
           "name": "Gemini 4 Neon (xhigh)",
           "description": "Google",
           "metric_value": "59.1",
@@ -306,7 +346,7 @@
           "source": "Artificial Analysis"
         },
         {
-          "rank": 4,
+          "rank": 8,
           "name": "Claude Fable 5.2 (xhigh)",
           "description": "Anthropic",
           "metric_value": "59.0",
@@ -316,7 +356,7 @@
           "source": "Artificial Analysis"
         },
         {
-          "rank": 5,
+          "rank": 9,
           "name": "GPT-6.3 Astra (xhigh)",
           "description": "OpenAI",
           "metric_value": "58.9",
@@ -326,53 +366,13 @@
           "source": "Artificial Analysis"
         },
         {
-          "rank": 6,
-          "name": "Claude Fable 5.2 (high)",
-          "description": "Anthropic",
-          "metric_value": "58.1",
-          "mom": "Anthropic",
-          "mom_bar_pct": 0,
-          "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
-          "source": "Artificial Analysis"
-        },
-        {
-          "rank": 7,
-          "name": "GPT-6.3 Astra (high)",
-          "description": "OpenAI",
-          "metric_value": "57.6",
-          "mom": "OpenAI",
-          "mom_bar_pct": 0,
-          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
-          "source": "Artificial Analysis"
-        },
-        {
-          "rank": 8,
-          "name": "Gemini 4 Neon (high)",
-          "description": "Google",
-          "metric_value": "56.8",
-          "mom": "Google",
-          "mom_bar_pct": 0,
-          "url": "https://artificialanalysis.ai/models/gemini-4-neon",
-          "source": "Artificial Analysis"
-        },
-        {
-          "rank": 9,
-          "name": "Claude Opus 5.5 (max)",
-          "description": "Anthropic",
-          "metric_value": "55.1",
-          "mom": "Anthropic",
-          "mom_bar_pct": 0,
-          "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
-          "source": "Artificial Analysis"
-        },
-        {
           "rank": 10,
-          "name": "Gemini 4 Carbon (high)",
-          "description": "Google",
-          "metric_value": "55.1",
-          "mom": "Google",
+          "name": "Claude Opus 5.6 (medium)",
+          "description": "Anthropic",
+          "metric_value": "58.9",
+          "mom": "Anthropic",
           "mom_bar_pct": 0,
-          "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
+          "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
           "source": "Artificial Analysis"
         }
       ]
@@ -393,9 +393,9 @@
     },
     {
       "medal": "📈",
-      "name": "Claude Fable 5.2 (max)",
+      "name": "Claude Opus 5.6 (max)",
       "dimension": "Artificial Analysis Intelligence Index Top 1",
-      "url": "https://artificialanalysis.ai/models/claude-fable-5-2"
+      "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
     }
   ],
   "fetch_status": {
