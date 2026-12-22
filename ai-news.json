@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T18:52:35.450562+08:00",
-  "date": "2026-12-22",
+  "updated_at": "2026-12-23T05:44:27.460811+08:00",
+  "date": "2026-12-23",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,51 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "aeb6ccc70b9b",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expand…",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-23T03:00:00+08:00"
+    },
+    {
+      "id": "32f097ffb203",
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "summary": "允悲！",
+      "url": "https://www.qbitai.com/2026/12/518871.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-22T22:06:26+08:00"
+    },
+    {
+      "id": "85451de35d0b",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "summary": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-22T20:54:47+08:00"
+    },
+    {
+      "id": "c0efd3bb69fc",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-22T20:00:00+08:00"
+    },
+    {
+      "id": "7f4587aef4ed",
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "summary": "WALL-B具身通用模型撑起复杂任务",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-22T19:40:54+08:00"
+    },
     {
       "id": "73f982d56e57",
       "title": "腾势Z9S预售，迪迪虾也要上车了",
@@ -33,31 +78,58 @@
       "published_at": "2026-12-22T14:31:15+08:00"
     },
     {
-      "id": "74df241bfec1",
-      "title": "5系报价跌破23万？！宝马降价降出热搜了",
-      "summary": "宝马紧急回应",
-      "url": "https://www.qbitai.com/2026/12/518770.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-22T14:18:37+08:00"
+      "id": "ab94c1a216f0",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in m…",
+      "url": "https://arxiv.org/abs/2612.31364",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-22T13:00:00+08:00"
     },
     {
-      "id": "91dad0b463e1",
-      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
-      "summary": "Token 用得起，也用得放心",
-      "url": "https://www.qbitai.com/2026/12/518764.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-22T13:49:31+08:00"
+      "id": "42c4d6c67bb7",
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the…",
+      "url": "https://arxiv.org/abs/2612.31382",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-22T13:00:00+08:00"
     },
     {
-      "id": "eaefc8db30cc",
-      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "summary": "本来只是查个小漏洞，结果一路追到了1996年",
-      "url": "https://www.qbitai.com/2026/12/518752.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-22T13:18:11+08:00"
+      "id": "93c4d2c5cd69",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usab…",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-22T13:00:00+08:00"
+    },
+    {
+      "id": "37fd21d374dd",
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across n…",
+      "url": "https://arxiv.org/abs/2612.31466",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-22T13:00:00+08:00"
+    },
+    {
+      "id": "14324a0fa93c",
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every e…",
+      "url": "https://arxiv.org/abs/2612.31511",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-22T13:00:00+08:00"
+    },
+    {
+      "id": "28d968d7b7b0",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-22T08:00:00+08:00"
     },
     {
       "id": "a1a890e0b687",
@@ -103,33 +175,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-21T14:00:00+08:00"
-    },
-    {
-      "id": "f63c4d8b71c5",
-      "title": "The next generation of game development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-21T13:44:00+08:00"
-    },
-    {
-      "id": "1c9692f31592",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-21T08:00:00+08:00"
-    },
-    {
-      "id": "996a2b0ffaad",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "category": "新工具上线",
-      "published_at": "2026-12-21T08:00:00+08:00"
     },
     {
       "id": "2311d667b147",
@@ -214,24 +259,6 @@
       "published_at": "2026-12-17T22:00:00+08:00"
     },
     {
-      "id": "1b0d3f6ab7d7",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-17T04:03:38+08:00"
-    },
-    {
-      "id": "486cd75f8f63",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-17T00:00:35+08:00"
-    },
-    {
       "id": "a06ed531d36b",
       "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
       "summary": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
@@ -250,24 +277,6 @@
       "category": "新模型发布",
       "published_at": "2026-12-17T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "c89a305ded37",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-16T02:01:30+08:00"
-    },
-    {
-      "id": "c082269cff0e",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-16T01:53:30+08:00"
     },
     {
       "id": "0d594a80eba8",
