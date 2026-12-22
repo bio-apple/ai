@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:22:04.398279+08:00",
+  "updated_at": "2026-12-22T18:52:35.450562+08:00",
   "date": "2026-12-22",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,22 +15,49 @@
   },
   "items": [
     {
-      "id": "fe64f4ab6a82",
-      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
-      "summary": "“把AI当外挂换不来生产力”",
-      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "id": "73f982d56e57",
+      "title": "腾势Z9S预售，迪迪虾也要上车了",
+      "summary": "纯电续航1100km",
+      "url": "https://www.qbitai.com/2026/12/518830.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-22T02:42:33+08:00"
+      "published_at": "2026-12-22T17:50:34+08:00"
     },
     {
-      "id": "b6808cbbb626",
-      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-      "summary": "聚焦物理世界感知和本体控制",
-      "url": "https://www.qbitai.com/2026/12/518393.html",
+      "id": "d79d153617dc",
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+      "url": "https://www.qbitai.com/2026/12/518786.html",
       "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-22T02:26:18+08:00"
+      "category": "新模型发布",
+      "published_at": "2026-12-22T14:31:15+08:00"
+    },
+    {
+      "id": "74df241bfec1",
+      "title": "5系报价跌破23万？！宝马降价降出热搜了",
+      "summary": "宝马紧急回应",
+      "url": "https://www.qbitai.com/2026/12/518770.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-22T14:18:37+08:00"
+    },
+    {
+      "id": "91dad0b463e1",
+      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+      "summary": "Token 用得起，也用得放心",
+      "url": "https://www.qbitai.com/2026/12/518764.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-22T13:49:31+08:00"
+    },
+    {
+      "id": "eaefc8db30cc",
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "summary": "本来只是查个小漏洞，结果一路追到了1996年",
+      "url": "https://www.qbitai.com/2026/12/518752.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-22T13:18:11+08:00"
     },
     {
       "id": "a1a890e0b687",
@@ -69,33 +96,6 @@
       "published_at": "2026-12-21T22:00:00+08:00"
     },
     {
-      "id": "6d2fc551ca5e",
-      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
-      "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
-      "url": "https://www.qbitai.com/2026/12/518369.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-21T18:55:33+08:00"
-    },
-    {
-      "id": "873bc648b0ec",
-      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-      "summary": "一场实操、六场分享，全景透视大模型高性能推理",
-      "url": "https://www.qbitai.com/2026/12/518337.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-21T18:35:36+08:00"
-    },
-    {
-      "id": "56789aa35770",
-      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
-      "summary": "行业首个RUA实时动态操作评测基准",
-      "url": "https://www.qbitai.com/2026/12/518311.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-21T16:34:59+08:00"
-    },
-    {
       "id": "161319e6b534",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
@@ -114,49 +114,13 @@
       "published_at": "2026-12-21T13:44:00+08:00"
     },
     {
-      "id": "893eb9a437b3",
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which…",
-      "url": "https://arxiv.org/abs/2612.29581",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-21T13:00:00+08:00"
-    },
-    {
-      "id": "b8cbc89d036b",
-      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them comp…",
-      "url": "https://arxiv.org/abs/2612.29645",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-21T13:00:00+08:00"
-    },
-    {
-      "id": "91b99727ebc4",
-      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-      "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zer…",
-      "url": "https://arxiv.org/abs/2612.29654",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-21T13:00:00+08:00"
-    },
-    {
-      "id": "a9469c245d76",
-      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A va…",
-      "url": "https://arxiv.org/abs/2612.29685",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-21T13:00:00+08:00"
-    },
-    {
-      "id": "f789244ec6b3",
-      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-      "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes target…",
-      "url": "https://arxiv.org/abs/2612.29693",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-21T13:00:00+08:00"
+      "id": "1c9692f31592",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-21T08:00:00+08:00"
     },
     {
       "id": "996a2b0ffaad",
@@ -185,15 +149,6 @@
       "category": "新工具上线",
       "published_at": "2026-12-19T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "7937d54a3be5",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-18T19:30:00+08:00"
     },
     {
       "id": "2bce7c1a0227",
@@ -333,15 +288,6 @@
       "category": "新模型发布",
       "published_at": "2026-12-16T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "ff2380d1c077",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "summary": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-15T17:55:26+08:00"
     }
   ],
   "qbitai_hot": {
