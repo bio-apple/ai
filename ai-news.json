@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T18:59:47.208342+08:00",
-  "date": "2026-12-23",
+  "updated_at": "2026-12-24T05:42:51.132775+08:00",
+  "date": "2026-12-24",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,24 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "4f3d1b468500",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+      "url": "https://www.qbitai.com/2026/12/519073.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-23T22:10:35+08:00"
+    },
+    {
+      "id": "a38e07524000",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-23T18:32:35+08:00"
+    },
     {
       "id": "066837503157",
       "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -42,22 +60,13 @@
       "published_at": "2026-12-23T13:39:19+08:00"
     },
     {
-      "id": "cab61e0c8621",
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "url": "https://www.qbitai.com/2026/12/518952.html",
-      "source": "量子位",
+      "id": "47c8b3394061",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
       "category": "新模型发布",
-      "published_at": "2026-12-23T13:21:23+08:00"
-    },
-    {
-      "id": "09ade1ab9e38",
-      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
-      "url": "https://www.qbitai.com/2026/12/518946.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-23T12:53:46+08:00"
+      "published_at": "2026-12-23T08:00:00+08:00"
     },
     {
       "id": "aeb6ccc70b9b",
@@ -67,6 +76,15 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-23T03:00:00+08:00"
+    },
+    {
+      "id": "f3e7113f70ed",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-22T22:02:46+08:00"
     },
     {
       "id": "c0efd3bb69fc",
@@ -121,15 +139,6 @@
       "source": "OpenAI",
       "category": "新工具上线",
       "published_at": "2026-12-21T22:00:00+08:00"
-    },
-    {
-      "id": "161319e6b534",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-21T14:00:00+08:00"
     },
     {
       "id": "2311d667b147",
@@ -205,6 +214,16 @@
       "published_at": "2026-12-18T01:00:00+08:00"
     },
     {
+      "id": "db3aa1a0537c",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
       "id": "9536f9f14d79",
       "title": "What artists taught us about creative tools in 2026",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
@@ -241,16 +260,6 @@
       "source": "量子位",
       "category": "开源项目",
       "published_at": "2026-12-17T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "5a63369f1e55",
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "summary": "李连杰，已经在用Seedance 2.6了！",
-      "url": "https://www.qbitai.com/2026/12/517567.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-16T00:00:00+08:00",
       "window_hours": 720
     }
   ],
@@ -289,16 +298,6 @@
         "window_hours": 720
       },
       {
-        "id": "5a63369f1e55",
-        "title": "李连杰，已经在用Seedance 2.6了！",
-        "summary": "李连杰，已经在用Seedance 2.6了！",
-        "url": "https://www.qbitai.com/2026/12/517567.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-16T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "3d57441a6211",
         "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
         "summary": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
@@ -306,6 +305,16 @@
         "source": "量子位",
         "category": "开源项目",
         "published_at": "2026-12-17T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "db3aa1a0537c",
+        "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+        "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+        "url": "https://www.qbitai.com/2026/12/517873.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-18T00:00:00+08:00",
         "window_hours": 720
       }
     ]
