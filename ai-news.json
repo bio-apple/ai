@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:44:27.460811+08:00",
+  "updated_at": "2026-12-23T18:59:47.208342+08:00",
   "date": "2026-12-23",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,6 +15,51 @@
   },
   "items": [
     {
+      "id": "066837503157",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-23T14:35:16+08:00"
+    },
+    {
+      "id": "c6319e64009b",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "summary": "李开复2027最新AI认知分享。",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-23T13:52:33+08:00"
+    },
+    {
+      "id": "3b3874280bb8",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "summary": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-23T13:39:19+08:00"
+    },
+    {
+      "id": "cab61e0c8621",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-23T13:21:23+08:00"
+    },
+    {
+      "id": "09ade1ab9e38",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-23T12:53:46+08:00"
+    },
+    {
       "id": "aeb6ccc70b9b",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expand…",
@@ -24,24 +69,6 @@
       "published_at": "2026-12-23T03:00:00+08:00"
     },
     {
-      "id": "32f097ffb203",
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "summary": "允悲！",
-      "url": "https://www.qbitai.com/2026/12/518871.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-22T22:06:26+08:00"
-    },
-    {
-      "id": "85451de35d0b",
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-      "summary": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-      "url": "https://www.qbitai.com/2026/12/518852.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-22T20:54:47+08:00"
-    },
-    {
       "id": "c0efd3bb69fc",
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -49,78 +76,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-22T20:00:00+08:00"
-    },
-    {
-      "id": "7f4587aef4ed",
-      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-      "summary": "WALL-B具身通用模型撑起复杂任务",
-      "url": "https://www.qbitai.com/2026/12/518834.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-22T19:40:54+08:00"
-    },
-    {
-      "id": "73f982d56e57",
-      "title": "腾势Z9S预售，迪迪虾也要上车了",
-      "summary": "纯电续航1100km",
-      "url": "https://www.qbitai.com/2026/12/518830.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-22T17:50:34+08:00"
-    },
-    {
-      "id": "d79d153617dc",
-      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-      "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-      "url": "https://www.qbitai.com/2026/12/518786.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-22T14:31:15+08:00"
-    },
-    {
-      "id": "ab94c1a216f0",
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in m…",
-      "url": "https://arxiv.org/abs/2612.31364",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-22T13:00:00+08:00"
-    },
-    {
-      "id": "42c4d6c67bb7",
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the…",
-      "url": "https://arxiv.org/abs/2612.31382",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-22T13:00:00+08:00"
-    },
-    {
-      "id": "93c4d2c5cd69",
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usab…",
-      "url": "https://arxiv.org/abs/2612.31455",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-22T13:00:00+08:00"
-    },
-    {
-      "id": "37fd21d374dd",
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across n…",
-      "url": "https://arxiv.org/abs/2612.31466",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-22T13:00:00+08:00"
-    },
-    {
-      "id": "14324a0fa93c",
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every e…",
-      "url": "https://arxiv.org/abs/2612.31511",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-22T13:00:00+08:00"
     },
     {
       "id": "28d968d7b7b0",
@@ -279,22 +234,22 @@
       "window_hours": 720
     },
     {
-      "id": "0d594a80eba8",
-      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-      "summary": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "id": "3d57441a6211",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "summary": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
       "source": "量子位",
       "category": "开源项目",
-      "published_at": "2026-12-16T00:00:00+08:00",
+      "published_at": "2026-12-17T00:00:00+08:00",
       "window_hours": 720
     },
     {
-      "id": "5f77e90727d0",
-      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-      "summary": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "id": "5a63369f1e55",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "summary": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
       "source": "量子位",
-      "category": "新模型发布",
+      "category": "中文资讯",
       "published_at": "2026-12-16T00:00:00+08:00",
       "window_hours": 720
     }
@@ -303,26 +258,6 @@
     "url": "https://www.qbitai.com/",
     "window_days": 30,
     "items": [
-      {
-        "id": "0d594a80eba8",
-        "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-        "summary": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-        "url": "https://www.qbitai.com/2026/12/517519.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-12-16T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "5f77e90727d0",
-        "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-        "summary": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-        "url": "https://www.qbitai.com/2026/12/517511.html",
-        "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-12-16T00:00:00+08:00",
-        "window_hours": 720
-      },
       {
         "id": "a06ed531d36b",
         "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
@@ -351,6 +286,26 @@
         "source": "量子位",
         "category": "新工具上线",
         "published_at": "2026-12-19T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "5a63369f1e55",
+        "title": "李连杰，已经在用Seedance 2.6了！",
+        "summary": "李连杰，已经在用Seedance 2.6了！",
+        "url": "https://www.qbitai.com/2026/12/517567.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-16T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "3d57441a6211",
+        "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "summary": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "url": "https://www.qbitai.com/2026/12/517805.html",
+        "source": "量子位",
+        "category": "开源项目",
+        "published_at": "2026-12-17T00:00:00+08:00",
         "window_hours": 720
       }
     ]
