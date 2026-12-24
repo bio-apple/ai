@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:42:51.132775+08:00",
+  "updated_at": "2026-12-24T18:59:18.589404+08:00",
   "date": "2026-12-24",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,55 +15,64 @@
   },
   "items": [
     {
-      "id": "4f3d1b468500",
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
-      "url": "https://www.qbitai.com/2026/12/519073.html",
+      "id": "7250fe0ac9e4",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "summary": "亮出中国版“AI联合科学家”",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-23T22:10:35+08:00"
+      "published_at": "2026-12-24T17:46:28+08:00"
     },
     {
-      "id": "a38e07524000",
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "id": "d23df77e63c0",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
       "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-23T18:32:35+08:00"
+      "category": "开源项目",
+      "published_at": "2026-12-24T17:07:01+08:00"
     },
     {
-      "id": "066837503157",
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "url": "https://www.qbitai.com/2026/12/519046.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-23T14:35:16+08:00"
-    },
-    {
-      "id": "c6319e64009b",
-      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
-      "summary": "李开复2027最新AI认知分享。",
-      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "id": "dfdc7d5d549d",
+      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "summary": "售价20万元一台",
+      "url": "https://www.qbitai.com/2026/12/519293.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-23T13:52:33+08:00"
+      "published_at": "2026-12-24T16:09:12+08:00"
     },
     {
-      "id": "3b3874280bb8",
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "summary": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "id": "e287f8f9762f",
+      "title": "Claude Code之父自曝已告别命令行",
+      "summary": "95%任务在云端运行",
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-24T15:39:15+08:00"
+    },
+    {
+      "id": "91e03c4b1a47",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-23T13:39:19+08:00"
+      "published_at": "2026-12-24T14:59:29+08:00"
     },
     {
       "id": "47c8b3394061",
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "category": "新模型发布",
+      "published_at": "2026-12-23T08:00:00+08:00"
+    },
+    {
+      "id": "11af01232ac1",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-23T08:00:00+08:00"
@@ -76,6 +85,16 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-23T03:00:00+08:00"
+    },
+    {
+      "id": "e161351a57f5",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "summary": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "f3e7113f70ed",
@@ -132,13 +151,14 @@
       "published_at": "2026-12-22T00:00:00+08:00"
     },
     {
-      "id": "6c6bf9729b70",
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve p…",
-      "url": "https://openai.com/index/voyager",
-      "source": "OpenAI",
-      "category": "新工具上线",
-      "published_at": "2026-12-21T22:00:00+08:00"
+      "id": "a6c91eb2d7e1",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "summary": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "2311d667b147",
@@ -214,16 +234,6 @@
       "published_at": "2026-12-18T01:00:00+08:00"
     },
     {
-      "id": "db3aa1a0537c",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "url": "https://www.qbitai.com/2026/12/517873.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-18T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
       "id": "9536f9f14d79",
       "title": "What artists taught us about creative tools in 2026",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
@@ -231,16 +241,6 @@
       "source": "Google AI",
       "category": "行业新闻",
       "published_at": "2026-12-17T22:00:00+08:00"
-    },
-    {
-      "id": "a06ed531d36b",
-      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
-      "summary": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
-      "url": "https://www.qbitai.com/2026/12/517636.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-17T00:00:00+08:00",
-      "window_hours": 720
     },
     {
       "id": "117e77df9afb",
@@ -268,16 +268,6 @@
     "window_days": 30,
     "items": [
       {
-        "id": "a06ed531d36b",
-        "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
-        "summary": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
-        "url": "https://www.qbitai.com/2026/12/517636.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-17T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "117e77df9afb",
         "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
         "summary": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
@@ -298,6 +288,16 @@
         "window_hours": 720
       },
       {
+        "id": "e161351a57f5",
+        "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+        "summary": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+        "url": "https://www.qbitai.com/2026/12/518900.html",
+        "source": "量子位",
+        "category": "新模型发布",
+        "published_at": "2026-12-23T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
         "id": "3d57441a6211",
         "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
         "summary": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
@@ -308,13 +308,13 @@
         "window_hours": 720
       },
       {
-        "id": "db3aa1a0537c",
-        "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-        "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-        "url": "https://www.qbitai.com/2026/12/517873.html",
+        "id": "a6c91eb2d7e1",
+        "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+        "summary": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+        "url": "https://www.qbitai.com/2026/12/518477.html",
         "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-18T00:00:00+08:00",
+        "category": "新模型发布",
+        "published_at": "2026-12-22T00:00:00+08:00",
         "window_hours": 720
       }
     ]
