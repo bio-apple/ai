@@ -261,9 +261,144 @@
     "youtube:GrFez9F0TF4",
     "bilibili:BV1gUCtzxEYL",
     "bilibili:BV1Nv1zzQE88",
-    "youtube:Dd2BxNG-PcM"
+    "youtube:Dd2BxNG-PcM",
+    "bilibili:BV1NfU4ztEFU",
+    "bilibili:BV1XuUJzmEnq"
   ],
   "batches": [
+    {
+      "date": "2026-12-25",
+      "timezone": "Asia/Shanghai",
+      "criteria": {
+        "search_sources": [
+          "youtube",
+          "bilibili"
+        ],
+        "platform_total_cap": 3,
+        "video_categories": {
+          "youtube_recent_30d": {
+            "label": "YouTube：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          },
+          "bilibili_recent_30d": {
+            "label": "B站：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          }
+        }
+      },
+      "categories": {
+        "youtube_recent_30d": {
+          "label": "YouTube：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "youtube:yP1itqkFJEY",
+              "platform": "youtube",
+              "title": "How to Use Gemini for business",
+              "summary": "Learn how to use Gemini for your business in this step-by-step tutorial for beginners",
+              "url": "https://www.youtube.com/watch?v=yP1itqkFJEY",
+              "thumbnail": "https://i.ytimg.com/vi/yP1itqkFJEY/maxresdefault.jpg",
+              "channel": "Kevin Stratvert",
+              "subscribers": 0,
+              "views": 3285790,
+              "duration": "8:52",
+              "max_height": 1080,
+              "published_at": "2026-12-02T06:11:03+08:00"
+            },
+            {
+              "id": "youtube:4U6uNznuO98",
+              "platform": "youtube",
+              "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+              "summary": "📧 Join my free AI newsletter - If you tried #GoogleGemini in a chat window and wondered what the hype was about, the app might be…",
+              "url": "https://www.youtube.com/watch?v=4U6uNznuO98",
+              "thumbnail": "https://i.ytimg.com/vi/4U6uNznuO98/maxresdefault.jpg",
+              "channel": "Jeff Su",
+              "subscribers": 0,
+              "views": 1021386,
+              "duration": "15:17",
+              "max_height": 1080,
+              "published_at": "2026-12-07T21:00:33+08:00"
+            },
+            {
+              "id": "youtube:Dd2BxNG-PcM",
+              "platform": "youtube",
+              "title": "The new DeepSeek Model, but 100% uncensored... it's insane",
+              "summary": "None of this video is Free group of founders: Setup Prompt:",
+              "url": "https://www.youtube.com/watch?v=Dd2BxNG-PcM",
+              "thumbnail": "https://i.ytimg.com/vi/Dd2BxNG-PcM/maxresdefault.jpg",
+              "channel": "Albert Olgaard",
+              "subscribers": 0,
+              "views": 706952,
+              "duration": "9:01",
+              "max_height": 1080,
+              "published_at": "2026-12-19T02:00:14+08:00"
+            }
+          ]
+        },
+        "bilibili_recent_30d": {
+          "label": "B站：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "bilibili:BV1gUCtzxEYL",
+              "platform": "bilibili",
+              "title": "Claude 封号元凶？IPv6 泄露让你在运营商面前裸奔｜附全平台修复教程",
+              "summary": "【无人知晓的Luke】讲解 AI 工具实战应用，围绕「Claude 封号元凶？IPv6 泄露让你在运营商面前裸奔｜附全平台修复教程」展示操作步骤与使用技巧。",
+              "url": "https://www.bilibili.com/video/BV1gUCtzxEYL",
+              "thumbnail": "video-thumbs/bilibili/BV1gUCtzxEYL.jpg",
+              "channel": "无人知晓的Luke",
+              "subscribers": 0,
+              "views": 394224,
+              "duration": "21:18",
+              "max_height": 720,
+              "published_at": "2026-12-11T20:00:00+08:00"
+            },
+            {
+              "id": "bilibili:BV1NfU4ztEFU",
+              "platform": "bilibili",
+              "title": "全程无废话！从零用上GPT6.3Astra！【安装/注册/国内订阅】ChatGPT+Codex最详细教程！！！",
+              "summary": "【chatGPT6-】讲解 AI 工具实战应用，围绕「全程无废话！从零用上GPT6.3Astra！【安装/注册/国内订阅】ChatGPT+Codex最」展示操作步骤与使用技巧。",
+              "url": "https://www.bilibili.com/video/BV1NfU4ztEFU",
+              "thumbnail": "video-thumbs/bilibili/BV1NfU4ztEFU.jpg",
+              "channel": "chatGPT6-",
+              "subscribers": 0,
+              "views": 332633,
+              "duration": "11:59",
+              "max_height": 720,
+              "published_at": "2026-12-18T01:43:16+08:00"
+            },
+            {
+              "id": "bilibili:BV1XuUJzmEnq",
+              "platform": "bilibili",
+              "title": "他：大学四年没有学习，考试作业，全用 ChatGPT，直到毕业",
+              "summary": "【李玄_max】讲解 AI 工具实战应用，围绕「他：大学四年没有学习，考试作业，全用 ChatGPT，直到毕业」展示操作步骤与使用技巧。",
+              "url": "https://www.bilibili.com/video/BV1XuUJzmEnq",
+              "thumbnail": "video-thumbs/bilibili/BV1XuUJzmEnq.jpg",
+              "channel": "李玄_max",
+              "subscribers": 0,
+              "views": 267535,
+              "duration": "0:36",
+              "max_height": 720,
+              "published_at": "2026-12-20T02:29:27+08:00"
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-24",
       "timezone": "Asia/Shanghai",
@@ -7583,140 +7718,7 @@
           ]
         }
       }
-    },
-    {
-      "date": "2026-10-25",
-      "timezone": "Asia/Shanghai",
-      "criteria": {
-        "search_sources": [
-          "youtube",
-          "bilibili"
-        ],
-        "platform_total_cap": 3,
-        "video_categories": {
-          "youtube_recent_30d": {
-            "label": "YouTube：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          },
-          "bilibili_recent_30d": {
-            "label": "B站：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          }
-        }
-      },
-      "categories": {
-        "youtube_recent_30d": {
-          "label": "YouTube：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "youtube:YJ_e-dsMruc",
-              "platform": "youtube",
-              "title": "Gemini Has A New AI Super App | Here’s How To Master It",
-              "summary": "Download the Gemini desktop app: Learn how to use the new Gemini desktop app, from Tasks and local files to connectors, skills, a…",
-              "url": "https://www.youtube.com/watch?v=YJ_e-dsMruc",
-              "thumbnail": "https://i.ytimg.com/vi/YJ_e-dsMruc/maxresdefault.jpg",
-              "channel": "Paul J Lipsky",
-              "subscribers": 0,
-              "views": 388400,
-              "duration": "14:44",
-              "max_height": 1080,
-              "published_at": "2026-10-18T21:00:20+08:00"
-            },
-            {
-              "id": "youtube:Ge1B-Ok1Pfk",
-              "platform": "youtube",
-              "title": "Claude Makes a New Kind of Video - Full Tutorial",
-              "summary": "*Free: 86 prompts to build Animated Explainer Videos with Claude* More from Futurepedia: 👉 Get your free AI plan on Futurepedia 2",
-              "url": "https://www.youtube.com/watch?v=Ge1B-Ok1Pfk",
-              "thumbnail": "https://i.ytimg.com/vi/Ge1B-Ok1Pfk/maxresdefault.jpg",
-              "channel": "Futurepedia",
-              "subscribers": 0,
-              "views": 245498,
-              "duration": "11:19",
-              "max_height": 1080,
-              "published_at": "2026-10-19T23:24:55+08:00"
-            },
-            {
-              "id": "youtube:7XzjQa8z0uc",
-              "platform": "youtube",
-              "title": "How to Use OpenAI Codex (Step-by-Step Tutorial)",
-              "summary": "Learn how to use OpenAI Codex step by step",
-              "url": "https://www.youtube.com/watch?v=7XzjQa8z0uc",
-              "thumbnail": "https://i.ytimg.com/vi/7XzjQa8z0uc/maxresdefault.jpg",
-              "channel": "Kevin Stratvert",
-              "subscribers": 0,
-              "views": 136516,
-              "duration": "17:11",
-              "max_height": 1080,
-              "published_at": "2026-10-08T15:00:27+08:00"
-            }
-          ]
-        },
-        "bilibili_recent_30d": {
-          "label": "B站：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "bilibili:BV1NXH661EpG",
-              "platform": "bilibili",
-              "title": "deepseek harness的安装和实战教程",
-              "summary": "本期视频介绍了deepseek harness官方桌面端的安装及简单的实战教程。包含了deepseek harness官方桌面端的下载安装教程，插件推荐与安装示例，skill的安装示例及简单的实战教程。",
-              "url": "https://www.bilibili.com/video/BV1NXH661EpG",
-              "thumbnail": "video-thumbs/bilibili/BV1NXH661EpG.jpg",
-              "channel": "清清小风风",
-              "subscribers": 0,
-              "views": 591544,
-              "duration": "8:59",
-              "max_height": 720,
-              "published_at": "2026-10-04T14:49:03+08:00"
-            },
-            {
-              "id": "bilibili:BV1goem6uEMq",
-              "platform": "bilibili",
-              "title": "什么叫豆包工作把我的活全干了？我只管爽玩！",
-              "summary": "【大狸子切切里】讲解 AI 工具实战应用，围绕「什么叫豆包工作把我的活全干了？我只管爽玩！」展示操作步骤与使用技巧。",
-              "url": "https://www.bilibili.com/video/BV1goem6uEMq",
-              "thumbnail": "video-thumbs/bilibili/BV1goem6uEMq.jpg",
-              "channel": "大狸子切切里",
-              "subscribers": 0,
-              "views": 522973,
-              "duration": "",
-              "max_height": 720,
-              "published_at": "2026-10-09T19:00:00+08:00"
-            },
-            {
-              "id": "bilibili:BV1ZHnF6SEp5",
-              "platform": "bilibili",
-              "title": "大肥鱼接万物：关心你、陪你聊天、刷视频、打游戏！桌宠安装与接入教程",
-              "summary": "我们是 Pal AI Lab，把最新的 AI 技术变成你身边触手可及的伙伴！ 联系方式： phantivia@gmail",
-              "url": "https://www.bilibili.com/video/BV1ZHnF6SEp5",
-              "thumbnail": "video-thumbs/bilibili/BV1ZHnF6SEp5.jpg",
-              "channel": "PalAILab",
-              "subscribers": 0,
-              "views": 483947,
-              "duration": "13:34",
-              "max_height": 720,
-              "published_at": "2026-10-20T12:15:54+08:00"
-            }
-          ]
-        }
-      }
     }
   ],
-  "updated_at": "2026-12-24T08:06:32.381644+08:00"
+  "updated_at": "2026-12-25T08:00:43.855937+08:00"
 }
