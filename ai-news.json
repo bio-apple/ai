@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T19:10:17.076418+08:00",
-  "date": "2026-12-25",
+  "updated_at": "2026-12-26T05:45:29.638226+08:00",
+  "date": "2026-12-26",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -142,15 +142,6 @@
       "window_hours": 720
     },
     {
-      "id": "f3e7113f70ed",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-22T22:02:46+08:00"
-    },
-    {
       "id": "c0efd3bb69fc",
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -216,13 +207,14 @@
       "window_hours": 720
     },
     {
-      "id": "2311d667b147",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "category": "行业新闻",
-      "published_at": "2026-12-19T00:00:00+08:00"
+      "id": "19cf8512cb23",
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "summary": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "url": "https://www.qbitai.com/2026/12/518018.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-20T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "1759a95e5e6b",
@@ -232,16 +224,6 @@
       "source": "量子位",
       "category": "新工具上线",
       "published_at": "2026-12-19T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "cb926cb8e6fe",
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "summary": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "url": "https://www.qbitai.com/2026/12/517972.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-18T00:00:00+08:00",
       "window_hours": 720
     }
   ],
@@ -290,13 +272,13 @@
         "window_hours": 720
       },
       {
-        "id": "cb926cb8e6fe",
-        "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-        "summary": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-        "url": "https://www.qbitai.com/2026/12/517972.html",
+        "id": "19cf8512cb23",
+        "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+        "summary": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+        "url": "https://www.qbitai.com/2026/12/518018.html",
         "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-12-18T00:00:00+08:00",
+        "category": "新模型发布",
+        "published_at": "2026-12-20T00:00:00+08:00",
         "window_hours": 720
       }
     ]
