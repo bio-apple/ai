@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:44:40.910687+08:00",
+  "updated_at": "2026-12-25T19:10:17.076418+08:00",
   "date": "2026-12-25",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,49 +15,94 @@
   },
   "items": [
     {
-      "id": "203f54f22471",
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "summary": "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会",
-      "url": "https://www.qbitai.com/2026/12/519330.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-24T18:35:52+08:00"
-    },
-    {
-      "id": "7250fe0ac9e4",
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "summary": "亮出中国版“AI联合科学家”",
-      "url": "https://www.qbitai.com/2026/12/519324.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-24T17:46:28+08:00"
-    },
-    {
-      "id": "d23df77e63c0",
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
-      "url": "https://www.qbitai.com/2026/12/519301.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-24T17:07:01+08:00"
-    },
-    {
-      "id": "dfdc7d5d549d",
-      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-      "summary": "售价20万元一台",
-      "url": "https://www.qbitai.com/2026/12/519293.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-24T16:09:12+08:00"
-    },
-    {
-      "id": "e287f8f9762f",
-      "title": "Claude Code之父自曝已告别命令行",
-      "summary": "95%任务在云端运行",
-      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "id": "a63f6d43c1a7",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summary": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-24T15:39:15+08:00"
+      "published_at": "2026-12-25T15:33:54+08:00"
+    },
+    {
+      "id": "8f8255aa3ed9",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "summary": "Adam之父也差点丢饭碗",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-25T15:27:55+08:00"
+    },
+    {
+      "id": "3590d23df602",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "summary": "脏数据清洗、网页开发一句话搞定",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-25T15:24:56+08:00"
+    },
+    {
+      "id": "f94ea086e32e",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "summary": "“需要制造制造机器的机器”",
+      "url": "https://www.qbitai.com/2026/12/519455.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-25T14:46:15+08:00"
+    },
+    {
+      "id": "30dc218e5319",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "summary": "模型、MCP、Agent三大网关合一",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-25T14:04:38+08:00"
+    },
+    {
+      "id": "e63e52fb5a40",
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to …",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "id": "bb9c75c3b070",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still…",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "id": "c787554bcaca",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific sys…",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "id": "0b4b8d8f52a7",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessm…",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "id": "e5d8f178a6d6",
+      "title": "Rethinking Abstraction in AI",
+      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities …",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-25T13:00:00+08:00"
     },
     {
       "id": "47c8b3394061",
@@ -190,21 +235,12 @@
       "window_hours": 720
     },
     {
-      "id": "2bce7c1a0227",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-18T08:00:00+08:00"
-    },
-    {
-      "id": "db3aa1a0537c",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "id": "cb926cb8e6fe",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "summary": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
       "source": "量子位",
-      "category": "中文资讯",
+      "category": "新工具上线",
       "published_at": "2026-12-18T00:00:00+08:00",
       "window_hours": 720
     }
@@ -244,16 +280,6 @@
         "window_hours": 720
       },
       {
-        "id": "db3aa1a0537c",
-        "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-        "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-        "url": "https://www.qbitai.com/2026/12/517873.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-18T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "eaefc8db30cc",
         "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
         "summary": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -261,6 +287,16 @@
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-12-22T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "cb926cb8e6fe",
+        "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+        "summary": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+        "url": "https://www.qbitai.com/2026/12/517972.html",
+        "source": "量子位",
+        "category": "新工具上线",
+        "published_at": "2026-12-18T00:00:00+08:00",
         "window_hours": 720
       }
     ]
