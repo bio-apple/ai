@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:45:29.638226+08:00",
+  "updated_at": "2026-12-26T18:40:23.765532+08:00",
   "date": "2026-12-26",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,94 +15,94 @@
   },
   "items": [
     {
-      "id": "a63f6d43c1a7",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "summary": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "id": "4e7bf332ff97",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "summary": "从精准归因到能力演进",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-26T14:31:51+08:00"
+    },
+    {
+      "id": "2dd57b3e56cf",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-26T14:25:13+08:00"
+    },
+    {
+      "id": "229848f6663e",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-26T14:14:29+08:00"
+    },
+    {
+      "id": "7cb98c2562b7",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weig…",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "id": "c55a64ea4f5c",
+      "title": "Safe Automated Research",
+      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented oppo…",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "id": "69c613addd64",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only …",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "id": "6f1393e4097e",
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as aut…",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "id": "c3ab9206bcba",
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in s…",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "id": "c847fa290d61",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "summary": "Claude此前就被质疑故意搞砸AI研究",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-25T15:33:54+08:00"
+      "published_at": "2026-12-26T09:57:19+08:00"
     },
     {
-      "id": "8f8255aa3ed9",
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "summary": "Adam之父也差点丢饭碗",
-      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "id": "d13780cf3d14",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
       "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-25T15:27:55+08:00"
-    },
-    {
-      "id": "3590d23df602",
-      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "summary": "脏数据清洗、网页开发一句话搞定",
-      "url": "https://www.qbitai.com/2026/12/519467.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-25T15:24:56+08:00"
-    },
-    {
-      "id": "f94ea086e32e",
-      "title": "罕见，马斯克刚收购了一家德国公司",
-      "summary": "“需要制造制造机器的机器”",
-      "url": "https://www.qbitai.com/2026/12/519455.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-25T14:46:15+08:00"
-    },
-    {
-      "id": "30dc218e5319",
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "summary": "模型、MCP、Agent三大网关合一",
-      "url": "https://www.qbitai.com/2026/12/519436.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-25T14:04:38+08:00"
-    },
-    {
-      "id": "e63e52fb5a40",
-      "title": "(Why) Are AI Models Dishonest?",
-      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to …",
-      "url": "https://arxiv.org/abs/2612.37768",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-25T13:00:00+08:00"
-    },
-    {
-      "id": "bb9c75c3b070",
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still…",
-      "url": "https://arxiv.org/abs/2612.37838",
-      "source": "arXiv cs.AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-25T13:00:00+08:00"
-    },
-    {
-      "id": "c787554bcaca",
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific sys…",
-      "url": "https://arxiv.org/abs/2612.37840",
-      "source": "arXiv cs.AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-25T13:00:00+08:00"
-    },
-    {
-      "id": "0b4b8d8f52a7",
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessm…",
-      "url": "https://arxiv.org/abs/2612.37875",
-      "source": "arXiv cs.AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-25T13:00:00+08:00"
-    },
-    {
-      "id": "e5d8f178a6d6",
-      "title": "Rethinking Abstraction in AI",
-      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities …",
-      "url": "https://arxiv.org/abs/2612.37879",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-25T13:00:00+08:00"
+      "category": "新模型发布",
+      "published_at": "2026-12-26T09:53:26+08:00"
     },
     {
       "id": "47c8b3394061",
@@ -217,13 +217,13 @@
       "window_hours": 720
     },
     {
-      "id": "1759a95e5e6b",
-      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-      "summary": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "id": "47b58e0c3f21",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "summary": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
       "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-19T00:00:00+08:00",
+      "category": "开源项目",
+      "published_at": "2026-12-20T00:00:00+08:00",
       "window_hours": 720
     }
   ],
@@ -239,16 +239,6 @@
         "source": "量子位",
         "category": "新模型发布",
         "published_at": "2026-12-23T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "1759a95e5e6b",
-        "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-        "summary": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-        "url": "https://www.qbitai.com/2026/12/517989.html",
-        "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-12-19T00:00:00+08:00",
         "window_hours": 720
       },
       {
@@ -278,6 +268,16 @@
         "url": "https://www.qbitai.com/2026/12/518018.html",
         "source": "量子位",
         "category": "新模型发布",
+        "published_at": "2026-12-20T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "47b58e0c3f21",
+        "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+        "summary": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+        "url": "https://www.qbitai.com/2026/12/518186.html",
+        "source": "量子位",
+        "category": "开源项目",
         "published_at": "2026-12-20T00:00:00+08:00",
         "window_hours": 720
       }
