@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T18:40:23.765532+08:00",
-  "date": "2026-12-26",
+  "updated_at": "2026-12-27T04:34:04.897671+08:00",
+  "date": "2026-12-27",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -140,6 +140,15 @@
       "category": "新模型发布",
       "published_at": "2026-12-23T00:00:00+08:00",
       "window_hours": 720
+    },
+    {
+      "id": "f3e7113f70ed",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-22T22:02:46+08:00"
     },
     {
       "id": "c0efd3bb69fc",
