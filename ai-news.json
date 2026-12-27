@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:34:04.897671+08:00",
+  "updated_at": "2026-12-27T18:45:28.507398+08:00",
   "date": "2026-12-27",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,94 +15,59 @@
   },
   "items": [
     {
-      "id": "4e7bf332ff97",
-      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-      "summary": "从精准归因到能力演进",
-      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "id": "026135c38645",
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "summary": "AI正式进入许愿创作时代",
+      "url": "https://www.qbitai.com/2026/12/519794.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-26T14:31:51+08:00"
+      "published_at": "2026-12-27T12:35:02+08:00"
     },
     {
-      "id": "2dd57b3e56cf",
-      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
-      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "id": "0bd361b8b5ea",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "summary": "神经网络只是通向AGI的「脚手架」吗？",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-26T14:25:13+08:00"
+      "published_at": "2026-12-27T12:32:38+08:00"
     },
     {
-      "id": "229848f6663e",
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
-      "url": "https://www.qbitai.com/2026/12/519626.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-26T14:14:29+08:00"
-    },
-    {
-      "id": "7cb98c2562b7",
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weig…",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-26T13:00:00+08:00"
-    },
-    {
-      "id": "c55a64ea4f5c",
-      "title": "Safe Automated Research",
-      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented oppo…",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-26T13:00:00+08:00"
-    },
-    {
-      "id": "69c613addd64",
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only …",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-26T13:00:00+08:00"
-    },
-    {
-      "id": "6f1393e4097e",
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as aut…",
-      "url": "https://arxiv.org/abs/2612.39826",
-      "source": "arXiv cs.AI",
-      "category": "开源项目",
-      "published_at": "2026-12-26T13:00:00+08:00"
-    },
-    {
-      "id": "c3ab9206bcba",
-      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in s…",
-      "url": "https://arxiv.org/abs/2612.39836",
-      "source": "arXiv cs.AI",
-      "category": "新工具上线",
-      "published_at": "2026-12-26T13:00:00+08:00"
-    },
-    {
-      "id": "c847fa290d61",
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "summary": "Claude此前就被质疑故意搞砸AI研究",
-      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "id": "0c47152d6c8b",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "summary": "终极目标是亲手下架Claude Code",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-26T09:57:19+08:00"
+      "published_at": "2026-12-27T10:20:08+08:00"
     },
     {
-      "id": "d13780cf3d14",
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
-      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "id": "ddf377e7c25d",
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "summary": "张量的欧几里得几何",
+      "url": "https://www.qbitai.com/2026/12/519757.html",
       "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-26T09:53:26+08:00"
+      "category": "中文资讯",
+      "published_at": "2026-12-27T10:15:14+08:00"
+    },
+    {
+      "id": "91e4af790948",
+      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "summary": "一场AI之外的创业潮，已悄然展开",
+      "url": "https://www.qbitai.com/2026/12/519737.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-26T21:50:45+08:00"
+    },
+    {
+      "id": "7250fe0ac9e4",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "summary": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "47c8b3394061",
@@ -140,15 +105,6 @@
       "category": "新模型发布",
       "published_at": "2026-12-23T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "f3e7113f70ed",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-22T22:02:46+08:00"
     },
     {
       "id": "c0efd3bb69fc",
@@ -216,16 +172,6 @@
       "window_hours": 720
     },
     {
-      "id": "19cf8512cb23",
-      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-      "summary": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-      "url": "https://www.qbitai.com/2026/12/518018.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-20T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
       "id": "47b58e0c3f21",
       "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
       "summary": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
@@ -271,16 +217,6 @@
         "window_hours": 720
       },
       {
-        "id": "19cf8512cb23",
-        "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-        "summary": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-        "url": "https://www.qbitai.com/2026/12/518018.html",
-        "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-12-20T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "47b58e0c3f21",
         "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
         "summary": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
@@ -288,6 +224,16 @@
         "source": "量子位",
         "category": "开源项目",
         "published_at": "2026-12-20T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "7250fe0ac9e4",
+        "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+        "summary": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+        "url": "https://www.qbitai.com/2026/12/519324.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-24T00:00:00+08:00",
         "window_hours": 720
       }
     ]
