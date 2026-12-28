@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:11:58.847393+08:00",
+  "updated_at": "2026-12-28T20:34:18.089459+08:00",
   "date": "2026-12-28",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,49 +15,59 @@
   },
   "items": [
     {
-      "id": "026135c38645",
-      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-      "summary": "AI正式进入许愿创作时代",
-      "url": "https://www.qbitai.com/2026/12/519794.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-27T12:35:02+08:00"
-    },
-    {
-      "id": "0bd361b8b5ea",
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "summary": "神经网络只是通向AGI的「脚手架」吗？",
-      "url": "https://www.qbitai.com/2026/12/519778.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-27T12:32:38+08:00"
-    },
-    {
-      "id": "0c47152d6c8b",
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "summary": "终极目标是亲手下架Claude Code",
-      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "id": "44d61201e927",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "summary": "巨头集体拉闸",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-27T10:20:08+08:00"
+      "published_at": "2026-12-28T15:32:44+08:00"
     },
     {
-      "id": "ddf377e7c25d",
-      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-      "summary": "张量的欧几里得几何",
-      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "id": "ed6f12299513",
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "summary": "成本节省率最高达66.5%",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-27T10:15:14+08:00"
+      "published_at": "2026-12-28T15:02:16+08:00"
     },
     {
-      "id": "91e4af790948",
-      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "summary": "一场AI之外的创业潮，已悄然展开",
-      "url": "https://www.qbitai.com/2026/12/519737.html",
+      "id": "256f11e8a4ca",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-26T21:50:45+08:00"
+      "published_at": "2026-12-28T13:51:57+08:00"
+    },
+    {
+      "id": "1eb4b7be2329",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-28T11:59:39+08:00"
+    },
+    {
+      "id": "0afbe81ea15b",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "source": "量子位",
+      "category": "新模型发布",
+      "published_at": "2026-12-28T10:58:09+08:00"
+    },
+    {
+      "id": "229848f6663e",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "summary": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-26T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "7250fe0ac9e4",
@@ -170,16 +180,6 @@
       "category": "中文资讯",
       "published_at": "2026-12-22T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "b6808cbbb626",
-      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-      "summary": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-      "url": "https://www.qbitai.com/2026/12/518393.html",
-      "source": "量子位",
-      "category": "开源项目",
-      "published_at": "2026-12-22T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -207,6 +207,16 @@
         "window_hours": 720
       },
       {
+        "id": "229848f6663e",
+        "title": "千次才5元！DeepSeek开放图片搜索API",
+        "summary": "千次才5元！DeepSeek开放图片搜索API",
+        "url": "https://www.qbitai.com/2026/12/519626.html",
+        "source": "量子位",
+        "category": "中文资讯",
+        "published_at": "2026-12-26T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
         "id": "eaefc8db30cc",
         "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
         "summary": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -224,16 +234,6 @@
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-12-24T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
-        "id": "b6808cbbb626",
-        "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-        "summary": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-        "url": "https://www.qbitai.com/2026/12/518393.html",
-        "source": "量子位",
-        "category": "开源项目",
-        "published_at": "2026-12-22T00:00:00+08:00",
         "window_hours": 720
       }
     ]
