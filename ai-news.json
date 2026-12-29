@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T20:34:18.089459+08:00",
-  "date": "2026-12-28",
+  "updated_at": "2026-12-29T08:49:32.316891+08:00",
+  "date": "2026-12-29",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,15 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "4489be778a72",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-29T00:00:00+08:00"
+    },
     {
       "id": "44d61201e927",
       "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
@@ -58,6 +67,15 @@
       "source": "量子位",
       "category": "新模型发布",
       "published_at": "2026-12-28T10:58:09+08:00"
+    },
+    {
+      "id": "7ae5d5093d75",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-27T22:50:31+08:00"
     },
     {
       "id": "229848f6663e",
@@ -117,6 +135,15 @@
       "window_hours": 720
     },
     {
+      "id": "f3e7113f70ed",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-22T22:02:46+08:00"
+    },
+    {
       "id": "c0efd3bb69fc",
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -124,42 +151,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-22T20:00:00+08:00"
-    },
-    {
-      "id": "28d968d7b7b0",
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-22T08:00:00+08:00"
-    },
-    {
-      "id": "a1a890e0b687",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-22T02:12:39+08:00"
-    },
-    {
-      "id": "d7185ea5b9e1",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face",
-      "category": "开源项目",
-      "published_at": "2026-12-22T01:08:49+08:00"
-    },
-    {
-      "id": "7bf8937b38a7",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI",
-      "category": "新模型发布",
-      "published_at": "2026-12-22T00:00:00+08:00"
     },
     {
       "id": "a6c91eb2d7e1",
