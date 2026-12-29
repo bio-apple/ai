@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T19:45:56.948040+08:00",
-  "date": "2026-12-29",
+  "updated_at": "2026-12-30T06:31:55.932399+08:00",
+  "date": "2026-12-30",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,24 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "17a126bdef40",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "category": "新工具上线",
+      "published_at": "2026-12-29T23:00:00+08:00"
+    },
+    {
+      "id": "8f5e311dbe36",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "category": "行业新闻",
+      "published_at": "2026-12-29T23:00:00+08:00"
+    },
     {
       "id": "f221a9abf2e2",
       "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -67,6 +85,15 @@
       "source": "量子位",
       "category": "中文资讯",
       "published_at": "2026-12-28T19:49:55+08:00"
+    },
+    {
+      "id": "7ae5d5093d75",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-27T22:50:31+08:00"
     },
     {
       "id": "229848f6663e",
@@ -127,15 +154,6 @@
       "published_at": "2026-12-23T08:00:00+08:00"
     },
     {
-      "id": "aeb6ccc70b9b",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expand…",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-23T03:00:00+08:00"
-    },
-    {
       "id": "e161351a57f5",
       "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
       "summary": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -144,15 +162,6 @@
       "category": "新模型发布",
       "published_at": "2026-12-23T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "c0efd3bb69fc",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
-      "category": "新模型发布",
-      "published_at": "2026-12-22T20:00:00+08:00"
     }
   ],
   "qbitai_hot": {
