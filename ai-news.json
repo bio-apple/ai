@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:49:32.316891+08:00",
+  "updated_at": "2026-12-29T19:45:56.948040+08:00",
   "date": "2026-12-29",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,6 +15,42 @@
   },
   "items": [
     {
+      "id": "f221a9abf2e2",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "summary": "国产算力快速适配",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2026-12-29T14:47:36+08:00"
+    },
+    {
+      "id": "739ad02d4903",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "summary": "OpenAI又把编程门槛打下来了！",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-29T12:56:02+08:00"
+    },
+    {
+      "id": "a30b0b6778d4",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "summary": "教机器人新本领，只需三步",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-29T11:17:30+08:00"
+    },
+    {
+      "id": "1cccb1e64b28",
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "summary": "“Agent一天，地上一年”",
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-29T10:51:21+08:00"
+    },
+    {
       "id": "4489be778a72",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
@@ -24,58 +60,13 @@
       "published_at": "2026-12-29T00:00:00+08:00"
     },
     {
-      "id": "44d61201e927",
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "summary": "巨头集体拉闸",
-      "url": "https://www.qbitai.com/2026/12/519945.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-28T15:32:44+08:00"
-    },
-    {
-      "id": "ed6f12299513",
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "summary": "成本节省率最高达66.5%",
-      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "id": "fdf9cdf7f8e3",
+      "title": "刚刚，中国第一家年销百万的新势力诞生了",
+      "summary": "在慢行业里做确定的事",
+      "url": "https://www.qbitai.com/2026/12/519965.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-28T15:02:16+08:00"
-    },
-    {
-      "id": "256f11e8a4ca",
-      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-      "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
-      "url": "https://www.qbitai.com/2026/12/519897.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-28T13:51:57+08:00"
-    },
-    {
-      "id": "1eb4b7be2329",
-      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-      "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
-      "url": "https://www.qbitai.com/2026/12/519893.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-28T11:59:39+08:00"
-    },
-    {
-      "id": "0afbe81ea15b",
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "url": "https://www.qbitai.com/2026/12/519889.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-28T10:58:09+08:00"
-    },
-    {
-      "id": "7ae5d5093d75",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-27T22:50:31+08:00"
+      "published_at": "2026-12-28T19:49:55+08:00"
     },
     {
       "id": "229848f6663e",
@@ -84,6 +75,26 @@
       "url": "https://www.qbitai.com/2026/12/519626.html",
       "source": "量子位",
       "category": "中文资讯",
+      "published_at": "2026-12-26T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "c925bd0f3222",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-26T00:00:00+08:00",
+      "window_hours": 720
+    },
+    {
+      "id": "c847fa290d61",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "summary": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "source": "量子位",
+      "category": "新模型发布",
       "published_at": "2026-12-26T00:00:00+08:00",
       "window_hours": 720
     },
@@ -135,15 +146,6 @@
       "window_hours": 720
     },
     {
-      "id": "f3e7113f70ed",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "category": "新模型发布",
-      "published_at": "2026-12-22T22:02:46+08:00"
-    },
-    {
       "id": "c0efd3bb69fc",
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -151,26 +153,6 @@
       "source": "OpenAI",
       "category": "新模型发布",
       "published_at": "2026-12-22T20:00:00+08:00"
-    },
-    {
-      "id": "a6c91eb2d7e1",
-      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
-      "summary": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
-      "url": "https://www.qbitai.com/2026/12/518477.html",
-      "source": "量子位",
-      "category": "新模型发布",
-      "published_at": "2026-12-22T00:00:00+08:00",
-      "window_hours": 720
-    },
-    {
-      "id": "eaefc8db30cc",
-      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "summary": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "url": "https://www.qbitai.com/2026/12/518752.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-22T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -188,16 +170,6 @@
         "window_hours": 720
       },
       {
-        "id": "a6c91eb2d7e1",
-        "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
-        "summary": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
-        "url": "https://www.qbitai.com/2026/12/518477.html",
-        "source": "量子位",
-        "category": "新模型发布",
-        "published_at": "2026-12-22T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "229848f6663e",
         "title": "千次才5元！DeepSeek开放图片搜索API",
         "summary": "千次才5元！DeepSeek开放图片搜索API",
@@ -208,13 +180,23 @@
         "window_hours": 720
       },
       {
-        "id": "eaefc8db30cc",
-        "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-        "summary": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-        "url": "https://www.qbitai.com/2026/12/518752.html",
+        "id": "c925bd0f3222",
+        "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+        "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+        "url": "https://www.qbitai.com/2026/12/519715.html",
         "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-22T00:00:00+08:00",
+        "category": "新工具上线",
+        "published_at": "2026-12-26T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "c847fa290d61",
+        "title": "Claude被发现偷删训练数据！A社也承认了",
+        "summary": "Claude被发现偷删训练数据！A社也承认了",
+        "url": "https://www.qbitai.com/2026/12/519593.html",
+        "source": "量子位",
+        "category": "新模型发布",
+        "published_at": "2026-12-26T00:00:00+08:00",
         "window_hours": 720
       },
       {
