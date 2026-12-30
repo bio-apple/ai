@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T19:22:18.473412+08:00",
-  "date": "2026-12-30",
+  "updated_at": "2026-12-31T06:34:25.068311+08:00",
+  "date": "2026-12-31",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -14,6 +14,24 @@
     "keep": "latest_published_at"
   },
   "items": [
+    {
+      "id": "976fc64d2cce",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-30T21:32:06+08:00"
+    },
+    {
+      "id": "5f9892eeb8a4",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "summary": "10余款新品齐发，开发者突破100万",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2026-12-30T19:51:56+08:00"
+    },
     {
       "id": "f894c1a36456",
       "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
@@ -40,24 +58,6 @@
       "source": "量子位",
       "category": "新工具上线",
       "published_at": "2026-12-30T15:52:09+08:00"
-    },
-    {
-      "id": "914088e2db73",
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-      "url": "https://www.qbitai.com/2026/12/520088.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-30T14:13:28+08:00"
-    },
-    {
-      "id": "caf683e0e799",
-      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-      "url": "https://www.qbitai.com/2026/12/520085.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-30T14:06:28+08:00"
     },
     {
       "id": "17a126bdef40",
@@ -162,16 +162,6 @@
         "window_hours": 720
       },
       {
-        "id": "c925bd0f3222",
-        "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-        "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-        "url": "https://www.qbitai.com/2026/12/519715.html",
-        "source": "量子位",
-        "category": "新工具上线",
-        "published_at": "2026-12-26T00:00:00+08:00",
-        "window_hours": 720
-      },
-      {
         "id": "0bd361b8b5ea",
         "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
         "summary": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
@@ -179,6 +169,16 @@
         "source": "量子位",
         "category": "中文资讯",
         "published_at": "2026-12-27T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
+        "id": "c925bd0f3222",
+        "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+        "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+        "url": "https://www.qbitai.com/2026/12/519715.html",
+        "source": "量子位",
+        "category": "新工具上线",
+        "published_at": "2026-12-26T00:00:00+08:00",
         "window_hours": 720
       },
       {
