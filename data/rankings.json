@@ -1,7 +1,7 @@
 {
   "month": "2026-06",
   "month_label": "Jun 2026",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "cadence": "daily",
   "title": "2026 AI 工具排行榜",
   "lead": "同步 AICPB、LMSYS Chatbot Arena Elo，以及 Artificial Analysis Intelligence Index；各榜展示 Top 10。",
@@ -265,7 +265,7 @@
       "title": "Artificial Analysis Intelligence Index",
       "subtitle": "独立基准合成的 Intelligence Index",
       "metric": "Intelligence Index",
-      "month": "Dec 2026",
+      "month": "Jan 2027",
       "source_url": "https://artificialanalysis.ai/leaderboards/models",
       "source_name": "Artificial Analysis",
       "columns": {
@@ -337,6 +337,26 @@
         },
         {
           "rank": 7,
+          "name": "Grok 5 (high)",
+          "description": "SpaceX",
+          "metric_value": "59.8",
+          "mom": "SpaceX",
+          "mom_bar_pct": 0,
+          "url": "https://artificialanalysis.ai/models/grok-5",
+          "source": "Artificial Analysis"
+        },
+        {
+          "rank": 8,
+          "name": "Grok 5 (max)",
+          "description": "SpaceX",
+          "metric_value": "59.6",
+          "mom": "SpaceX",
+          "mom_bar_pct": 0,
+          "url": "https://artificialanalysis.ai/models/grok-5",
+          "source": "Artificial Analysis"
+        },
+        {
+          "rank": 9,
           "name": "Gemini 4 Neon (xhigh)",
           "description": "Google",
           "metric_value": "59.4",
@@ -346,33 +366,13 @@
           "source": "Artificial Analysis"
         },
         {
-          "rank": 8,
+          "rank": 10,
           "name": "Claude Sonnet 5.6 (max)",
           "description": "Anthropic",
           "metric_value": "59.3",
           "mom": "Anthropic",
           "mom_bar_pct": 0,
           "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6",
-          "source": "Artificial Analysis"
-        },
-        {
-          "rank": 9,
-          "name": "Claude Fable 5.2 (xhigh)",
-          "description": "Anthropic",
-          "metric_value": "59.0",
-          "mom": "Anthropic",
-          "mom_bar_pct": 0,
-          "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
-          "source": "Artificial Analysis"
-        },
-        {
-          "rank": 10,
-          "name": "GPT-6.3 Astra (xhigh)",
-          "description": "OpenAI",
-          "metric_value": "58.9",
-          "mom": "OpenAI",
-          "mom_bar_pct": 0,
-          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
           "source": "Artificial Analysis"
         }
       ]
