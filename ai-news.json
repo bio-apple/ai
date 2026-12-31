@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T19:41:24.987686+08:00",
-  "date": "2026-12-31",
+  "updated_at": "2027-01-01T06:25:35.313412+08:00",
+  "date": "2027-01-01",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -58,6 +58,15 @@
       "source": "量子位",
       "category": "中文资讯",
       "published_at": "2026-12-30T18:13:28+08:00"
+    },
+    {
+      "id": "5ad9c8e16bd3",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "category": "开源项目",
+      "published_at": "2026-12-30T08:00:00+08:00"
     },
     {
       "id": "17a126bdef40",
