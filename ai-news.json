@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T19:55:03.548876+08:00",
-  "date": "2027-01-01",
+  "updated_at": "2027-01-02T06:29:47.561204+08:00",
+  "date": "2027-01-02",
   "cadence": "daily",
   "window_hours": 168,
   "window_days": 7,
@@ -66,7 +66,17 @@
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "source": "Hugging Face",
       "category": "开源项目",
-      "published_at": "2026-12-30T08:00:00+08:00"
+      "published_at": "2026-12-31T08:00:00+08:00"
+    },
+    {
+      "id": "caf683e0e799",
+      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "summary": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "url": "https://www.qbitai.com/2026/12/520085.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "window_hours": 720
     },
     {
       "id": "17a126bdef40",
@@ -143,16 +153,6 @@
       "category": "中文资讯",
       "published_at": "2026-12-26T00:00:00+08:00",
       "window_hours": 720
-    },
-    {
-      "id": "c925bd0f3222",
-      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-      "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-      "url": "https://www.qbitai.com/2026/12/519715.html",
-      "source": "量子位",
-      "category": "新工具上线",
-      "published_at": "2026-12-26T00:00:00+08:00",
-      "window_hours": 720
     }
   ],
   "qbitai_hot": {
@@ -200,13 +200,13 @@
         "window_hours": 720
       },
       {
-        "id": "c925bd0f3222",
-        "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-        "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-        "url": "https://www.qbitai.com/2026/12/519715.html",
+        "id": "caf683e0e799",
+        "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+        "summary": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+        "url": "https://www.qbitai.com/2026/12/520085.html",
         "source": "量子位",
         "category": "新工具上线",
-        "published_at": "2026-12-26T00:00:00+08:00",
+        "published_at": "2026-12-30T00:00:00+08:00",
         "window_hours": 720
       }
     ]
