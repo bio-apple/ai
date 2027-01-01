@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:25:35.313412+08:00",
+  "updated_at": "2027-01-01T19:55:03.548876+08:00",
   "date": "2027-01-01",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,49 +15,49 @@
   },
   "items": [
     {
-      "id": "e065e7e5da11",
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "summary": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "id": "11d6f47d7014",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "summary": "模型能力用于新的行业作业任务",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-31T11:41:23+08:00"
+      "published_at": "2026-12-31T16:16:03+08:00"
     },
     {
-      "id": "0a42cc02acf1",
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "summary": "让前沿模型真正服务于生产",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "id": "ffeff0e4ff82",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "summary": "「我们真是一群弱智。」",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-31T11:16:53+08:00"
+      "published_at": "2026-12-31T16:08:17+08:00"
     },
     {
-      "id": "976fc64d2cce",
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
-      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "id": "689ab220c484",
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-30T21:32:06+08:00"
+      "published_at": "2026-12-31T15:51:19+08:00"
     },
     {
-      "id": "5f9892eeb8a4",
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "summary": "10余款新品齐发，开发者突破100万",
-      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "id": "5e81ffb2469b",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
       "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-30T19:51:56+08:00"
+      "category": "新模型发布",
+      "published_at": "2026-12-31T15:40:32+08:00"
     },
     {
-      "id": "f894c1a36456",
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "id": "22de9d3e45cd",
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "summary": "连10后都进命题组了",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
       "source": "量子位",
       "category": "中文资讯",
-      "published_at": "2026-12-30T18:13:28+08:00"
+      "published_at": "2026-12-31T14:30:02+08:00"
     },
     {
       "id": "5ad9c8e16bd3",
@@ -114,6 +114,15 @@
       "category": "学术论文",
       "published_at": "2026-12-28T00:00:00+08:00",
       "window_hours": 720
+    },
+    {
+      "id": "7ae5d5093d75",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "category": "新模型发布",
+      "published_at": "2026-12-27T22:50:31+08:00"
     },
     {
       "id": "0bd361b8b5ea",
