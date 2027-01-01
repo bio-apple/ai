@@ -271,6 +271,139 @@
   ],
   "batches": [
     {
+      "date": "2027-01-01",
+      "timezone": "Asia/Shanghai",
+      "criteria": {
+        "search_sources": [
+          "youtube",
+          "bilibili"
+        ],
+        "platform_total_cap": 3,
+        "video_categories": {
+          "youtube_recent_30d": {
+            "label": "YouTube：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          },
+          "bilibili_recent_30d": {
+            "label": "B站：近 1 个月 Top 3",
+            "window": {
+              "days": 30
+            },
+            "top_count": 3,
+            "min_views": 10000
+          }
+        }
+      },
+      "categories": {
+        "youtube_recent_30d": {
+          "label": "YouTube：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "youtube:4U6uNznuO98",
+              "platform": "youtube",
+              "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+              "summary": "📧 Join my free AI newsletter - If you tried #GoogleGemini in a chat window and wondered what the hype was about, the app might be…",
+              "url": "https://www.youtube.com/watch?v=4U6uNznuO98",
+              "thumbnail": "https://i.ytimg.com/vi/4U6uNznuO98/maxresdefault.jpg",
+              "channel": "Jeff Su",
+              "subscribers": 0,
+              "views": 1133098,
+              "duration": "15:17",
+              "max_height": 1080,
+              "published_at": "2026-12-07T21:00:33+08:00"
+            },
+            {
+              "id": "youtube:Dd2BxNG-PcM",
+              "platform": "youtube",
+              "title": "The new DeepSeek Model, but 100% uncensored... it's insane",
+              "summary": "None of this video is Free group of founders: Setup Prompt:",
+              "url": "https://www.youtube.com/watch?v=Dd2BxNG-PcM",
+              "thumbnail": "https://i.ytimg.com/vi/Dd2BxNG-PcM/maxresdefault.jpg",
+              "channel": "Albert Olgaard",
+              "subscribers": 0,
+              "views": 915785,
+              "duration": "9:01",
+              "max_height": 1080,
+              "published_at": "2026-12-19T02:00:14+08:00"
+            },
+            {
+              "id": "youtube:1GKm1B-YI8E",
+              "platform": "youtube",
+              "title": "How I Make ANY Style of Videos with DeepSeek’s Newest Flash Model",
+              "summary": "No paid AI video generator, No Claude Code, No Blender",
+              "url": "https://www.youtube.com/watch?v=1GKm1B-YI8E",
+              "thumbnail": "https://i.ytimg.com/vi/1GKm1B-YI8E/maxresdefault.jpg",
+              "channel": "Practical AI with Azou",
+              "subscribers": 0,
+              "views": 639387,
+              "duration": "4:48",
+              "max_height": 1080,
+              "published_at": "2026-12-20T20:21:28+08:00"
+            }
+          ]
+        },
+        "bilibili_recent_30d": {
+          "label": "B站：近 1 个月 Top 3",
+          "window": {
+            "days": 30
+          },
+          "top_count": 3,
+          "videos": [
+            {
+              "id": "bilibili:BV1gUCtzxEYL",
+              "platform": "bilibili",
+              "title": "Claude 封号元凶？IPv6 泄露让你在运营商面前裸奔｜附全平台修复教程",
+              "summary": "【无人知晓的Luke】讲解 AI 工具实战应用，围绕「Claude 封号元凶？IPv6 泄露让你在运营商面前裸奔｜附全平台修复教程」展示操作步骤与使用技巧。",
+              "url": "https://www.bilibili.com/video/BV1gUCtzxEYL",
+              "thumbnail": "video-thumbs/bilibili/BV1gUCtzxEYL.jpg",
+              "channel": "无人知晓的Luke",
+              "subscribers": 0,
+              "views": 447660,
+              "duration": "21:18",
+              "max_height": 720,
+              "published_at": "2026-12-11T20:00:00+08:00"
+            },
+            {
+              "id": "bilibili:BV1XuUJzmEnq",
+              "platform": "bilibili",
+              "title": "他：大学四年没有学习，考试作业，全用 ChatGPT，直到毕业",
+              "summary": "【李玄_LixuaN】讲解 AI 工具实战应用，围绕「他：大学四年没有学习，考试作业，全用 ChatGPT，直到毕业」展示操作步骤与使用技巧。",
+              "url": "https://www.bilibili.com/video/BV1XuUJzmEnq",
+              "thumbnail": "video-thumbs/bilibili/BV1XuUJzmEnq.jpg",
+              "channel": "李玄_LixuaN",
+              "subscribers": 0,
+              "views": 344288,
+              "duration": "0:36",
+              "max_height": 720,
+              "published_at": "2026-12-20T02:29:27+08:00"
+            },
+            {
+              "id": "bilibili:BV1FnUezqEMt",
+              "platform": "bilibili",
+              "title": "30个豆包ChatGPT还能打过吗？",
+              "summary": "【雨季莫忧愁哦】讲解 AI 工具实战应用，围绕「30个豆包ChatGPT还能打过吗？」展示操作步骤与使用技巧。",
+              "url": "https://www.bilibili.com/video/BV1FnUezqEMt",
+              "thumbnail": "video-thumbs/bilibili/BV1FnUezqEMt.jpg",
+              "channel": "雨季莫忧愁哦",
+              "subscribers": 0,
+              "views": 271734,
+              "duration": "1:23",
+              "max_height": 720,
+              "published_at": "2026-12-18T19:01:44+08:00"
+            }
+          ]
+        }
+      }
+    },
+    {
       "date": "2026-12-31",
       "timezone": "Asia/Shanghai",
       "criteria": {
@@ -7546,140 +7679,7 @@
           ]
         }
       }
-    },
-    {
-      "date": "2026-11-01",
-      "timezone": "Asia/Shanghai",
-      "criteria": {
-        "search_sources": [
-          "youtube",
-          "bilibili"
-        ],
-        "platform_total_cap": 3,
-        "video_categories": {
-          "youtube_recent_30d": {
-            "label": "YouTube：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          },
-          "bilibili_recent_30d": {
-            "label": "B站：近 1 个月 Top 3",
-            "window": {
-              "days": 30
-            },
-            "top_count": 3,
-            "min_views": 10000
-          }
-        }
-      },
-      "categories": {
-        "youtube_recent_30d": {
-          "label": "YouTube：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "youtube:YJ_e-dsMruc",
-              "platform": "youtube",
-              "title": "Gemini Has A New AI Super App | Here’s How To Master It",
-              "summary": "Download the Gemini desktop app: Learn how to use the new Gemini desktop app, from Tasks and local files to connectors, skills, a…",
-              "url": "https://www.youtube.com/watch?v=YJ_e-dsMruc",
-              "thumbnail": "https://i.ytimg.com/vi/YJ_e-dsMruc/maxresdefault.jpg",
-              "channel": "Paul J Lipsky",
-              "subscribers": 0,
-              "views": 456793,
-              "duration": "14:44",
-              "max_height": 1080,
-              "published_at": "2026-10-18T21:00:20+08:00"
-            },
-            {
-              "id": "youtube:Ge1B-Ok1Pfk",
-              "platform": "youtube",
-              "title": "Claude Makes a New Kind of Video - Full Tutorial",
-              "summary": "*Free: 86 prompts to build Animated Explainer Videos with Claude* More from Futurepedia: 👉 Get your free AI plan on Futurepedia 2",
-              "url": "https://www.youtube.com/watch?v=Ge1B-Ok1Pfk",
-              "thumbnail": "https://i.ytimg.com/vi/Ge1B-Ok1Pfk/maxresdefault.jpg",
-              "channel": "Futurepedia",
-              "subscribers": 0,
-              "views": 393009,
-              "duration": "11:19",
-              "max_height": 1080,
-              "published_at": "2026-10-19T23:24:55+08:00"
-            },
-            {
-              "id": "youtube:e-sHMT2mvcA",
-              "platform": "youtube",
-              "title": "The 4 Claude Features That Will Put You Ahead of 99% of People Using AI",
-              "summary": "Breast Cancer Research Foundation: Want to learn how to use Claude beyond simply asking questions in a chat",
-              "url": "https://www.youtube.com/watch?v=e-sHMT2mvcA",
-              "thumbnail": "https://i.ytimg.com/vi/e-sHMT2mvcA/maxresdefault.jpg",
-              "channel": "Ali H. Salem",
-              "subscribers": 0,
-              "views": 232422,
-              "duration": "13:03",
-              "max_height": 1080,
-              "published_at": "2026-10-17T20:15:31+08:00"
-            }
-          ]
-        },
-        "bilibili_recent_30d": {
-          "label": "B站：近 1 个月 Top 3",
-          "window": {
-            "days": 30
-          },
-          "top_count": 3,
-          "videos": [
-            {
-              "id": "bilibili:BV1NXH661EpG",
-              "platform": "bilibili",
-              "title": "deepseek harness的安装和实战教程",
-              "summary": "本期视频介绍了deepseek harness官方桌面端的安装及简单的实战教程。包含了deepseek harness官方桌面端的下载安装教程，插件推荐与安装示例，skill的安装示例及简单的实战教程。",
-              "url": "https://www.bilibili.com/video/BV1NXH661EpG",
-              "thumbnail": "video-thumbs/bilibili/BV1NXH661EpG.jpg",
-              "channel": "清清小风风",
-              "subscribers": 0,
-              "views": 811350,
-              "duration": "8:59",
-              "max_height": 720,
-              "published_at": "2026-10-04T14:49:03+08:00"
-            },
-            {
-              "id": "bilibili:BV1ZSnU6REuC",
-              "platform": "bilibili",
-              "title": "想给大肥鱼完整的一生？DeepSeek接入QQ零基础教程，让她记住你",
-              "summary": "想给大肥鱼完整的一生？从零教你用 AstrBot + NapCat 把 DeepSeek 接进 QQ 小号：会发表情包、发语音，清空聊天记录也还记得你。已经装了 DeepSeek Harness 的，可以直接跳到第 10 章让它代劳。 配套图文教程（所有地址…",
-              "url": "https://www.bilibili.com/video/BV1ZSnU6REuC",
-              "thumbnail": "video-thumbs/bilibili/BV1ZSnU6REuC.jpg",
-              "channel": "泽轩604",
-              "subscribers": 0,
-              "views": 807431,
-              "duration": "20:18",
-              "max_height": 720,
-              "published_at": "2026-10-25T22:47:31+08:00"
-            },
-            {
-              "id": "bilibili:BV1DWnZ6eE1u",
-              "platform": "bilibili",
-              "title": "豆包AI音色调教｜怎么调出若娜瓦的声线？",
-              "summary": "【六月仄兀】讲解 AI 工具实战应用，围绕「豆包AI音色调教｜怎么调出若娜瓦的声线？」展示操作步骤与使用技巧。",
-              "url": "https://www.bilibili.com/video/BV1DWnZ6eE1u",
-              "thumbnail": "video-thumbs/bilibili/BV1DWnZ6eE1u.jpg",
-              "channel": "六月仄兀",
-              "subscribers": 0,
-              "views": 631963,
-              "duration": "0:17",
-              "max_height": 720,
-              "published_at": "2026-10-26T21:48:42+08:00"
-            }
-          ]
-        }
-      }
     }
   ],
-  "updated_at": "2026-12-31T08:57:56.951222+08:00"
+  "updated_at": "2027-01-01T09:18:57.791605+08:00"
 }
