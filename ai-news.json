@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:29:47.561204+08:00",
+  "updated_at": "2027-01-02T18:55:54.672037+08:00",
   "date": "2027-01-02",
   "cadence": "daily",
   "window_hours": 168,
@@ -15,49 +15,94 @@
   },
   "items": [
     {
-      "id": "11d6f47d7014",
-      "title": "这年头具身大模型的就业面，属实有点广了啊…",
-      "summary": "模型能力用于新的行业作业任务",
-      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "id": "ed8be17efa55",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificia…",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2027-01-02T13:00:00+08:00"
+    },
+    {
+      "id": "53f01f9d4d73",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Ac…",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv cs.AI",
+      "category": "新工具上线",
+      "published_at": "2027-01-02T13:00:00+08:00"
+    },
+    {
+      "id": "6df598163a5f",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never suppl…",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2027-01-02T13:00:00+08:00"
+    },
+    {
+      "id": "fd1ba3256c7e",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used t…",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2027-01-02T13:00:00+08:00"
+    },
+    {
+      "id": "69c9e81b10f5",
+      "title": "On the reliability of introspective self-reports in language models",
+      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal r…",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "category": "开源项目",
+      "published_at": "2027-01-02T13:00:00+08:00"
+    },
+    {
+      "id": "64c3c1966d11",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
+      "source": "量子位",
+      "category": "新工具上线",
+      "published_at": "2027-01-01T22:33:22+08:00"
+    },
+    {
+      "id": "1096715710e1",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "summary": "岁月静好的数据也能训出“降临派”AI。",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "published_at": "2027-01-01T16:24:00+08:00"
+    },
+    {
+      "id": "3a43b6eb319f",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "summary": "16张卡单月抠出10万利润",
+      "url": "https://www.qbitai.com/2027/01/520603.html",
+      "source": "量子位",
+      "category": "开源项目",
+      "published_at": "2027-01-01T16:22:55+08:00"
+    },
+    {
+      "id": "4a539015f6b3",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "summary": "刚道歉又翻车了……",
+      "url": "https://www.qbitai.com/2027/01/520542.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-31T16:16:03+08:00"
+      "published_at": "2027-01-01T15:36:24+08:00"
     },
     {
-      "id": "ffeff0e4ff82",
-      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-      "summary": "「我们真是一群弱智。」",
-      "url": "https://www.qbitai.com/2026/12/520409.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-31T16:08:17+08:00"
-    },
-    {
-      "id": "689ab220c484",
-      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
-      "url": "https://www.qbitai.com/2026/12/520392.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-31T15:51:19+08:00"
-    },
-    {
-      "id": "5e81ffb2469b",
-      "title": "清华三兄弟：Skydive还需要更本质的创新",
-      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
-      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "id": "3baba07858fc",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
       "source": "量子位",
       "category": "新模型发布",
-      "published_at": "2026-12-31T15:40:32+08:00"
-    },
-    {
-      "id": "22de9d3e45cd",
-      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-      "summary": "连10后都进命题组了",
-      "url": "https://www.qbitai.com/2026/12/520322.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "published_at": "2026-12-31T14:30:02+08:00"
+      "published_at": "2027-01-01T15:35:00+08:00"
     },
     {
       "id": "5ad9c8e16bd3",
@@ -145,12 +190,12 @@
       "window_hours": 720
     },
     {
-      "id": "229848f6663e",
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "summary": "千次才5元！DeepSeek开放图片搜索API",
-      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "id": "c925bd0f3222",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
       "source": "量子位",
-      "category": "中文资讯",
+      "category": "新工具上线",
       "published_at": "2026-12-26T00:00:00+08:00",
       "window_hours": 720
     }
@@ -159,16 +204,6 @@
     "url": "https://www.qbitai.com/",
     "window_days": 30,
     "items": [
-      {
-        "id": "229848f6663e",
-        "title": "千次才5元！DeepSeek开放图片搜索API",
-        "summary": "千次才5元！DeepSeek开放图片搜索API",
-        "url": "https://www.qbitai.com/2026/12/519626.html",
-        "source": "量子位",
-        "category": "中文资讯",
-        "published_at": "2026-12-26T00:00:00+08:00",
-        "window_hours": 720
-      },
       {
         "id": "0bd361b8b5ea",
         "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
@@ -190,6 +225,16 @@
         "window_hours": 720
       },
       {
+        "id": "caf683e0e799",
+        "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+        "summary": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+        "url": "https://www.qbitai.com/2026/12/520085.html",
+        "source": "量子位",
+        "category": "新工具上线",
+        "published_at": "2026-12-30T00:00:00+08:00",
+        "window_hours": 720
+      },
+      {
         "id": "a2b15a690ec8",
         "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
         "summary": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
@@ -200,13 +245,13 @@
         "window_hours": 720
       },
       {
-        "id": "caf683e0e799",
-        "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-        "summary": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-        "url": "https://www.qbitai.com/2026/12/520085.html",
+        "id": "c925bd0f3222",
+        "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+        "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+        "url": "https://www.qbitai.com/2026/12/519715.html",
         "source": "量子位",
         "category": "新工具上线",
-        "published_at": "2026-12-30T00:00:00+08:00",
+        "published_at": "2026-12-26T00:00:00+08:00",
         "window_hours": 720
       }
     ]
